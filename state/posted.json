@@ -9838,6 +9838,48 @@
       "exam_date": null,
       "city": null,
       "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/f5b3dde49d66f60bf0a8ee3728874d49.png"
+    },
+    {
+      "key": "ep:e8376ca8-3d3e-4534-9c71-f913def0d584#CONVOQUES_ORAL",
+      "reference_code": "C 44373/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة السلطان مولاي سليمان -بني ملال",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/e8376ca8-3d3e-4534-9c71-f913def0d584",
+      "telegram_message_id": 350,
+      "posted_at": "2026-11-28T16:02:16+00:00",
+      "grade": "متصرف من الدرجة الثانية - سُلمْ 11",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/e8376ca8-3d3e-4534-9c71-f913def0d584",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/9397644930e285785a8ddfaf3ae517c4.png"
+    },
+    {
+      "key": "ep:3ff7ac55-4d96-4173-aa59-cd0a204c3fe2#CONVOQUES_ORAL",
+      "reference_code": "C 44242/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة ابن زهر - أكادير",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/3ff7ac55-4d96-4173-aa59-cd0a204c3fe2",
+      "telegram_message_id": 351,
+      "posted_at": "2026-11-28T16:02:22+00:00",
+      "grade": "أستاذ محاضر بكلية الطب و الصيدلة بالعيون تخصص Bactério-viologie",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/3ff7ac55-4d96-4173-aa59-cd0a204c3fe2",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/673d4e683bf65fbf906fa190831359e7.png"
+    },
+    {
+      "key": "ep:d15483c3-8fb3-4af8-95ac-7c0441ccb98d#CONVOQUES_ORAL",
+      "reference_code": "C 44241/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة ابن زهر - أكادير",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/d15483c3-8fb3-4af8-95ac-7c0441ccb98d",
+      "telegram_message_id": 352,
+      "posted_at": "2026-11-28T16:02:28+00:00",
+      "grade": "أستاذ محاضر بكلية الطب والصيدلة بالعيون تخصص Immunologie",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/d15483c3-8fb3-4af8-95ac-7c0441ccb98d",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/673d4e683bf65fbf906fa190831359e7.png"
     }
   ],
   "seeded_sources": [
@@ -11757,6 +11799,14 @@
     "ep:61006ad1-8cdf-4386-be5b-b1a3fcce98b8": {
       "added": "2026-11-28",
       "checked": "2026-11-28T13:31:44+00:00"
+    },
+    "ep:d15483c3-8fb3-4af8-95ac-7c0441ccb98d": {
+      "added": "2026-11-28",
+      "checked": "2026-11-28T16:01:42+00:00"
+    },
+    "ep:3ff7ac55-4d96-4173-aa59-cd0a204c3fe2": {
+      "added": "2026-11-28",
+      "checked": "2026-11-28T16:01:43+00:00"
     }
   },
   "last_discovery": "2026-11-28",
