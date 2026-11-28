@@ -10042,6 +10042,34 @@
       "exam_date": null,
       "city": null,
       "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/8baabd444e8ecb551c7b0e0008439d9e.png"
+    },
+    {
+      "key": "ep:20f92ab6-cc0e-417a-95d6-650e9b20b8d0#CONVOQUES",
+      "reference_code": "C 44555/26",
+      "stage": "CONVOQUES",
+      "administration": "غرفة التجارة والصناعة والخدمات لجهة العيون الساقية الحمراء",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/20f92ab6-cc0e-417a-95d6-650e9b20b8d0",
+      "telegram_message_id": 361,
+      "posted_at": "2026-11-28T23:02:10+00:00",
+      "grade": "متصرف من الدرجة الثالثة - سُلمْ 10",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques/20f92ab6-cc0e-417a-95d6-650e9b20b8d0",
+      "exam_date": "2026-12-06",
+      "city": null,
+      "logo_url": null
+    },
+    {
+      "key": "ep:67339c4a-cd30-498f-ad78-4c2f5d832840#CONVOQUES",
+      "reference_code": "C 44554/26",
+      "stage": "CONVOQUES",
+      "administration": "غرفة التجارة والصناعة والخدمات لجهة العيون الساقية الحمراء",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/67339c4a-cd30-498f-ad78-4c2f5d832840",
+      "telegram_message_id": 362,
+      "posted_at": "2026-11-28T23:02:15+00:00",
+      "grade": "متصرف من الدرجة الثانية - سُلمْ 11",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques/67339c4a-cd30-498f-ad78-4c2f5d832840",
+      "exam_date": "2026-12-06",
+      "city": null,
+      "logo_url": null
     }
   ],
   "seeded_sources": [
@@ -11985,6 +12013,14 @@
     "ep:885234a6-9545-4eb7-a413-e7dd9e017503": {
       "added": "2026-11-28",
       "checked": "2026-11-28T22:32:09+00:00"
+    },
+    "ep:67339c4a-cd30-498f-ad78-4c2f5d832840": {
+      "added": "2026-11-28",
+      "checked": "2026-11-28T23:01:37+00:00"
+    },
+    "ep:20f92ab6-cc0e-417a-95d6-650e9b20b8d0": {
+      "added": "2026-11-28",
+      "checked": "2026-11-28T23:01:38+00:00"
     }
   },
   "last_discovery": "2026-11-28",
