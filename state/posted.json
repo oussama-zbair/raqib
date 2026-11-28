@@ -9880,6 +9880,44 @@
       "exam_date": null,
       "city": null,
       "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/673d4e683bf65fbf906fa190831359e7.png"
+    },
+    {
+      "key": "ep:171afe88-ed26-43b1-a03e-a7362ae25e35#CONVOQUES",
+      "reference_code": null,
+      "stage": "CONVOQUES",
+      "administration": "وزارة الصحة والحماية الاجتماعية",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/171afe88-ed26-43b1-a03e-a7362ae25e35",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-28T18:01:43+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:7027d8a2-174d-44c0-b5a0-88b0ebe22cee#CONVOQUES",
+      "reference_code": "C 44653/26",
+      "stage": "CONVOQUES",
+      "administration": "جامعة شعيب الدكالي - الجديدة",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/7027d8a2-174d-44c0-b5a0-88b0ebe22cee",
+      "telegram_message_id": 353,
+      "posted_at": "2026-11-28T18:02:36+00:00",
+      "grade": "متصرف من الدرجة الثانية لفائدة كلية العلوم القانونية و السياسية بالجديدة",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques/7027d8a2-174d-44c0-b5a0-88b0ebe22cee",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/538235c11267006838377d4673c17e9d.png"
+    },
+    {
+      "key": "ep:e0775437-60f2-4958-9306-7bfe8a1524f4#RESULTATS",
+      "reference_code": "C 44468/26",
+      "stage": "RESULTATS",
+      "administration": "وزارة الصحة والحماية الاجتماعية",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/e0775437-60f2-4958-9306-7bfe8a1524f4",
+      "telegram_message_id": 354,
+      "posted_at": "2026-11-28T18:02:42+00:00",
+      "grade": "ممرض من الدرجة الأولى - سُلمْ 10",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/e0775437-60f2-4958-9306-7bfe8a1524f4",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/logo-016.png"
     }
   ],
   "seeded_sources": [
@@ -10231,10 +10269,6 @@
     "ep:284c1fe0-0a78-4892-87df-3e083e6a65d2": {
       "added": "2026-11-25",
       "checked": "2026-11-25T21:02:06+00:00"
-    },
-    "ep:e0775437-60f2-4958-9306-7bfe8a1524f4": {
-      "added": "2026-11-25",
-      "checked": "2026-11-25T21:02:08+00:00"
     },
     "ep:144317d0-3827-46f6-94c3-a5fbd18b2c85": {
       "added": "2026-11-25",
@@ -11807,6 +11841,14 @@
     "ep:3ff7ac55-4d96-4173-aa59-cd0a204c3fe2": {
       "added": "2026-11-28",
       "checked": "2026-11-28T16:01:43+00:00"
+    },
+    "ep:7027d8a2-174d-44c0-b5a0-88b0ebe22cee": {
+      "added": "2026-11-28",
+      "checked": "2026-11-28T18:01:58+00:00"
+    },
+    "ep:171afe88-ed26-43b1-a03e-a7362ae25e35": {
+      "added": "2026-11-28",
+      "checked": "2026-11-28T18:02:05+00:00"
     }
   },
   "last_discovery": "2026-11-28",
