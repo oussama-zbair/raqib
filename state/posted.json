@@ -9824,6 +9824,20 @@
       "exam_date": null,
       "city": null,
       "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/3594e48789e2a5929f096ef6d133a51c.jpg"
+    },
+    {
+      "key": "ep:eccdacf4-771c-4808-b40b-3f70127dea90#CONVOQUES_ORAL",
+      "reference_code": "C 44314/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة محمد الخامس",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/eccdacf4-771c-4808-b40b-3f70127dea90",
+      "telegram_message_id": 349,
+      "posted_at": "2026-11-28T14:02:12+00:00",
+      "grade": "أطر إدارية وتقنية",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/eccdacf4-771c-4808-b40b-3f70127dea90",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/f5b3dde49d66f60bf0a8ee3728874d49.png"
     }
   ],
   "seeded_sources": [
