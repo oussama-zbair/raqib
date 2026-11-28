@@ -3349,6 +3349,24 @@
       "city": null,
       "logo_url": null,
       "official_url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/e23e4254-a36a-45e0-bd75-f3f062080744"
+    },
+    {
+      "id": "C 45018/26",
+      "reference_code": "C 45018/26",
+      "administration": "جامعة القاضي عياض",
+      "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
+      "post_count": 1,
+      "deadline": "2026-12-13",
+      "exam_date": "2026-12-16",
+      "urls": [
+        "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/61006ad1-8cdf-4386-be5b-b1a3fcce98b8"
+      ],
+      "telegram_message_id": 348,
+      "posted_at": "2026-11-28T13:32:44+00:00",
+      "specialty": "Développement Informatique",
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/87425aa5b1c57f6e44880cdb6828d23e.png",
+      "official_url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/61006ad1-8cdf-4386-be5b-b1a3fcce98b8"
     }
   ],
   "stages": [
@@ -11721,6 +11739,10 @@
     "ep:1350d9a5-29bb-4a14-879a-bb2b1d9d9cec": {
       "added": "2026-11-28",
       "checked": "2026-11-28T13:01:56+00:00"
+    },
+    "ep:61006ad1-8cdf-4386-be5b-b1a3fcce98b8": {
+      "added": "2026-11-28",
+      "checked": "2026-11-28T13:31:44+00:00"
     }
   },
   "last_discovery": "2026-11-28",
