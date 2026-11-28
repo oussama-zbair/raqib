@@ -9966,6 +9966,82 @@
       "exam_date": null,
       "city": null,
       "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/3594e48789e2a5929f096ef6d133a51c.jpg"
+    },
+    {
+      "key": "ep:981f5320-ea1e-43ed-b3ba-8c5665ceb823#CONVOQUES",
+      "reference_code": "C 43532/26",
+      "stage": "CONVOQUES",
+      "administration": "جامعة محمد الأول - وجدة",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/981f5320-ea1e-43ed-b3ba-8c5665ceb823",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-28T22:32:04+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:981f5320-ea1e-43ed-b3ba-8c5665ceb823#CONVOQUES_ORAL",
+      "reference_code": "C 43532/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة محمد الأول - وجدة",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/981f5320-ea1e-43ed-b3ba-8c5665ceb823",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-28T22:32:04+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:885234a6-9545-4eb7-a413-e7dd9e017503#CONVOQUES",
+      "reference_code": "C 44676/26",
+      "stage": "CONVOQUES",
+      "administration": "جامعة محمد الأول - وجدة",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/885234a6-9545-4eb7-a413-e7dd9e017503",
+      "telegram_message_id": 357,
+      "posted_at": "2026-11-28T22:32:42+00:00",
+      "grade": "متصرف من الدرجة الثانية لفائدة المدرسة الوطنية للعلوم التطبيقية وجدة.",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques/885234a6-9545-4eb7-a413-e7dd9e017503",
+      "exam_date": "2026-12-02",
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/8baabd444e8ecb551c7b0e0008439d9e.png"
+    },
+    {
+      "key": "ep:8a782afc-ffb8-4b72-9239-ce55c92d63f7#CONVOQUES",
+      "reference_code": "C 44673/26",
+      "stage": "CONVOQUES",
+      "administration": "جامعة محمد الأول - وجدة",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/8a782afc-ffb8-4b72-9239-ce55c92d63f7",
+      "telegram_message_id": 358,
+      "posted_at": "2026-11-28T22:32:47+00:00",
+      "grade": "مهندس دولة من الدرجة الاولى لفائدة كلية العلوم والتقنيات تاوريرت",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques/8a782afc-ffb8-4b72-9239-ce55c92d63f7",
+      "exam_date": "2026-12-02",
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/8baabd444e8ecb551c7b0e0008439d9e.png"
+    },
+    {
+      "key": "ep:55a13cf2-3ebb-45e3-90d5-7f98e8cb40db#CONVOQUES_ORAL",
+      "reference_code": "C 43199/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة محمد الأول - وجدة",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/55a13cf2-3ebb-45e3-90d5-7f98e8cb40db",
+      "telegram_message_id": 359,
+      "posted_at": "2026-11-28T22:32:52+00:00",
+      "grade": "أستاذ محاضر لفائدة المدرسة الوطنية العليا للصناعة الغذائية والبيوتكنولوجيا بركان",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/55a13cf2-3ebb-45e3-90d5-7f98e8cb40db",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/8baabd444e8ecb551c7b0e0008439d9e.png"
+    },
+    {
+      "key": "ep:981f5320-ea1e-43ed-b3ba-8c5665ceb823#RESULTATS",
+      "reference_code": "C 43532/26",
+      "stage": "RESULTATS",
+      "administration": "جامعة محمد الأول - وجدة",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/981f5320-ea1e-43ed-b3ba-8c5665ceb823",
+      "telegram_message_id": 360,
+      "posted_at": "2026-11-28T22:32:57+00:00",
+      "grade": "متصرف من الدرجة الثانية لفائدة كلية العلوم القانونية والسياسية الناضور",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/981f5320-ea1e-43ed-b3ba-8c5665ceb823",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/8baabd444e8ecb551c7b0e0008439d9e.png"
     }
   ],
   "seeded_sources": [
@@ -11897,6 +11973,18 @@
     "ep:171afe88-ed26-43b1-a03e-a7362ae25e35": {
       "added": "2026-11-28",
       "checked": "2026-11-28T18:02:05+00:00"
+    },
+    "ep:55a13cf2-3ebb-45e3-90d5-7f98e8cb40db": {
+      "added": "2026-11-28",
+      "checked": "2026-11-28T22:32:06+00:00"
+    },
+    "ep:8a782afc-ffb8-4b72-9239-ce55c92d63f7": {
+      "added": "2026-11-28",
+      "checked": "2026-11-28T22:32:07+00:00"
+    },
+    "ep:885234a6-9545-4eb7-a413-e7dd9e017503": {
+      "added": "2026-11-28",
+      "checked": "2026-11-28T22:32:09+00:00"
     }
   },
   "last_discovery": "2026-11-28",

@@ -1,10 +1,10 @@
 {
-  "finished_at": "2026-11-28T22:02:26+00:00",
+  "finished_at": "2026-11-28T22:33:04+00:00",
   "sources": {
     "emploi-public.ma": "ok (359 items)"
   },
-  "posts": 0,
-  "stage_posts": 0,
+  "posts": 4,
+  "stage_posts": 4,
   "updates": 0,
   "whatsapp_cards": 0,
   "dry_run": false,

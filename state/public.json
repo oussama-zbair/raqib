@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-28T22:02:26+00:00",
+ "updated_at": "2026-11-28T22:33:04+00:00",
  "channel": "https://t.me/RaqibEmploi",
  "sources": [
   {
@@ -11,8 +11,8 @@
  "stats": {
   "open": 159,
   "posted_total": 181,
-  "stage_posts_total": 158,
-  "followed": 481
+  "stage_posts_total": 162,
+  "followed": 484
  },
  "concours": [
   {
@@ -1128,7 +1128,7 @@
    "posted_at": "2026-11-26T17:33:10+00:00"
   },
   {
-   "id": "ep:baf06523-83ae-45a3-bb1a-3144e273d7e5",
+   "id": "ep:ace1070f-f3a5-46df-947c-0372143baeb4",
    "code": "C 44983/26",
    "administration": "إقليم الحوز",
    "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
@@ -1172,7 +1172,7 @@
    "posted_at": "2026-11-26T17:04:42+00:00"
   },
   {
-   "id": "ep:bd7643c2-1ee8-4a5c-8b93-577068cc6814",
+   "id": "ep:dc5dba52-bc56-45e1-9d30-504dbf5832eb",
    "code": "C 44941/26",
    "administration": "إقليم بولمان - الرميلة",
    "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
@@ -2576,7 +2576,7 @@
    "posted_at": "2026-11-25T19:34:47+00:00"
   },
   {
-   "id": "ep:d166cff5-6eae-4e33-bca9-65950874b2df",
+   "id": "ep:a7e52309-7e1c-4474-b637-1f5cf0e47b4c",
    "code": "C 44897/26",
    "administration": "إقليم الحاجب - اكوراي",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -2760,7 +2760,7 @@
    "posted_at": "2026-11-25T19:03:38+00:00"
   },
   {
-   "id": "ep:c7259a97-09c2-4050-893a-c2226569266d",
+   "id": "ep:35a928ed-d8e5-4555-8daf-fa89a806a698",
    "code": "C 44868/26",
    "administration": "إقليم الخميسات - الزحيلكة",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -3385,7 +3385,7 @@
    "posted_at": "2026-11-25T18:24:59+00:00"
   },
   {
-   "id": "ep:aa5a7bf0-c8ed-4221-bff0-de210c2b0d44",
+   "id": "ep:48737302-a809-41b9-a23d-03980d4b9460",
    "code": "C 44889/26",
    "administration": "شركة المنشآت الرياضية لطنجة ش.م",
    "grade": "تقني تيار قوي",
@@ -3885,7 +3885,7 @@
    "posted_at": "2026-11-25T04:47:00+00:00"
   },
   {
-   "id": "ep:a308f369-e882-4c42-871d-acb07d5c6d2e",
+   "id": "ep:aa40ad09-1cb6-4408-b1a7-7507ee9673ed",
    "code": "C 44679/26",
    "administration": "جامعة شعيب الدكالي - الجديدة",
    "grade": "Technicien de 3ème grade",
@@ -4014,7 +4014,7 @@
    "posted_at": "2026-11-25T04:47:00+00:00"
   },
   {
-   "id": "ep:254a4ccc-b3d1-43d0-8b7d-a23d818766b2",
+   "id": "ep:06f2df84-0753-47a3-95b9-4aa040df8c72",
    "code": "C 44886/26",
    "administration": "وزارة الصحة والحماية الاجتماعية",
    "grade": "مساعد تقني من الدرجة الثانية",
@@ -4037,7 +4037,7 @@
    "posted_at": "2026-11-25T04:47:00+00:00"
   },
   {
-   "id": "ep:254a4ccc-b3d1-43d0-8b7d-a23d818766b2",
+   "id": "ep:06f2df84-0753-47a3-95b9-4aa040df8c72",
    "code": "C 44887/26",
    "administration": "وزارة الصحة والحماية الاجتماعية",
    "grade": "مساعد تقني من الدرجة الثانية",
@@ -4179,6 +4179,62 @@
   }
  ],
  "updates": [
+  {
+   "id": "ep:981f5320-ea1e-43ed-b3ba-8c5665ceb823",
+   "stage": "RESULTATS",
+   "administration": "جامعة محمد الأول - وجدة",
+   "grade": "متصرف من الدرجة الثانية لفائدة كلية العلوم القانونية والسياسية الناضور",
+   "title": "متصرف",
+   "family": "متصرف",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/8baabd444e8ecb551c7b0e0008439d9e.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/981f5320-ea1e-43ed-b3ba-8c5665ceb823",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/981f5320-ea1e-43ed-b3ba-8c5665ceb823",
+   "posted_at": "2026-11-28T22:32:57+00:00"
+  },
+  {
+   "id": "ep:55a13cf2-3ebb-45e3-90d5-7f98e8cb40db",
+   "stage": "CONVOQUES_ORAL",
+   "administration": "جامعة محمد الأول - وجدة",
+   "grade": "أستاذ محاضر لفائدة المدرسة الوطنية العليا للصناعة الغذائية والبيوتكنولوجيا بركان",
+   "title": "أستاذ محاضر",
+   "family": "أستاذ",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/8baabd444e8ecb551c7b0e0008439d9e.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/55a13cf2-3ebb-45e3-90d5-7f98e8cb40db",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/55a13cf2-3ebb-45e3-90d5-7f98e8cb40db",
+   "posted_at": "2026-11-28T22:32:52+00:00"
+  },
+  {
+   "id": "ep:8a782afc-ffb8-4b72-9239-ce55c92d63f7",
+   "stage": "CONVOQUES",
+   "administration": "جامعة محمد الأول - وجدة",
+   "grade": "مهندس دولة من الدرجة الاولى لفائدة كلية العلوم والتقنيات تاوريرت",
+   "title": "مهندس دولة",
+   "family": "مهندس",
+   "exam_date": "2026-12-02",
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/8baabd444e8ecb551c7b0e0008439d9e.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques/8a782afc-ffb8-4b72-9239-ce55c92d63f7",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/8a782afc-ffb8-4b72-9239-ce55c92d63f7",
+   "posted_at": "2026-11-28T22:32:47+00:00"
+  },
+  {
+   "id": "ep:885234a6-9545-4eb7-a413-e7dd9e017503",
+   "stage": "CONVOQUES",
+   "administration": "جامعة محمد الأول - وجدة",
+   "grade": "متصرف من الدرجة الثانية لفائدة المدرسة الوطنية للعلوم التطبيقية وجدة.",
+   "title": "متصرف",
+   "family": "متصرف",
+   "exam_date": "2026-12-02",
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/8baabd444e8ecb551c7b0e0008439d9e.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques/885234a6-9545-4eb7-a413-e7dd9e017503",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/885234a6-9545-4eb7-a413-e7dd9e017503",
+   "posted_at": "2026-11-28T22:32:42+00:00"
+  },
   {
    "id": "ep:abafc007-89c3-4609-a5a4-4f53c40f8fe2",
    "stage": "RESULTATS",
