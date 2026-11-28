@@ -9744,6 +9744,68 @@
       "exam_date": null,
       "city": null,
       "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/538235c11267006838377d4673c17e9d.png"
+    },
+    {
+      "key": "ep:d3ff3486-76fa-4edf-a028-ffce643fd5e1#CONVOQUES",
+      "reference_code": "C 43825/26",
+      "stage": "CONVOQUES",
+      "administration": "جامعة سيدي محمد بن عبد الله -فاس-",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/d3ff3486-76fa-4edf-a028-ffce643fd5e1",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-28T13:01:58+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:d3ff3486-76fa-4edf-a028-ffce643fd5e1#CONVOQUES_ORAL",
+      "reference_code": "C 43825/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة سيدي محمد بن عبد الله -فاس-",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/d3ff3486-76fa-4edf-a028-ffce643fd5e1",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-28T13:01:58+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:1350d9a5-29bb-4a14-879a-bb2b1d9d9cec#CONVOQUES",
+      "reference_code": "C 44627/26",
+      "stage": "CONVOQUES",
+      "administration": "جامعة عبد المالك السعدي - تطوان",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/1350d9a5-29bb-4a14-879a-bb2b1d9d9cec",
+      "telegram_message_id": 345,
+      "posted_at": "2026-11-28T13:02:34+00:00",
+      "grade": "متصرف من الدرجة الثالثة دورة 02 دجنبر 2026",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques/1350d9a5-29bb-4a14-879a-bb2b1d9d9cec",
+      "exam_date": "2026-12-02",
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/60d71cd85f96347bdf633b168ecd10fe.png"
+    },
+    {
+      "key": "ep:9c3fa7c0-8244-4ce0-b1e4-8ccc782034e8#CONVOQUES",
+      "reference_code": "C 44626/26",
+      "stage": "CONVOQUES",
+      "administration": "جامعة عبد المالك السعدي - تطوان",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/9c3fa7c0-8244-4ce0-b1e4-8ccc782034e8",
+      "telegram_message_id": 346,
+      "posted_at": "2026-11-28T13:02:40+00:00",
+      "grade": "متصرف من الدرجة الثانية دورة 02 دجنبر 2026",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques/9c3fa7c0-8244-4ce0-b1e4-8ccc782034e8",
+      "exam_date": "2026-12-02",
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/60d71cd85f96347bdf633b168ecd10fe.png"
+    },
+    {
+      "key": "ep:d3ff3486-76fa-4edf-a028-ffce643fd5e1#RESULTATS",
+      "reference_code": "C 43825/26",
+      "stage": "RESULTATS",
+      "administration": "جامعة سيدي محمد بن عبد الله -فاس-",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/d3ff3486-76fa-4edf-a028-ffce643fd5e1",
+      "telegram_message_id": 347,
+      "posted_at": "2026-11-28T13:02:45+00:00",
+      "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/d3ff3486-76fa-4edf-a028-ffce643fd5e1",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/3594e48789e2a5929f096ef6d133a51c.jpg"
     }
   ],
   "seeded_sources": [
@@ -11651,6 +11713,14 @@
     "ep:b1d5b611-2d05-427b-9ba8-13e7a060f5a6": {
       "added": "2026-11-28",
       "checked": "2026-11-28T00:32:04+00:00"
+    },
+    "ep:9c3fa7c0-8244-4ce0-b1e4-8ccc782034e8": {
+      "added": "2026-11-28",
+      "checked": "2026-11-28T13:01:52+00:00"
+    },
+    "ep:1350d9a5-29bb-4a14-879a-bb2b1d9d9cec": {
+      "added": "2026-11-28",
+      "checked": "2026-11-28T13:01:56+00:00"
     }
   },
   "last_discovery": "2026-11-28",
