@@ -10312,6 +10312,34 @@
       "exam_date": null,
       "city": "بولمان",
       "logo_url": null
+    },
+    {
+      "key": "ep:cef43fc6-3a1a-41de-a819-da3f6fdea226#CONVOQUES",
+      "reference_code": "C 44705/26",
+      "stage": "CONVOQUES",
+      "administration": "جامعة محمد الأول - وجدة",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/cef43fc6-3a1a-41de-a819-da3f6fdea226",
+      "telegram_message_id": 380,
+      "posted_at": "2026-11-29T22:32:40+00:00",
+      "grade": "متصرف من الدرجة الثانية لفائدة كلية الاقتصاد والتدبير تاوريرت",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques/cef43fc6-3a1a-41de-a819-da3f6fdea226",
+      "exam_date": "2026-12-02",
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/8baabd444e8ecb551c7b0e0008439d9e.png"
+    },
+    {
+      "key": "ep:9a6b053c-47a5-4d3a-8a0e-ac1c5fcb6e69#CONVOQUES",
+      "reference_code": "C 44706/26",
+      "stage": "CONVOQUES",
+      "administration": "جامعة محمد الأول - وجدة",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/9a6b053c-47a5-4d3a-8a0e-ac1c5fcb6e69",
+      "telegram_message_id": 381,
+      "posted_at": "2026-11-29T22:32:46+00:00",
+      "grade": "متصرف من الدرجة الثانية لفائدة كلية العلوم والتقنيات تاوريرت",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques/9a6b053c-47a5-4d3a-8a0e-ac1c5fcb6e69",
+      "exam_date": "2026-12-02",
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/8baabd444e8ecb551c7b0e0008439d9e.png"
     }
   ],
   "seeded_sources": [
@@ -12271,6 +12299,14 @@
     "ep:59a5fc04-8d23-43c1-88f9-86e9551c306f": {
       "added": "2026-11-29",
       "checked": "2026-11-29T00:02:46+00:00"
+    },
+    "ep:9a6b053c-47a5-4d3a-8a0e-ac1c5fcb6e69": {
+      "added": "2026-11-29",
+      "checked": "2026-11-29T22:32:00+00:00"
+    },
+    "ep:cef43fc6-3a1a-41de-a819-da3f6fdea226": {
+      "added": "2026-11-29",
+      "checked": "2026-11-29T22:32:02+00:00"
     }
   },
   "last_discovery": "2026-11-29",
