@@ -322,10 +322,10 @@ def fetch_image(url: str | None) -> tuple[str, bytes, str] | None:
 # Instead we draw them on a 16:9 card: enlarged at most MAX_UPSCALE times with a
 # high-quality filter, centred, with the green and red band of the emblem card.
 CARD_SIZE = (960, 540)
-LOGO_BOX = (0.78, 0.66)  # the logo may use this share of the logo area
-MAX_UPSCALE = 3.0
+LOGO_BOX = (0.86, 0.80)  # the logo may use this share of the logo area
+MAX_UPSCALE = 4.0
 # Raqib identity band at the bottom of every card.
-BRAND_BAND_HEIGHT = 96
+BRAND_BAND_HEIGHT = 80
 BRAND_BG = (10, 15, 30)  # night navy (site background)
 BRAND_TEAL, BRAND_BLUE = (94, 234, 212), (37, 99, 235)
 BRAND_LINE = 5  # teal to blue line above the band
@@ -365,6 +365,23 @@ def _brand_band(width: int):
     return band
 
 
+def _trim(logo):
+    """Cut the white or transparent margins many portal logos carry, so the real logo
+    (not its padding) is what gets enlarged."""
+    from PIL import Image, ImageChops
+
+    flat = Image.new("RGB", logo.size, (255, 255, 255))
+    flat.paste(logo, mask=logo.getchannel("A"))
+    diff = ImageChops.difference(flat, Image.new("RGB", logo.size, (255, 255, 255)))
+    box = diff.convert("L").point(lambda v: 255 if v > 14 else 0).getbbox()
+    if not box:
+        return logo  # blank image: keep it as it is
+    pad = 2
+    box = (max(0, box[0] - pad), max(0, box[1] - pad),
+           min(logo.width, box[2] + pad), min(logo.height, box[3] + pad))
+    return logo.crop(box) if box != (0, 0, logo.width, logo.height) else logo
+
+
 def logo_card(raw: bytes) -> bytes | None:
     """Branded PNG card: the logo centred and sharp, the Raqib band at the bottom.
     None if the image cannot be read."""
@@ -379,6 +396,7 @@ def logo_card(raw: bytes) -> bytes | None:
         logo = ImageOps.exif_transpose(logo).convert("RGBA")
     except Exception:  # noqa: BLE001 (broken or unusual file: send it as it is)
         return None
+    logo = _trim(logo)
     w, h = CARD_SIZE
     area_h = h - BRAND_BAND_HEIGHT
     scale = min(LOGO_BOX[0] * w / logo.width, LOGO_BOX[1] * area_h / logo.height, MAX_UPSCALE)
