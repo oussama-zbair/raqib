@@ -48,11 +48,11 @@ const convocationRows = [
           <p class="lead">{{ t("hero.subtitle") }}</p>
           <p class="tagline">{{ t("hero.tagline") }}</p>
           <div class="cta-row">
-            <a :href="channelUrl" target="_blank" rel="noopener" class="btn btn-primary">
-              ✈️ {{ t("hero.ctaPrimary") }}
+            <a :href="channelUrl" target="_blank" rel="noopener" class="btn btn-telegram">
+              <BrandIcon name="telegram" /> {{ t("hero.ctaPrimary") }}
             </a>
             <a :href="whatsappUrl" target="_blank" rel="noopener" class="btn btn-whatsapp">
-              💬 {{ t("hero.ctaWhatsapp") }}
+              <BrandIcon name="whatsapp" /> {{ t("hero.ctaWhatsapp") }}
             </a>
             <NuxtLink to="/competitions" class="btn btn-ghost">{{ t("hero.ctaSecondary") }}</NuxtLink>
           </div>
@@ -156,8 +156,8 @@ const convocationRows = [
         </div>
       </div>
       <div class="cta-row" style="justify-content: center; margin-top: 28px">
-        <a :href="channelUrl" target="_blank" rel="noopener" class="btn btn-primary">✈️ {{ t("hero.ctaPrimary") }}</a>
-        <a :href="whatsappUrl" target="_blank" rel="noopener" class="btn btn-whatsapp">💬 {{ t("hero.ctaWhatsapp") }}</a>
+        <a :href="channelUrl" target="_blank" rel="noopener" class="btn btn-telegram"><BrandIcon name="telegram" /> {{ t("hero.ctaPrimary") }}</a>
+        <a :href="whatsappUrl" target="_blank" rel="noopener" class="btn btn-whatsapp"><BrandIcon name="whatsapp" /> {{ t("hero.ctaWhatsapp") }}</a>
       </div>
     </section>
 
