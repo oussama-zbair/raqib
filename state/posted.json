@@ -3367,6 +3367,60 @@
       "city": null,
       "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/87425aa5b1c57f6e44880cdb6828d23e.png",
       "official_url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/61006ad1-8cdf-4386-be5b-b1a3fcce98b8"
+    },
+    {
+      "id": "C 44734/26",
+      "reference_code": "C 44734/26",
+      "administration": "الوكالة الحضرية لوادي الذهب أوسرد",
+      "grade": "مهندس معماري",
+      "post_count": 1,
+      "deadline": "2026-11-30",
+      "exam_date": null,
+      "urls": [
+        "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/7a067110-eb46-4c15-b12f-bfff189a431c"
+      ],
+      "telegram_message_id": 375,
+      "posted_at": "2026-11-29T00:04:44+00:00",
+      "specialty": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/e1233e3195b3616a941bea2c46c6e1f3.png",
+      "official_url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/7a067110-eb46-4c15-b12f-bfff189a431c"
+    },
+    {
+      "id": "C 44662/26",
+      "reference_code": "C 44662/26",
+      "administration": "إقليم بولمان",
+      "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
+      "post_count": 8,
+      "deadline": "2026-11-30",
+      "exam_date": "2026-12-27",
+      "urls": [
+        "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/202fdbb1-e902-4179-bafa-50e95cd181b3"
+      ],
+      "telegram_message_id": 376,
+      "posted_at": "2026-11-29T00:04:48+00:00",
+      "specialty": "الهندسة المدنية او الاشغال العمومية / الانظمة المعلوماتية أو التنمية المعلوماتية أو الشبكة المعلوماتية",
+      "city": "بولمان",
+      "logo_url": null,
+      "official_url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/202fdbb1-e902-4179-bafa-50e95cd181b3"
+    },
+    {
+      "id": "C 44582/26",
+      "reference_code": "C 44582/26",
+      "administration": "إقليم بولمان",
+      "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
+      "post_count": 3,
+      "deadline": "2026-11-30",
+      "exam_date": "2026-12-27",
+      "urls": [
+        "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/ebbcc173-f644-4bd5-9643-86cce4abfc14"
+      ],
+      "telegram_message_id": 377,
+      "posted_at": "2026-11-29T00:04:53+00:00",
+      "specialty": "الهندسة المدنية او الاشغال العمومية او الاشغال الكبرى / التدبير المعلوماتي او تطوير المعلوميات أو الانظمة والشبكات المعلوماتية",
+      "city": "بولمان",
+      "logo_url": null,
+      "official_url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/ebbcc173-f644-4bd5-9643-86cce4abfc14"
     }
   ],
   "stages": [
@@ -10070,6 +10124,174 @@
       "exam_date": "2026-12-06",
       "city": null,
       "logo_url": null
+    },
+    {
+      "key": "ep:7a067110-eb46-4c15-b12f-bfff189a431c#CONVOQUES",
+      "reference_code": "C 44734/26",
+      "stage": "CONVOQUES",
+      "administration": "الوكالة الحضرية لوادي الذهب أوسرد",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/7a067110-eb46-4c15-b12f-bfff189a431c",
+      "telegram_message_id": 363,
+      "posted_at": "2026-11-29T00:03:27+00:00",
+      "grade": "مهندس معماري",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques/7a067110-eb46-4c15-b12f-bfff189a431c",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/e1233e3195b3616a941bea2c46c6e1f3.png"
+    },
+    {
+      "key": "ep:202fdbb1-e902-4179-bafa-50e95cd181b3#CONVOQUES",
+      "reference_code": "C 44662/26",
+      "stage": "CONVOQUES",
+      "administration": "إقليم بولمان",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/202fdbb1-e902-4179-bafa-50e95cd181b3",
+      "telegram_message_id": 364,
+      "posted_at": "2026-11-29T00:03:32+00:00",
+      "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques/202fdbb1-e902-4179-bafa-50e95cd181b3",
+      "exam_date": "2026-12-27",
+      "city": "بولمان",
+      "logo_url": null
+    },
+    {
+      "key": "ep:ebbcc173-f644-4bd5-9643-86cce4abfc14#CONVOQUES",
+      "reference_code": "C 44582/26",
+      "stage": "CONVOQUES",
+      "administration": "إقليم بولمان",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/ebbcc173-f644-4bd5-9643-86cce4abfc14",
+      "telegram_message_id": 365,
+      "posted_at": "2026-11-29T00:03:37+00:00",
+      "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques/ebbcc173-f644-4bd5-9643-86cce4abfc14",
+      "exam_date": "2026-12-27",
+      "city": "بولمان",
+      "logo_url": null
+    },
+    {
+      "key": "ep:d565309c-3507-4e51-8e97-51382c5c8f37#CONVOQUES",
+      "reference_code": "C 44293/26",
+      "stage": "CONVOQUES",
+      "administration": "إقليم بولمان",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/d565309c-3507-4e51-8e97-51382c5c8f37",
+      "telegram_message_id": 366,
+      "posted_at": "2026-11-29T00:03:41+00:00",
+      "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques/d565309c-3507-4e51-8e97-51382c5c8f37",
+      "exam_date": "2026-12-20",
+      "city": "بولمان",
+      "logo_url": null
+    },
+    {
+      "key": "ep:7a067110-eb46-4c15-b12f-bfff189a431c#CONVOQUES_ORAL",
+      "reference_code": "C 44734/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "الوكالة الحضرية لوادي الذهب أوسرد",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/7a067110-eb46-4c15-b12f-bfff189a431c",
+      "telegram_message_id": 367,
+      "posted_at": "2026-11-29T00:03:46+00:00",
+      "grade": "مهندس معماري",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/7a067110-eb46-4c15-b12f-bfff189a431c",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/e1233e3195b3616a941bea2c46c6e1f3.png"
+    },
+    {
+      "key": "ep:202fdbb1-e902-4179-bafa-50e95cd181b3#CONVOQUES_ORAL",
+      "reference_code": "C 44662/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "إقليم بولمان",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/202fdbb1-e902-4179-bafa-50e95cd181b3",
+      "telegram_message_id": 368,
+      "posted_at": "2026-11-29T00:03:51+00:00",
+      "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/202fdbb1-e902-4179-bafa-50e95cd181b3",
+      "exam_date": null,
+      "city": "بولمان",
+      "logo_url": null
+    },
+    {
+      "key": "ep:ebbcc173-f644-4bd5-9643-86cce4abfc14#CONVOQUES_ORAL",
+      "reference_code": "C 44582/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "إقليم بولمان",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/ebbcc173-f644-4bd5-9643-86cce4abfc14",
+      "telegram_message_id": 369,
+      "posted_at": "2026-11-29T00:03:56+00:00",
+      "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/ebbcc173-f644-4bd5-9643-86cce4abfc14",
+      "exam_date": null,
+      "city": "بولمان",
+      "logo_url": null
+    },
+    {
+      "key": "ep:d565309c-3507-4e51-8e97-51382c5c8f37#CONVOQUES_ORAL",
+      "reference_code": "C 44293/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "إقليم بولمان",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/d565309c-3507-4e51-8e97-51382c5c8f37",
+      "telegram_message_id": 370,
+      "posted_at": "2026-11-29T00:04:01+00:00",
+      "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/d565309c-3507-4e51-8e97-51382c5c8f37",
+      "exam_date": null,
+      "city": "بولمان",
+      "logo_url": null
+    },
+    {
+      "key": "ep:7a067110-eb46-4c15-b12f-bfff189a431c#RESULTATS",
+      "reference_code": "C 44734/26",
+      "stage": "RESULTATS",
+      "administration": "الوكالة الحضرية لوادي الذهب أوسرد",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/7a067110-eb46-4c15-b12f-bfff189a431c",
+      "telegram_message_id": 371,
+      "posted_at": "2026-11-29T00:04:06+00:00",
+      "grade": "مهندس معماري",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/7a067110-eb46-4c15-b12f-bfff189a431c",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/e1233e3195b3616a941bea2c46c6e1f3.png"
+    },
+    {
+      "key": "ep:202fdbb1-e902-4179-bafa-50e95cd181b3#RESULTATS",
+      "reference_code": "C 44662/26",
+      "stage": "RESULTATS",
+      "administration": "إقليم بولمان",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/202fdbb1-e902-4179-bafa-50e95cd181b3",
+      "telegram_message_id": 372,
+      "posted_at": "2026-11-29T00:04:11+00:00",
+      "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/202fdbb1-e902-4179-bafa-50e95cd181b3",
+      "exam_date": null,
+      "city": "بولمان",
+      "logo_url": null
+    },
+    {
+      "key": "ep:ebbcc173-f644-4bd5-9643-86cce4abfc14#RESULTATS",
+      "reference_code": "C 44582/26",
+      "stage": "RESULTATS",
+      "administration": "إقليم بولمان",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/ebbcc173-f644-4bd5-9643-86cce4abfc14",
+      "telegram_message_id": 373,
+      "posted_at": "2026-11-29T00:04:29+00:00",
+      "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/ebbcc173-f644-4bd5-9643-86cce4abfc14",
+      "exam_date": null,
+      "city": "بولمان",
+      "logo_url": null
+    },
+    {
+      "key": "ep:d565309c-3507-4e51-8e97-51382c5c8f37#RESULTATS",
+      "reference_code": "C 44293/26",
+      "stage": "RESULTATS",
+      "administration": "إقليم بولمان",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/d565309c-3507-4e51-8e97-51382c5c8f37",
+      "telegram_message_id": 374,
+      "posted_at": "2026-11-29T00:04:34+00:00",
+      "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/d565309c-3507-4e51-8e97-51382c5c8f37",
+      "exam_date": null,
+      "city": "بولمان",
+      "logo_url": null
     }
   ],
   "seeded_sources": [
@@ -12021,9 +12243,17 @@
     "ep:20f92ab6-cc0e-417a-95d6-650e9b20b8d0": {
       "added": "2026-11-28",
       "checked": "2026-11-28T23:01:38+00:00"
+    },
+    "ep:aa90e398-b68d-4be2-bd37-041e07450705": {
+      "added": "2026-11-29",
+      "checked": "2026-11-29T00:02:45+00:00"
+    },
+    "ep:59a5fc04-8d23-43c1-88f9-86e9551c306f": {
+      "added": "2026-11-29",
+      "checked": "2026-11-29T00:02:46+00:00"
     }
   },
-  "last_discovery": "2026-11-28",
+  "last_discovery": "2026-11-29",
   "send_failures": {},
   "last_digest_slot": "2026-11-28-night",
   "last_digest_at": "2026-11-28T21:02:28+00:00",
@@ -12045,6 +12275,8 @@
     "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/87b605bb-dc49-4e5b-be91-0a2cd6cf4ce1": "2026-11-26",
     "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/9395394d-7ee1-4fc4-91b4-eaef7941978d": "2026-11-27",
     "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/622d5caa-33b1-45c2-91e3-3f872efa8207": "2026-11-27",
-    "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/281409c2-0a49-4ddd-a84d-1c94c45da65e": "2026-11-27"
+    "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/281409c2-0a49-4ddd-a84d-1c94c45da65e": "2026-11-27",
+    "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/aa90e398-b68d-4be2-bd37-041e07450705": "2026-11-29",
+    "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/59a5fc04-8d23-43c1-88f9-86e9551c306f": "2026-11-29"
   }
 }
