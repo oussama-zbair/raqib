@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T14:35:28+00:00",
+ "updated_at": "2026-11-30T15:06:57+00:00",
  "channel": "https://t.me/RaqibEmploi",
  "sources": [
   {
@@ -9,12 +9,56 @@
   }
  ],
  "stats": {
-  "open": 165,
-  "posted_total": 197,
-  "stage_posts_total": 205,
-  "followed": 509
+  "open": 167,
+  "posted_total": 199,
+  "stage_posts_total": 212,
+  "followed": 515
  },
  "concours": [
+  {
+   "id": "ep:7b110073-f65c-4352-99aa-170a9ed429d4",
+   "code": "C 45038/26",
+   "administration": "بنك المغرب",
+   "grade": "تقني الصيانة",
+   "title": "تقني الصيانة",
+   "family": "تقني",
+   "scale": null,
+   "specialty": null,
+   "posts": 1,
+   "deadline": "2026-12-14",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/logo-200.png",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/7b110073-f65c-4352-99aa-170a9ed429d4",
+   "tags": [
+    "تقني"
+   ],
+   "stages": [
+    "AVIS"
+   ],
+   "posted_at": "2026-11-30T15:05:00+00:00"
+  },
+  {
+   "id": "ep:bc3499b9-bd28-4a2a-ae93-38901772c492",
+   "code": "C 45036/26",
+   "administration": "بنك المغرب",
+   "grade": "مراقب التدبير",
+   "title": "مراقب التدبير",
+   "family": "مراقب",
+   "scale": null,
+   "specialty": null,
+   "posts": 1,
+   "deadline": "2026-12-14",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/logo-200.png",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/bc3499b9-bd28-4a2a-ae93-38901772c492",
+   "tags": [],
+   "stages": [
+    "AVIS"
+   ],
+   "posted_at": "2026-11-30T15:04:55+00:00"
+  },
   {
    "id": "ep:3416d51f-4f4d-44c2-8d89-9bbdfe75f6e6",
    "code": "C 45027/26",
@@ -1562,7 +1606,7 @@
    "posted_at": "2026-11-26T17:04:42+00:00"
   },
   {
-   "id": "ep:bd7643c2-1ee8-4a5c-8b93-577068cc6814",
+   "id": "ep:dc5dba52-bc56-45e1-9d30-504dbf5832eb",
    "code": "C 44941/26",
    "administration": "إقليم بولمان - الرميلة",
    "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
@@ -1967,7 +2011,7 @@
    "posted_at": "2026-11-26T14:12:12+00:00"
   },
   {
-   "id": "ep:9533bf08-01f6-43d8-a4ec-22554f0dc3e3",
+   "id": "ep:a85ded0c-df8c-4beb-be8f-ea0d420f104d",
    "code": "C 44966/26",
    "administration": "جامعة محمد الأول - وجدة",
    "grade": "أستاذ محاضر لفائدة المدرسة العليا للتربية والتكوين وجدة.",
@@ -2749,7 +2793,7 @@
    "posted_at": "2026-11-26T00:05:38+00:00"
   },
   {
-   "id": "ep:98f8f5aa-a77c-4571-8490-2ecfd8f0404f",
+   "id": "ep:2fef0122-6371-4de3-af5f-54385044d832",
    "code": "C 44716/26",
    "administration": "الوكالة الوطنية للدعم الاجتماعي",
    "grade": "تقني متخصص في البناء",
@@ -2825,7 +2869,7 @@
    "posted_at": "2026-11-25T19:35:28+00:00"
   },
   {
-   "id": "ep:8a811d71-5f0c-4516-a54b-cdd421929da1",
+   "id": "ep:593d3e98-64cc-4a18-99b5-56564e510a9a",
    "code": "C 44916/26",
    "administration": "إقليم تاونات",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -2966,7 +3010,7 @@
    "posted_at": "2026-11-25T19:34:47+00:00"
   },
   {
-   "id": "ep:ccb9b405-58f7-453e-bb03-72ff84e5c365",
+   "id": "ep:a7e52309-7e1c-4474-b637-1f5cf0e47b4c",
    "code": "C 44897/26",
    "administration": "إقليم الحاجب - اكوراي",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -3775,7 +3819,7 @@
    "posted_at": "2026-11-25T18:24:59+00:00"
   },
   {
-   "id": "ep:aa5a7bf0-c8ed-4221-bff0-de210c2b0d44",
+   "id": "ep:7ba78629-d145-41b6-b873-e1202bf0e3be",
    "code": "C 44889/26",
    "administration": "شركة المنشآت الرياضية لطنجة ش.م",
    "grade": "تقني تيار قوي",
@@ -4275,7 +4319,7 @@
    "posted_at": "2026-11-25T04:47:00+00:00"
   },
   {
-   "id": "ep:aa40ad09-1cb6-4408-b1a7-7507ee9673ed",
+   "id": "ep:a308f369-e882-4c42-871d-acb07d5c6d2e",
    "code": "C 44679/26",
    "administration": "جامعة شعيب الدكالي - الجديدة",
    "grade": "Technicien de 3ème grade",
@@ -4569,6 +4613,104 @@
   }
  ],
  "updates": [
+  {
+   "id": "ep:78213ebc-6540-4ee1-8732-f5b9d4219945",
+   "stage": "RESULTATS",
+   "administration": "وزارة الداخلية -المديرية العامة للوقاية المدنية-",
+   "grade": "مهندس دولة من الدرجة الأولى - سُلمْ 11",
+   "title": "مهندس دولة",
+   "family": "مهندس",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/d3d9446802a44259755d38e6d163e820-20261016142634.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/78213ebc-6540-4ee1-8732-f5b9d4219945",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/78213ebc-6540-4ee1-8732-f5b9d4219945",
+   "posted_at": "2026-11-30T15:04:43+00:00"
+  },
+  {
+   "id": "ep:e34e4927-aed7-464a-b3c1-1bb29706f230",
+   "stage": "CONVOQUES_ORAL",
+   "administration": "جامعة ابن زهر - أكادير",
+   "grade": "أستاذ محاضر بالمدرسة العليا للتكنولوجيا بكلميم informatique, sciences de données et intelligence artificielle",
+   "title": "أستاذ محاضر",
+   "family": "أستاذ",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/673d4e683bf65fbf906fa190831359e7.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/e34e4927-aed7-464a-b3c1-1bb29706f230",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/e34e4927-aed7-464a-b3c1-1bb29706f230",
+   "posted_at": "2026-11-30T15:04:38+00:00"
+  },
+  {
+   "id": "ep:befa89a5-55b0-4e5b-8812-e082c52fe085",
+   "stage": "CONVOQUES_ORAL",
+   "administration": "جامعة محمد الأول - وجدة",
+   "grade": "أستاذ محاضر لفائدة كلية الطب والصيدلة وطب الاسنان وجدة.",
+   "title": "أستاذ محاضر",
+   "family": "أستاذ",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/8baabd444e8ecb551c7b0e0008439d9e.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/befa89a5-55b0-4e5b-8812-e082c52fe085",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/befa89a5-55b0-4e5b-8812-e082c52fe085",
+   "posted_at": "2026-11-30T15:04:27+00:00"
+  },
+  {
+   "id": "ep:ea9f30e9-8414-4e27-8624-f38195cc0957",
+   "stage": "CONVOQUES_ORAL",
+   "administration": "جامعة ابن زهر - أكادير",
+   "grade": "أساتذة محاضرين بكلية الطب و الصيدلة بأكادير",
+   "title": "أساتذة محاضرين",
+   "family": "أساتذة",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/673d4e683bf65fbf906fa190831359e7.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/ea9f30e9-8414-4e27-8624-f38195cc0957",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/ea9f30e9-8414-4e27-8624-f38195cc0957",
+   "posted_at": "2026-11-30T15:04:22+00:00"
+  },
+  {
+   "id": "ep:de75ee8c-0b47-4749-9581-7c6d1623242b",
+   "stage": "CONVOQUES_ORAL",
+   "administration": "وزارة الداخلية -عمالة إقليم سطات-",
+   "grade": "مهندس دولة من الدرجة الأولى - سُلمْ 11",
+   "title": "مهندس دولة",
+   "family": "مهندس",
+   "exam_date": null,
+   "city": "سطات",
+   "logo": null,
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/de75ee8c-0b47-4749-9581-7c6d1623242b",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/de75ee8c-0b47-4749-9581-7c6d1623242b",
+   "posted_at": "2026-11-30T15:04:17+00:00"
+  },
+  {
+   "id": "ep:9d205f6e-1f57-4b08-81c3-21c3808e3597",
+   "stage": "CONVOQUES",
+   "administration": "جامعة ابن زهر - أكادير",
+   "grade": "أساتذة محاضرين بكلية الطب و الصيدلة بأكادير",
+   "title": "أساتذة محاضرين",
+   "family": "أساتذة",
+   "exam_date": "2026-12-10",
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/673d4e683bf65fbf906fa190831359e7.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques/9d205f6e-1f57-4b08-81c3-21c3808e3597",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/9d205f6e-1f57-4b08-81c3-21c3808e3597",
+   "posted_at": "2026-11-30T15:04:12+00:00"
+  },
+  {
+   "id": "ep:5bf568c4-55ee-408a-a6bb-96718da04d99",
+   "stage": "CONVOQUES",
+   "administration": "جامعة محمد الأول - وجدة",
+   "grade": "مهندس دولة من الدرجة الاولى لفائدة المدرسة العليا للتكنولوجيا بالناظور.",
+   "title": "مهندس دولة",
+   "family": "مهندس",
+   "exam_date": "2026-12-02",
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/logo-381.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques/5bf568c4-55ee-408a-a6bb-96718da04d99",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/5bf568c4-55ee-408a-a6bb-96718da04d99",
+   "posted_at": "2026-11-30T15:04:07+00:00"
+  },
   {
    "id": "ep:ef9dab6d-6871-4151-8f69-79ac4682f143",
    "stage": "CONVOQUES_ORAL",
