@@ -3796,7 +3796,8 @@
       "deadline": "2026-12-14",
       "exam_date": null,
       "urls": [
-        "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/8f0d6214-37ab-49ab-9b3a-7d9333556ec3"
+        "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/8f0d6214-37ab-49ab-9b3a-7d9333556ec3",
+        "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/9a766fa5-efa3-40f5-b5a2-d1cfa4974685"
       ],
       "telegram_message_id": 448,
       "posted_at": "2026-11-30T16:34:51+00:00",
@@ -11781,6 +11782,96 @@
       "exam_date": null,
       "city": null,
       "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/87425aa5b1c57f6e44880cdb6828d23e.png"
+    },
+    {
+      "key": "ep:9808a8f0-aff3-4620-80b2-d8e6771ace04#CONVOQUES",
+      "reference_code": "C 43915/26",
+      "stage": "CONVOQUES",
+      "administration": "جامعة سيدي محمد بن عبد الله -فاس-",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/9808a8f0-aff3-4620-80b2-d8e6771ace04",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T17:32:22+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:9808a8f0-aff3-4620-80b2-d8e6771ace04#CONVOQUES_ORAL",
+      "reference_code": "C 43915/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة سيدي محمد بن عبد الله -فاس-",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/9808a8f0-aff3-4620-80b2-d8e6771ace04",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T17:32:22+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:ae486d38-6c6c-4abb-b5ec-1e7a7e3a6c03#CONVOQUES_ORAL",
+      "reference_code": "C 44477/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة مولاي اسماعيل - مكناس",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/ae486d38-6c6c-4abb-b5ec-1e7a7e3a6c03",
+      "telegram_message_id": 455,
+      "posted_at": "2026-11-30T17:33:25+00:00",
+      "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/ae486d38-6c6c-4abb-b5ec-1e7a7e3a6c03",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/logo-384.png"
+    },
+    {
+      "key": "ep:ad0fa54a-0454-44a1-8fe9-85561280f851#CONVOQUES_ORAL",
+      "reference_code": "C 44358/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "وكالة المغرب العربي للأنباء",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/ad0fa54a-0454-44a1-8fe9-85561280f851",
+      "telegram_message_id": 456,
+      "posted_at": "2026-11-30T17:33:33+00:00",
+      "grade": "موظب الصوت",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/ad0fa54a-0454-44a1-8fe9-85561280f851",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/6f59685b4fe2992cd891e3fc14452b3c.png"
+    },
+    {
+      "key": "ep:0a78b284-d7a6-4527-9a25-90998b4842d3#CONVOQUES_ORAL",
+      "reference_code": "C 44357/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "وكالة المغرب العربي للأنباء",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/0a78b284-d7a6-4527-9a25-90998b4842d3",
+      "telegram_message_id": 457,
+      "posted_at": "2026-11-30T17:33:39+00:00",
+      "grade": "طباع معلوماتي",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/0a78b284-d7a6-4527-9a25-90998b4842d3",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/6f59685b4fe2992cd891e3fc14452b3c.png"
+    },
+    {
+      "key": "ep:68d0e5d7-99c6-44a3-a4d5-c808835eba31#CONVOQUES_ORAL",
+      "reference_code": "C 44356/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "وكالة المغرب العربي للأنباء",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/68d0e5d7-99c6-44a3-a4d5-c808835eba31",
+      "telegram_message_id": 458,
+      "posted_at": "2026-11-30T17:33:45+00:00",
+      "grade": "إطار متخصص في التكوين",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/68d0e5d7-99c6-44a3-a4d5-c808835eba31",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/6f59685b4fe2992cd891e3fc14452b3c.png"
+    },
+    {
+      "key": "ep:9808a8f0-aff3-4620-80b2-d8e6771ace04#RESULTATS",
+      "reference_code": "C 43915/26",
+      "stage": "RESULTATS",
+      "administration": "جامعة سيدي محمد بن عبد الله -فاس-",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/9808a8f0-aff3-4620-80b2-d8e6771ace04",
+      "telegram_message_id": 459,
+      "posted_at": "2026-11-30T17:33:52+00:00",
+      "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/9808a8f0-aff3-4620-80b2-d8e6771ace04",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/3594e48789e2a5929f096ef6d133a51c.jpg"
     }
   ],
   "seeded_sources": [

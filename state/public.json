@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T17:04:31+00:00",
+ "updated_at": "2026-11-30T17:33:57+00:00",
  "channel": "https://t.me/RaqibEmploi",
  "sources": [
   {
@@ -11,7 +11,7 @@
  "stats": {
   "open": 177,
   "posted_total": 209,
-  "stage_posts_total": 227,
+  "stage_posts_total": 232,
   "followed": 525
  },
  "concours": [
@@ -104,7 +104,7 @@
    "posted_at": "2026-11-30T17:04:10+00:00"
   },
   {
-   "id": "ep:8f0d6214-37ab-49ab-9b3a-7d9333556ec3",
+   "id": "ep:9a766fa5-efa3-40f5-b5a2-d1cfa4974685",
    "code": "C 45047/26",
    "administration": "مجموعة المعهد العالي للتجارة وإدارة المقاولات",
    "grade": "متصرف من الدرجة الثالثة - سُلمْ 10",
@@ -197,7 +197,7 @@
    "posted_at": "2026-11-30T16:34:33+00:00"
   },
   {
-   "id": "ep:ef6bd300-5866-42dd-a9a9-25ea8ab2076d",
+   "id": "ep:c4823027-c6fc-4169-a7ef-d872f1cb2e73",
    "code": "C 45043/26",
    "administration": "مجموعة المعهد العالي للتجارة وإدارة المقاولات",
    "grade": "أستاذ محاضر من الدرجة أ - سُلمْ 11",
@@ -421,7 +421,7 @@
    "posted_at": "2026-11-30T11:07:21+00:00"
   },
   {
-   "id": "ep:33e3bb7a-5bd8-4270-b404-ebe6b802f1e1",
+   "id": "ep:c88aa65a-8335-45fa-a3a3-ec04b7c4b870",
    "code": "C 45020/26",
    "administration": "الوكالة المغربية لمكافحة المنشطات",
    "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
@@ -623,7 +623,7 @@
    "posted_at": "2026-11-29T00:04:53+00:00"
   },
   {
-   "id": "ep:202fdbb1-e902-4179-bafa-50e95cd181b3",
+   "id": "ep:ebbcc173-f644-4bd5-9643-86cce4abfc14",
    "code": "C 44662/26",
    "administration": "إقليم بولمان",
    "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
@@ -1788,7 +1788,7 @@
    "posted_at": "2026-11-26T17:33:10+00:00"
   },
   {
-   "id": "ep:ace1070f-f3a5-46df-947c-0372143baeb4",
+   "id": "ep:baf06523-83ae-45a3-bb1a-3144e273d7e5",
    "code": "C 44983/26",
    "administration": "إقليم الحوز",
    "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
@@ -2922,7 +2922,7 @@
    "posted_at": "2026-11-26T10:05:29+00:00"
   },
   {
-   "id": "ep:9c94d268-16e7-4f46-9c9d-b1a429f8ea50",
+   "id": "ep:770a12fe-e1a1-4bb9-8a7d-f6ca4c8152fb",
    "code": "C 44931/26",
    "administration": "جامعة مولاي اسماعيل - مكناس",
    "grade": "أستاذ محاضر من الدرجة أ - سُلمْ 11",
@@ -3019,7 +3019,7 @@
    "posted_at": "2026-11-26T00:05:38+00:00"
   },
   {
-   "id": "ep:98f8f5aa-a77c-4571-8490-2ecfd8f0404f",
+   "id": "ep:2fef0122-6371-4de3-af5f-54385044d832",
    "code": "C 44716/26",
    "administration": "الوكالة الوطنية للدعم الاجتماعي",
    "grade": "تقني متخصص في البناء",
@@ -3305,7 +3305,7 @@
    "posted_at": "2026-11-25T19:34:32+00:00"
   },
   {
-   "id": "ep:3f6d3934-2b54-4ccb-934e-67ec66e7f762",
+   "id": "ep:d520bc73-bcf0-4974-af85-7b6af7c7c40f",
    "code": "C 44884/26",
    "administration": "إقليم تازة - تازة",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -3374,7 +3374,7 @@
    "posted_at": "2026-11-25T19:03:47+00:00"
   },
   {
-   "id": "ep:a7c4e6a7-7c33-4ec3-a00e-97c83892d659",
+   "id": "ep:3d0d7c43-34b5-4e4b-ba57-02da6200dbd0",
    "code": "C 44870/26",
    "administration": "إقليم برشيد - برشيد",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -3420,7 +3420,7 @@
    "posted_at": "2026-11-25T19:03:38+00:00"
   },
   {
-   "id": "ep:35a928ed-d8e5-4555-8daf-fa89a806a698",
+   "id": "ep:c7259a97-09c2-4050-893a-c2226569266d",
    "code": "C 44868/26",
    "administration": "إقليم الخميسات - الزحيلكة",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -4626,7 +4626,7 @@
    "posted_at": "2026-11-25T04:47:00+00:00"
   },
   {
-   "id": "ep:b7f02f9d-4b66-4dcd-8365-f3b1001009c1",
+   "id": "ep:f13bac44-60cc-4ed5-897a-905111afbeb2",
    "code": "C 44743/26",
    "administration": "وزارة العدل",
    "grade": "محرر قضائي من الدرجة الرابعة - سُلمْ 8",
@@ -4839,6 +4839,76 @@
   }
  ],
  "updates": [
+  {
+   "id": "ep:9808a8f0-aff3-4620-80b2-d8e6771ace04",
+   "stage": "RESULTATS",
+   "administration": "جامعة سيدي محمد بن عبد الله -فاس-",
+   "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
+   "title": "تقني",
+   "family": "تقني",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/3594e48789e2a5929f096ef6d133a51c.jpg",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/9808a8f0-aff3-4620-80b2-d8e6771ace04",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/9808a8f0-aff3-4620-80b2-d8e6771ace04",
+   "posted_at": "2026-11-30T17:33:52+00:00"
+  },
+  {
+   "id": "ep:68d0e5d7-99c6-44a3-a4d5-c808835eba31",
+   "stage": "CONVOQUES_ORAL",
+   "administration": "وكالة المغرب العربي للأنباء",
+   "grade": "إطار متخصص في التكوين",
+   "title": "إطار متخصص في التكوين",
+   "family": "إطار",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/6f59685b4fe2992cd891e3fc14452b3c.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/68d0e5d7-99c6-44a3-a4d5-c808835eba31",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/68d0e5d7-99c6-44a3-a4d5-c808835eba31",
+   "posted_at": "2026-11-30T17:33:45+00:00"
+  },
+  {
+   "id": "ep:0a78b284-d7a6-4527-9a25-90998b4842d3",
+   "stage": "CONVOQUES_ORAL",
+   "administration": "وكالة المغرب العربي للأنباء",
+   "grade": "طباع معلوماتي",
+   "title": "طباع معلوماتي",
+   "family": "طباع",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/6f59685b4fe2992cd891e3fc14452b3c.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/0a78b284-d7a6-4527-9a25-90998b4842d3",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/0a78b284-d7a6-4527-9a25-90998b4842d3",
+   "posted_at": "2026-11-30T17:33:39+00:00"
+  },
+  {
+   "id": "ep:ad0fa54a-0454-44a1-8fe9-85561280f851",
+   "stage": "CONVOQUES_ORAL",
+   "administration": "وكالة المغرب العربي للأنباء",
+   "grade": "موظب الصوت",
+   "title": "موظب الصوت",
+   "family": "موظب",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/6f59685b4fe2992cd891e3fc14452b3c.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/ad0fa54a-0454-44a1-8fe9-85561280f851",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/ad0fa54a-0454-44a1-8fe9-85561280f851",
+   "posted_at": "2026-11-30T17:33:33+00:00"
+  },
+  {
+   "id": "ep:ae486d38-6c6c-4abb-b5ec-1e7a7e3a6c03",
+   "stage": "CONVOQUES_ORAL",
+   "administration": "جامعة مولاي اسماعيل - مكناس",
+   "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
+   "title": "تقني",
+   "family": "تقني",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/logo-384.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/ae486d38-6c6c-4abb-b5ec-1e7a7e3a6c03",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/ae486d38-6c6c-4abb-b5ec-1e7a7e3a6c03",
+   "posted_at": "2026-11-30T17:33:25+00:00"
+  },
   {
    "id": "ep:6a3dcda7-cec2-410e-91ba-7d5d7dcfc305",
    "stage": "RESULTATS",
