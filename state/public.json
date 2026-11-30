@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T21:33:09+00:00",
+ "updated_at": "2026-11-30T22:03:11+00:00",
  "channel": "https://t.me/RaqibEmploi",
  "sources": [
   {
@@ -16,8 +16,8 @@
  "stats": {
   "open": 177,
   "posted_total": 209,
-  "stage_posts_total": 244,
-  "followed": 526,
+  "stage_posts_total": 247,
+  "followed": 527,
   "students": 10
  },
  "concours": [
@@ -203,7 +203,7 @@
    "posted_at": "2026-11-30T16:34:33+00:00"
   },
   {
-   "id": "ep:ef6bd300-5866-42dd-a9a9-25ea8ab2076d",
+   "id": "ep:c4823027-c6fc-4169-a7ef-d872f1cb2e73",
    "code": "C 45043/26",
    "administration": "مجموعة المعهد العالي للتجارة وإدارة المقاولات",
    "grade": "أستاذ محاضر من الدرجة أ - سُلمْ 11",
@@ -427,7 +427,7 @@
    "posted_at": "2026-11-30T11:07:21+00:00"
   },
   {
-   "id": "ep:33e3bb7a-5bd8-4270-b404-ebe6b802f1e1",
+   "id": "ep:c88aa65a-8335-45fa-a3a3-ec04b7c4b870",
    "code": "C 45020/26",
    "administration": "الوكالة المغربية لمكافحة المنشطات",
    "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
@@ -629,7 +629,7 @@
    "posted_at": "2026-11-29T00:04:53+00:00"
   },
   {
-   "id": "ep:202fdbb1-e902-4179-bafa-50e95cd181b3",
+   "id": "ep:ebbcc173-f644-4bd5-9643-86cce4abfc14",
    "code": "C 44662/26",
    "administration": "إقليم بولمان",
    "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
@@ -1794,7 +1794,7 @@
    "posted_at": "2026-11-26T17:33:10+00:00"
   },
   {
-   "id": "ep:ace1070f-f3a5-46df-947c-0372143baeb4",
+   "id": "ep:baf06523-83ae-45a3-bb1a-3144e273d7e5",
    "code": "C 44983/26",
    "administration": "إقليم الحوز",
    "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
@@ -2928,7 +2928,7 @@
    "posted_at": "2026-11-26T10:05:29+00:00"
   },
   {
-   "id": "ep:770a12fe-e1a1-4bb9-8a7d-f6ca4c8152fb",
+   "id": "ep:9c94d268-16e7-4f46-9c9d-b1a429f8ea50",
    "code": "C 44931/26",
    "administration": "جامعة مولاي اسماعيل - مكناس",
    "grade": "أستاذ محاضر من الدرجة أ - سُلمْ 11",
@@ -3025,7 +3025,7 @@
    "posted_at": "2026-11-26T00:05:38+00:00"
   },
   {
-   "id": "ep:2fef0122-6371-4de3-af5f-54385044d832",
+   "id": "ep:98f8f5aa-a77c-4571-8490-2ecfd8f0404f",
    "code": "C 44716/26",
    "administration": "الوكالة الوطنية للدعم الاجتماعي",
    "grade": "تقني متخصص في البناء",
@@ -3101,7 +3101,7 @@
    "posted_at": "2026-11-25T19:35:28+00:00"
   },
   {
-   "id": "ep:593d3e98-64cc-4a18-99b5-56564e510a9a",
+   "id": "ep:8a811d71-5f0c-4516-a54b-cdd421929da1",
    "code": "C 44916/26",
    "administration": "إقليم تاونات",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -3242,7 +3242,7 @@
    "posted_at": "2026-11-25T19:34:47+00:00"
   },
   {
-   "id": "ep:a5b90bf5-4086-434c-b948-8880d9adb947",
+   "id": "ep:ccb9b405-58f7-453e-bb03-72ff84e5c365",
    "code": "C 44897/26",
    "administration": "إقليم الحاجب - اكوراي",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -3380,7 +3380,7 @@
    "posted_at": "2026-11-25T19:03:47+00:00"
   },
   {
-   "id": "ep:3d0d7c43-34b5-4e4b-ba57-02da6200dbd0",
+   "id": "ep:a7c4e6a7-7c33-4ec3-a00e-97c83892d659",
    "code": "C 44870/26",
    "administration": "إقليم برشيد - برشيد",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -4051,7 +4051,7 @@
    "posted_at": "2026-11-25T18:24:59+00:00"
   },
   {
-   "id": "ep:7ba78629-d145-41b6-b873-e1202bf0e3be",
+   "id": "ep:48737302-a809-41b9-a23d-03980d4b9460",
    "code": "C 44889/26",
    "administration": "شركة المنشآت الرياضية لطنجة ش.م",
    "grade": "تقني تيار قوي",
@@ -4551,7 +4551,7 @@
    "posted_at": "2026-11-25T04:47:00+00:00"
   },
   {
-   "id": "ep:aa40ad09-1cb6-4408-b1a7-7507ee9673ed",
+   "id": "ep:a308f369-e882-4c42-871d-acb07d5c6d2e",
    "code": "C 44679/26",
    "administration": "جامعة شعيب الدكالي - الجديدة",
    "grade": "Technicien de 3ème grade",
@@ -4632,7 +4632,7 @@
    "posted_at": "2026-11-25T04:47:00+00:00"
   },
   {
-   "id": "ep:b7f02f9d-4b66-4dcd-8365-f3b1001009c1",
+   "id": "ep:f13bac44-60cc-4ed5-897a-905111afbeb2",
    "code": "C 44743/26",
    "administration": "وزارة العدل",
    "grade": "محرر قضائي من الدرجة الرابعة - سُلمْ 8",
@@ -4680,7 +4680,7 @@
    "posted_at": "2026-11-25T04:47:00+00:00"
   },
   {
-   "id": "ep:254a4ccc-b3d1-43d0-8b7d-a23d818766b2",
+   "id": "ep:06f2df84-0753-47a3-95b9-4aa040df8c72",
    "code": "C 44886/26",
    "administration": "وزارة الصحة والحماية الاجتماعية",
    "grade": "مساعد تقني من الدرجة الثانية",
@@ -4703,7 +4703,7 @@
    "posted_at": "2026-11-25T04:47:00+00:00"
   },
   {
-   "id": "ep:254a4ccc-b3d1-43d0-8b7d-a23d818766b2",
+   "id": "ep:06f2df84-0753-47a3-95b9-4aa040df8c72",
    "code": "C 44887/26",
    "administration": "وزارة الصحة والحماية الاجتماعية",
    "grade": "مساعد تقني من الدرجة الثانية",
@@ -4845,6 +4845,48 @@
   }
  ],
  "updates": [
+  {
+   "id": "ep:03c3b576-76cc-46b2-a13d-68111923e267",
+   "stage": "RESULTATS",
+   "administration": "صندوق التضامن ضد الوقائع الكارثية",
+   "grade": "رئيس مصلحة الدعم",
+   "title": "رئيس مصلحة الدعم",
+   "family": "رئيس",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/1b37ccf0af47b9a40f23baf6815a12cf.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/03c3b576-76cc-46b2-a13d-68111923e267",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/03c3b576-76cc-46b2-a13d-68111923e267",
+   "posted_at": "2026-11-30T22:03:03+00:00"
+  },
+  {
+   "id": "ep:17562f89-017f-4db6-adc6-306a55847b6b",
+   "stage": "RESULTATS",
+   "administration": "صندوق التضامن ضد الوقائع الكارثية",
+   "grade": "رئيس مصلحة المخاطر المناخية",
+   "title": "رئيس مصلحة المخاطر المناخية",
+   "family": "رئيس",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/1b37ccf0af47b9a40f23baf6815a12cf.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/17562f89-017f-4db6-adc6-306a55847b6b",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/17562f89-017f-4db6-adc6-306a55847b6b",
+   "posted_at": "2026-11-30T22:02:58+00:00"
+  },
+  {
+   "id": "ep:07bc3a5a-8c00-4fed-b44a-25fd1cc224fc",
+   "stage": "CONVOQUES_ORAL",
+   "administration": "صندوق التضامن ضد الوقائع الكارثية",
+   "grade": "إطار التأمين وإعادة التأمين",
+   "title": "إطار التأمين وإعادة التأمين",
+   "family": "إطار",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/1b37ccf0af47b9a40f23baf6815a12cf.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/07bc3a5a-8c00-4fed-b44a-25fd1cc224fc",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/07bc3a5a-8c00-4fed-b44a-25fd1cc224fc",
+   "posted_at": "2026-11-30T22:02:51+00:00"
+  },
   {
    "id": "ep:a9d3275d-1471-4b72-af28-037f55258b0a",
    "stage": "RESULTATS",

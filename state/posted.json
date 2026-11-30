@@ -12180,6 +12180,68 @@
       "exam_date": null,
       "city": null,
       "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/ac34679b8508bac0f26614bd35cc0a34.png"
+    },
+    {
+      "key": "ep:03c3b576-76cc-46b2-a13d-68111923e267#CONVOQUES_ORAL",
+      "reference_code": "C 42960/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "صندوق التضامن ضد الوقائع الكارثية",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/03c3b576-76cc-46b2-a13d-68111923e267",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T22:01:53+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:17562f89-017f-4db6-adc6-306a55847b6b#CONVOQUES_ORAL",
+      "reference_code": "C 42958/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "صندوق التضامن ضد الوقائع الكارثية",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/17562f89-017f-4db6-adc6-306a55847b6b",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T22:01:54+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:07bc3a5a-8c00-4fed-b44a-25fd1cc224fc#CONVOQUES_ORAL",
+      "reference_code": "C 42952/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "صندوق التضامن ضد الوقائع الكارثية",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/07bc3a5a-8c00-4fed-b44a-25fd1cc224fc",
+      "telegram_message_id": 472,
+      "posted_at": "2026-11-30T22:02:51+00:00",
+      "grade": "إطار التأمين وإعادة التأمين",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/07bc3a5a-8c00-4fed-b44a-25fd1cc224fc",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/1b37ccf0af47b9a40f23baf6815a12cf.png"
+    },
+    {
+      "key": "ep:17562f89-017f-4db6-adc6-306a55847b6b#RESULTATS",
+      "reference_code": "C 42958/26",
+      "stage": "RESULTATS",
+      "administration": "صندوق التضامن ضد الوقائع الكارثية",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/17562f89-017f-4db6-adc6-306a55847b6b",
+      "telegram_message_id": 473,
+      "posted_at": "2026-11-30T22:02:58+00:00",
+      "grade": "رئيس مصلحة المخاطر المناخية",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/17562f89-017f-4db6-adc6-306a55847b6b",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/1b37ccf0af47b9a40f23baf6815a12cf.png"
+    },
+    {
+      "key": "ep:03c3b576-76cc-46b2-a13d-68111923e267#RESULTATS",
+      "reference_code": "C 42960/26",
+      "stage": "RESULTATS",
+      "administration": "صندوق التضامن ضد الوقائع الكارثية",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/03c3b576-76cc-46b2-a13d-68111923e267",
+      "telegram_message_id": 474,
+      "posted_at": "2026-11-30T22:03:03+00:00",
+      "grade": "رئيس مصلحة الدعم",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/03c3b576-76cc-46b2-a13d-68111923e267",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/1b37ccf0af47b9a40f23baf6815a12cf.png"
     }
   ],
   "seeded_sources": [
@@ -14292,6 +14354,10 @@
     "ep:18c656b1-f2d8-4b0f-b988-09bc5efc9537": {
       "added": "2026-11-30",
       "checked": "2026-11-30T18:32:03+00:00"
+    },
+    "ep:07bc3a5a-8c00-4fed-b44a-25fd1cc224fc": {
+      "added": "2026-11-30",
+      "checked": "2026-11-30T22:01:51+00:00"
     }
   },
   "last_discovery": "2026-11-30",
