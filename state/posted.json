@@ -12088,12 +12088,71 @@
       "exam_date": null,
       "city": null,
       "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/87425aa5b1c57f6e44880cdb6828d23e.png"
+    },
+    {
+      "key": "ep:aa8b7550-630a-4869-8d71-7fb11794c80b#CONVOQUES",
+      "reference_code": "C 43247/26",
+      "stage": "CONVOQUES",
+      "administration": "الشركة الجهوية متعددة الخدمات طنجة - تطوان - الحسيمة",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/aa8b7550-630a-4869-8d71-7fb11794c80b",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:02:06+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:aa8b7550-630a-4869-8d71-7fb11794c80b#CONVOQUES_ORAL",
+      "reference_code": "C 43247/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "الشركة الجهوية متعددة الخدمات طنجة - تطوان - الحسيمة",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/aa8b7550-630a-4869-8d71-7fb11794c80b",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:02:06+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:801f574d-6324-4338-a5d5-de2ebd3c797e#CONVOQUES",
+      "reference_code": "C 43869/26",
+      "stage": "CONVOQUES",
+      "administration": "الشركة الجهوية متعددة الخدمات طنجة - تطوان - الحسيمة",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/801f574d-6324-4338-a5d5-de2ebd3c797e",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:02:07+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:801f574d-6324-4338-a5d5-de2ebd3c797e#RESULTATS",
+      "reference_code": "C 43869/26",
+      "stage": "RESULTATS",
+      "administration": "الشركة الجهوية متعددة الخدمات طنجة - تطوان - الحسيمة",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/801f574d-6324-4338-a5d5-de2ebd3c797e",
+      "telegram_message_id": 469,
+      "posted_at": "2026-11-30T19:02:57+00:00",
+      "grade": "20 وظيفة",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/801f574d-6324-4338-a5d5-de2ebd3c797e",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/ac34679b8508bac0f26614bd35cc0a34.png"
+    },
+    {
+      "key": "ep:aa8b7550-630a-4869-8d71-7fb11794c80b#RESULTATS",
+      "reference_code": "C 43247/26",
+      "stage": "RESULTATS",
+      "administration": "الشركة الجهوية متعددة الخدمات طنجة - تطوان - الحسيمة",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/aa8b7550-630a-4869-8d71-7fb11794c80b",
+      "telegram_message_id": 470,
+      "posted_at": "2026-11-30T19:03:02+00:00",
+      "grade": "مشرفو خدمة الزبناء",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/aa8b7550-630a-4869-8d71-7fb11794c80b",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/ac34679b8508bac0f26614bd35cc0a34.png"
     }
   ],
   "seeded_sources": [
     "emploi-public.ma:etab_publics",
     "emploi-public.ma:collec",
-    "emploi-public.ma:service_etat"
+    "emploi-public.ma:service_etat",
+    "student:tawjihnet.net"
   ],
   "tracked": {
     "ep:a1c6e668-6fb2-470a-818c-6d6b8d5f574d": {
@@ -14205,6 +14264,228 @@
   "send_failures": {},
   "last_digest_slot": "2026-11-30-pm",
   "last_digest_at": "2026-11-30T15:05:00+00:00",
+  "students": [
+    {
+      "url": "https://www.tawjihnet.net/preselection-profs-crmef-men-gov-17953-postes-2026/",
+      "source": "tawjihnet.net",
+      "title": "Présélection Profs CRMEF Men Gov 17953 Postes 2026",
+      "summary": "وزارة التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل التعليم مباريات ولوج المراكز الجهوية لمهن التربية والتكوين نتائج إنتقاء مباريات ولوج سلك تأهيل أطر التدريس بالمراكز الجهوية لمهن التربية والتكوين للتوظيف في…",
+      "kind": "LISTE",
+      "published": "2026-11-27T14:52:32+00:00",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:03:09+00:00",
+      "seeded": true
+    },
+    {
+      "url": "https://www.tawjihnet.net/inscription-campus-france-maroc-tcf-2026-2027/",
+      "source": "tawjihnet.net",
+      "title": "inscription Campus France Maroc TCF 2026 2027",
+      "summary": "Etranger: études en France Campus France Maroc Procédure et calendrier 2026 / 2027 للراغبين في متابعة الدراسة بفرنسا الموسم المقبل 2027 -2028 Calendrier TCF et Procédure Campus France 2027 TCF DAP – TCF TP – DELF – DALF…",
+      "kind": "BAC",
+      "published": "2026-11-27T12:38:41+00:00",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:03:09+00:00",
+      "seeded": true
+    },
+    {
+      "url": "https://www.tawjihnet.net/men-gov-concours-crmef-specialistes-1759-postes-2026-2027/",
+      "source": "tawjihnet.net",
+      "title": "Men gov Concours CRMEF Spécialistes 1759 postes 2026 2027",
+      "summary": "وزارة التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل التعليم مباريات ولوج المراكز الجهوية لمهن التربية والتكوين مباريات ولوج سلك تكوين أطر المختصين بالمراكز الجهوية لمهن التربية والتكوين للتوظيف في الدرجة…",
+      "kind": "BAC",
+      "published": "2026-11-24T23:55:00+00:00",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:03:09+00:00",
+      "seeded": true
+    },
+    {
+      "url": "https://www.tawjihnet.net/concours-agregation-maroc-france-session-2027/",
+      "source": "tawjihnet.net",
+      "title": "Concours Agrégation Maroc France session 2027",
+      "summary": "وزارة التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل مباريات التبريز للتربية والتكوين – دورة 2027 Concours Agrégation Session 2027 Maths – Physique- Chimie- Electricité -Mécanique – Informatique Français…",
+      "kind": "BAC",
+      "published": "2026-11-17T22:51:00+00:00",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:03:09+00:00",
+      "seeded": true
+    },
+    {
+      "url": "https://www.tawjihnet.net/listes-dattente-medecine-pharmacie-dentaire-2026-2027/",
+      "source": "tawjihnet.net",
+      "title": "Listes d’attente Médecine Pharmacie dentaire 2026 2027",
+      "summary": "Résultats Médecine Pharmacie dentaire FMP FMD Téléchargement PDF Listes d’attente Listes d’attente Concours FMP FMD 2026/2027 CONCOURS COMMUN Facultés MÉDECINE, PHARMACIE ET DENTAIRE لوائح الانتظار مباراة ولوج كليات…",
+      "kind": "LISTE",
+      "published": "2026-11-16T23:45:00+00:00",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:03:09+00:00",
+      "seeded": true
+    },
+    {
+      "url": "https://www.tawjihnet.net/men-gov-concours-crmef-professeurs-15590-postes-2026-2027/",
+      "source": "tawjihnet.net",
+      "title": "Men gov concours CRMEF Professeurs 17953 postes 2026 2027",
+      "summary": "وزارة التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل التعليم مباريات ولوج المراكز الجهوية لمهن التربية والتكوين مباريات ولوج سلك تأهيل أطر التدريس بالمراكز الجهوية لمهن التربية والتكوين للتوظيف في الدرجة…",
+      "kind": "BAC",
+      "published": "2026-11-15T23:40:00+00:00",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:03:09+00:00",
+      "seeded": true
+    },
+    {
+      "url": "https://www.tawjihnet.net/resultats-2eme-session-ens-meknes-bac-licence-education-prescolaire-s1-2026-2027/",
+      "source": "tawjihnet.net",
+      "title": "Résultats 2eme Session ENS Meknès Bac Licence Education Préscolaire S1 2026 2027",
+      "summary": "Ecole Normale Supérieure de Meknes المدرسة العليا للاساتدة بمكناس ENS Meknes CLE S1 2026 – 2027 Résultats Définitifs 2eme Session Concours Licence en Education Préscolaire الاجازة في التربية التعليم الأولي بالبكالوريا…",
+      "kind": "LISTE",
+      "published": "2026-11-01T18:18:26+00:00",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:03:09+00:00",
+      "seeded": true
+    },
+    {
+      "url": "https://www.tawjihnet.net/preselection-2eme-session-ens-meknes-bac-licence-education-prescolaire-s1-2026-2027/",
+      "source": "tawjihnet.net",
+      "title": "Présélection 2eme Session ENS Meknès Bac Licence Education Préscolaire S1 2026 2027",
+      "summary": "Ecole Normale Supérieure de Meknes المدرسة العليا للاساتدة بمكناس ENS Meknes CLE S1 2026 – 2027 Présélection Oral 2eme Session Concours Licence en Education Préscolaire الاجازة في التربية التعليم الأولي بالبكالوريا جميع…",
+      "kind": "LISTE",
+      "published": "2026-10-20T15:05:18+00:00",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:03:09+00:00",
+      "seeded": true
+    },
+    {
+      "url": "https://www.tawjihnet.net/resultats-2eme-appel-esef-oujda-sciences-industrielles-s1-2026-2027/",
+      "source": "tawjihnet.net",
+      "title": "Résultats 2eme Appel ESEF Oujda Sciences Industrielles S1 2026 2027",
+      "summary": "Ecole Supérieure de l’Education et de la Formation Oujda Résultats Définitifs 2eme Appel ESEF Oujda licence Education S1 المدرسة العليا للتربية والتكوين بوجدة 2026 -2027الجولة الثانية نتائج مباراة ولوج الإجازة في…",
+      "kind": "LISTE",
+      "published": "2026-10-19T23:49:00+00:00",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:03:09+00:00",
+      "seeded": true
+    },
+    {
+      "url": "https://www.tawjihnet.net/resultats-definitifs-ispits-2026-2027-2/",
+      "source": "tawjihnet.net",
+      "title": "Résultats Définitifs ISPITS 2026 2027",
+      "summary": "Ministère de Santé Instituts Supérieurs professions infirmières مباراة ولوج المعاهد العليا للمهن التمريضية وتقنيات الصحة نتائج نهائية بعد الشفوي اللوائح الرئيسية و الانتظار ولوج سلك الإجازة 2026-2027 Bac : Résultats…",
+      "kind": "LISTE",
+      "published": "2026-10-14T18:41:00+00:00",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:03:09+00:00",
+      "seeded": true
+    },
+    {
+      "url": "https://www.tawjihnet.net/resultats-definitifs-eniad-berkane-cycle-preparatoire-2026-2027/",
+      "source": "tawjihnet.net",
+      "title": "Résultats Définitifs ENIAD Berkane Cycle Préparatoire 2026 2027",
+      "summary": "Université Mohammed 1er École Nationale de l’Intelligence Artificielle et du Digital ENIAD Berkane Bac ENIAD Berkane Résultats Définitifs ENIAD Concours d’accès Concours Cycle Préparatoire 2026 / 2027 Listes Principales…",
+      "kind": "LISTE",
+      "published": "2026-09-26T19:00:00+00:00",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:03:09+00:00",
+      "seeded": true
+    },
+    {
+      "url": "https://www.tawjihnet.net/resultats-definitifs-ensiasd-taroudant-cycle-preparatoire-2026-2027/",
+      "source": "tawjihnet.net",
+      "title": "Résultats Définitifs ENSIASD Taroudant Cycle Préparatoire 2026 2027",
+      "summary": "Université IBN Zohr Ecole Nationale Supérieure de l’Intelligence Artificielle et Sciences des Données Bac ENSIASD Taroudant Résultats Définitifs Concours Cycle Préparatoire 2026 / 2027 Résultats Définitifs ENSIASD…",
+      "kind": "LISTE",
+      "published": "2026-09-18T16:00:00+00:00",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:03:09+00:00",
+      "seeded": true
+    },
+    {
+      "url": "https://www.tawjihnet.net/academie-formation-metiers-golf-ofppt-anfmg-rabat-2026-2027/",
+      "source": "tawjihnet.net",
+      "title": "Académie Formation Métiers Golf OFPPT ANFMG Rabat 2026 2027",
+      "summary": "Académie de Formation dans les Métiers du Golf ANFMG (OFPPT)-Rabat أكاديمية الكولف التابعة لللتكوين المهني بدار السلام الرباط inscriptions sont actuellement toujours ouvertes 2026/2027 ولوج مستوى التقني متخصص- التقني –…",
+      "kind": "ETUDES",
+      "published": "2026-09-11T10:03:44+00:00",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:03:09+00:00",
+      "seeded": true
+    },
+    {
+      "url": "https://www.tawjihnet.net/resultats-definitifs-innia-settat-cycle-preparatoire-2026-2027/",
+      "source": "tawjihnet.net",
+      "title": "Résultats Définitifs INNIA Settat Cycle Préparatoire 2026 2027",
+      "summary": "Université Hassan 1er Institut National du Numérique et d’Intelligence Artificielle (INNIA) Concours INNIA Settat Résultats Définitifs concours d’accès Concours Cycle Préparatoire 2026 / 2027 نتائج نهائية اللائحة…",
+      "kind": "LISTE",
+      "published": "2026-08-01T17:24:00+00:00",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:03:09+00:00",
+      "seeded": true
+    },
+    {
+      "url": "https://www.tawjihnet.net/preselection-bac-eniad-berkane-cycle-preparatoire-2026-2027/",
+      "source": "tawjihnet.net",
+      "title": "Présélection Bac ENIAD Berkane Cycle Préparatoire 2026 2027",
+      "summary": "Université Mohammed 1er École Nationale de l’Intelligence Artificielle et du Digital ENIAD Berkane Bac ENIAD Berkane Présélection concours d’accès Concours Cycle Préparatoire 2026 / 2027 لحملة الباك نتائج إنتقاء ولوائح…",
+      "kind": "LISTE",
+      "published": "2026-07-24T11:00:00+00:00",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:03:09+00:00",
+      "seeded": true
+    },
+    {
+      "url": "https://www.tawjihnet.net/preselection-innia-settat-bac-cycle-preparatoire-2026-2027/",
+      "source": "tawjihnet.net",
+      "title": "Présélection INNIA Settat Bac Cycle Préparatoire 2026 2027",
+      "summary": "Université Hassan 1er Institut National du Numérique et d’Intelligence Artificielle (INNIA) Concours INNIA Settat Résultats de Présélection concours d’accès Concours Cycle Préparatoire 2026 / 2027 لحملة الباك 2026 او…",
+      "kind": "LISTE",
+      "published": "2026-07-22T22:05:14+00:00",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:03:09+00:00",
+      "seeded": true
+    },
+    {
+      "url": "https://www.tawjihnet.net/preselection-bac-ensiasd-taroudant-cycle-preparatoire-2026-2027/",
+      "source": "tawjihnet.net",
+      "title": "Présélection Bac ENSIASD Taroudant Cycle Préparatoire 2026 2027",
+      "summary": "Université IBN Zohr Ecole Nationale Supérieure de l’Intelligence Artificielle et Sciences des Données (ENSIASD) Bac ENSIASD Taroudant Résultats de Présélection concours d’accès Concours Cycle Préparatoire 2026 / 2027…",
+      "kind": "LISTE",
+      "published": "2026-07-21T19:26:58+00:00",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:03:09+00:00",
+      "seeded": true
+    },
+    {
+      "url": "https://www.tawjihnet.net/bac-innia-settat-concours-cycle-preparatoire-2026-2027/",
+      "source": "tawjihnet.net",
+      "title": "Bac INNIA Settat Concours Cycle Préparatoire 2026 2027",
+      "summary": "Université Hassan 1er Institut National du Numérique et d’Intelligence Artificielle (INNIA) Bac Concours INNIA Settat Avis de concours d’accès Concours Cycle Préparatoire 2026 / 2027 لحملة الباك 2026 او 2025 الشعب…",
+      "kind": "BAC",
+      "published": "2026-07-09T15:21:45+00:00",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:03:09+00:00",
+      "seeded": true
+    },
+    {
+      "url": "https://www.tawjihnet.net/bac-eniad-berkane-concours-cycle-preparatoire-2026-2027/",
+      "source": "tawjihnet.net",
+      "title": "Bac ENIAD Berkane Concours Cycle Préparatoire 2026 2027",
+      "summary": "Université Mohammed 1er École Nationale de l’Intelligence Artificielle et du Digital ENIAD Berkane Bac ENIAD Berkane Avis de concours d’accès Concours Cycle Préparatoire 2026 / 2027 لحملة الباك 2026 او 2025 الشعب…",
+      "kind": "BAC",
+      "published": "2026-06-23T16:51:09+00:00",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:03:09+00:00",
+      "seeded": true
+    },
+    {
+      "url": "https://www.tawjihnet.net/bac-ensiasd-taroudant-cycle-preparatoire-2026-2027/",
+      "source": "tawjihnet.net",
+      "title": "Bac ENSIASD Taroudant Cycle Préparatoire 2026 2027",
+      "summary": "Université IBN Zohr Ecole Nationale Supérieure de l’Intelligence Artificielle et Sciences des Données (ENSIASD) Bac ENSIASD Taroudant Avis de concours d’accès Concours Cycle Préparatoire 2026 / 2027 مباراة ولوج السنة 1…",
+      "kind": "BAC",
+      "published": "2026-06-20T21:47:34+00:00",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T19:03:09+00:00",
+      "seeded": true
+    }
+  ],
   "rejected": {
     "https://www.emploi-public.ma/fr/concours/details/03905d86-bfa2-4e5f-9173-f46289658267": "2026-11-25",
     "https://www.dreamjob.ma/emploi-public/resultats-concours/resultats-definitifs-concours-ministere-de-la-sante-2026-50-postes-a-dakhla-oued-eddahab/": "2026-11-25",

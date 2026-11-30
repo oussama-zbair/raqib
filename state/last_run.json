@@ -1,10 +1,12 @@
 {
-  "finished_at": "2026-11-30T18:33:07+00:00",
+  "finished_at": "2026-11-30T19:03:09+00:00",
   "sources": {
-    "emploi-public.ma": "ok (359 items)"
+    "emploi-public.ma": "ok (359 items)",
+    "tawjihnet.net": "ok (20 items)"
   },
   "posts": 2,
   "stage_posts": 2,
+  "student_posts": 0,
   "updates": 0,
   "whatsapp_cards": 0,
   "dry_run": false,

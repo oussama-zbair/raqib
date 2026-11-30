@@ -1,18 +1,24 @@
 {
- "updated_at": "2026-11-30T18:33:07+00:00",
+ "updated_at": "2026-11-30T19:03:09+00:00",
  "channel": "https://t.me/RaqibEmploi",
  "sources": [
   {
    "name": "emploi-public.ma",
    "url": "https://www.emploi-public.ma",
    "status": "ok (359 items)"
+  },
+  {
+   "name": "tawjihnet.net",
+   "url": "https://www.tawjihnet.net",
+   "status": "ok (20 items)"
   }
  ],
  "stats": {
   "open": 177,
   "posted_total": 209,
-  "stage_posts_total": 241,
-  "followed": 526
+  "stage_posts_total": 243,
+  "followed": 526,
+  "students": 10
  },
  "concours": [
   {
@@ -104,7 +110,7 @@
    "posted_at": "2026-11-30T17:04:10+00:00"
   },
   {
-   "id": "ep:8f0d6214-37ab-49ab-9b3a-7d9333556ec3",
+   "id": "ep:9a766fa5-efa3-40f5-b5a2-d1cfa4974685",
    "code": "C 45047/26",
    "administration": "مجموعة المعهد العالي للتجارة وإدارة المقاولات",
    "grade": "متصرف من الدرجة الثالثة - سُلمْ 10",
@@ -623,7 +629,7 @@
    "posted_at": "2026-11-29T00:04:53+00:00"
   },
   {
-   "id": "ep:ebbcc173-f644-4bd5-9643-86cce4abfc14",
+   "id": "ep:202fdbb1-e902-4179-bafa-50e95cd181b3",
    "code": "C 44662/26",
    "administration": "إقليم بولمان",
    "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
@@ -1832,7 +1838,7 @@
    "posted_at": "2026-11-26T17:04:42+00:00"
   },
   {
-   "id": "ep:bd7643c2-1ee8-4a5c-8b93-577068cc6814",
+   "id": "ep:dc5dba52-bc56-45e1-9d30-504dbf5832eb",
    "code": "C 44941/26",
    "administration": "إقليم بولمان - الرميلة",
    "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
@@ -2237,7 +2243,7 @@
    "posted_at": "2026-11-26T14:12:12+00:00"
   },
   {
-   "id": "ep:9533bf08-01f6-43d8-a4ec-22554f0dc3e3",
+   "id": "ep:a85ded0c-df8c-4beb-be8f-ea0d420f104d",
    "code": "C 44966/26",
    "administration": "جامعة محمد الأول - وجدة",
    "grade": "أستاذ محاضر لفائدة المدرسة العليا للتربية والتكوين وجدة.",
@@ -2855,7 +2861,7 @@
    "posted_at": "2026-11-26T11:04:41+00:00"
   },
   {
-   "id": "ep:87771aba-7e04-4a17-9562-533af23e2dc1",
+   "id": "ep:72ab927f-ed00-4aa4-a2f0-bd7609355ff1",
    "code": "C 44934/26",
    "administration": "صورياد القناة الثانية 2M",
    "grade": "تقني في الديكور",
@@ -3019,7 +3025,7 @@
    "posted_at": "2026-11-26T00:05:38+00:00"
   },
   {
-   "id": "ep:98f8f5aa-a77c-4571-8490-2ecfd8f0404f",
+   "id": "ep:2fef0122-6371-4de3-af5f-54385044d832",
    "code": "C 44716/26",
    "administration": "الوكالة الوطنية للدعم الاجتماعي",
    "grade": "تقني متخصص في البناء",
@@ -3236,7 +3242,7 @@
    "posted_at": "2026-11-25T19:34:47+00:00"
   },
   {
-   "id": "ep:a5b90bf5-4086-434c-b948-8880d9adb947",
+   "id": "ep:a7e52309-7e1c-4474-b637-1f5cf0e47b4c",
    "code": "C 44897/26",
    "administration": "إقليم الحاجب - اكوراي",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -3305,7 +3311,7 @@
    "posted_at": "2026-11-25T19:34:32+00:00"
   },
   {
-   "id": "ep:3f6d3934-2b54-4ccb-934e-67ec66e7f762",
+   "id": "ep:d520bc73-bcf0-4974-af85-7b6af7c7c40f",
    "code": "C 44884/26",
    "administration": "إقليم تازة - تازة",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -3374,7 +3380,7 @@
    "posted_at": "2026-11-25T19:03:47+00:00"
   },
   {
-   "id": "ep:a7c4e6a7-7c33-4ec3-a00e-97c83892d659",
+   "id": "ep:3d0d7c43-34b5-4e4b-ba57-02da6200dbd0",
    "code": "C 44870/26",
    "administration": "إقليم برشيد - برشيد",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -4045,7 +4051,7 @@
    "posted_at": "2026-11-25T18:24:59+00:00"
   },
   {
-   "id": "ep:48737302-a809-41b9-a23d-03980d4b9460",
+   "id": "ep:7ba78629-d145-41b6-b873-e1202bf0e3be",
    "code": "C 44889/26",
    "administration": "شركة المنشآت الرياضية لطنجة ش.م",
    "grade": "تقني تيار قوي",
@@ -4545,7 +4551,7 @@
    "posted_at": "2026-11-25T04:47:00+00:00"
   },
   {
-   "id": "ep:a308f369-e882-4c42-871d-acb07d5c6d2e",
+   "id": "ep:aa40ad09-1cb6-4408-b1a7-7507ee9673ed",
    "code": "C 44679/26",
    "administration": "جامعة شعيب الدكالي - الجديدة",
    "grade": "Technicien de 3ème grade",
@@ -4626,7 +4632,7 @@
    "posted_at": "2026-11-25T04:47:00+00:00"
   },
   {
-   "id": "ep:b7f02f9d-4b66-4dcd-8365-f3b1001009c1",
+   "id": "ep:f13bac44-60cc-4ed5-897a-905111afbeb2",
    "code": "C 44743/26",
    "administration": "وزارة العدل",
    "grade": "محرر قضائي من الدرجة الرابعة - سُلمْ 8",
@@ -4674,7 +4680,7 @@
    "posted_at": "2026-11-25T04:47:00+00:00"
   },
   {
-   "id": "ep:254a4ccc-b3d1-43d0-8b7d-a23d818766b2",
+   "id": "ep:06f2df84-0753-47a3-95b9-4aa040df8c72",
    "code": "C 44886/26",
    "administration": "وزارة الصحة والحماية الاجتماعية",
    "grade": "مساعد تقني من الدرجة الثانية",
@@ -4697,7 +4703,7 @@
    "posted_at": "2026-11-25T04:47:00+00:00"
   },
   {
-   "id": "ep:254a4ccc-b3d1-43d0-8b7d-a23d818766b2",
+   "id": "ep:06f2df84-0753-47a3-95b9-4aa040df8c72",
    "code": "C 44887/26",
    "administration": "وزارة الصحة والحماية الاجتماعية",
    "grade": "مساعد تقني من الدرجة الثانية",
@@ -4839,6 +4845,34 @@
   }
  ],
  "updates": [
+  {
+   "id": "ep:aa8b7550-630a-4869-8d71-7fb11794c80b",
+   "stage": "RESULTATS",
+   "administration": "الشركة الجهوية متعددة الخدمات طنجة - تطوان - الحسيمة",
+   "grade": "مشرفو خدمة الزبناء",
+   "title": "مشرفو خدمة الزبناء",
+   "family": "مشرفو",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/ac34679b8508bac0f26614bd35cc0a34.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/aa8b7550-630a-4869-8d71-7fb11794c80b",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/aa8b7550-630a-4869-8d71-7fb11794c80b",
+   "posted_at": "2026-11-30T19:03:02+00:00"
+  },
+  {
+   "id": "ep:801f574d-6324-4338-a5d5-de2ebd3c797e",
+   "stage": "RESULTATS",
+   "administration": "الشركة الجهوية متعددة الخدمات طنجة - تطوان - الحسيمة",
+   "grade": "20 وظيفة",
+   "title": "20 وظيفة",
+   "family": "20",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/ac34679b8508bac0f26614bd35cc0a34.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/801f574d-6324-4338-a5d5-de2ebd3c797e",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/801f574d-6324-4338-a5d5-de2ebd3c797e",
+   "posted_at": "2026-11-30T19:02:57+00:00"
+  },
   {
    "id": "ep:b6f99e06-4032-4352-9cc7-20511395a1fd",
    "stage": "RESULTATS",
@@ -8212,6 +8246,88 @@
    "pdf": null,
    "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/7f327bcd-7a8e-478b-a282-c729fcbec86d",
    "posted_at": "2026-11-25T19:02:36+00:00"
+  }
+ ],
+ "students": [
+  {
+   "url": "https://www.tawjihnet.net/preselection-profs-crmef-men-gov-17953-postes-2026/",
+   "title": "Présélection Profs CRMEF Men Gov 17953 Postes 2026",
+   "summary": "وزارة التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل التعليم مباريات ولوج المراكز الجهوية لمهن التربية والتكوين نتائج إنتقاء مباريات ولوج سلك تأهيل أطر التدريس بالمراكز الجهوية لمهن التربية والتكوين للتوظيف في…",
+   "kind": "LISTE",
+   "source": "tawjihnet.net",
+   "published": "2026-11-27T14:52:32+00:00"
+  },
+  {
+   "url": "https://www.tawjihnet.net/inscription-campus-france-maroc-tcf-2026-2027/",
+   "title": "inscription Campus France Maroc TCF 2026 2027",
+   "summary": "Etranger: études en France Campus France Maroc Procédure et calendrier 2026 / 2027 للراغبين في متابعة الدراسة بفرنسا الموسم المقبل 2027 -2028 Calendrier TCF et Procédure Campus France 2027 TCF DAP – TCF TP – DELF – DALF…",
+   "kind": "BAC",
+   "source": "tawjihnet.net",
+   "published": "2026-11-27T12:38:41+00:00"
+  },
+  {
+   "url": "https://www.tawjihnet.net/men-gov-concours-crmef-specialistes-1759-postes-2026-2027/",
+   "title": "Men gov Concours CRMEF Spécialistes 1759 postes 2026 2027",
+   "summary": "وزارة التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل التعليم مباريات ولوج المراكز الجهوية لمهن التربية والتكوين مباريات ولوج سلك تكوين أطر المختصين بالمراكز الجهوية لمهن التربية والتكوين للتوظيف في الدرجة…",
+   "kind": "BAC",
+   "source": "tawjihnet.net",
+   "published": "2026-11-24T23:55:00+00:00"
+  },
+  {
+   "url": "https://www.tawjihnet.net/concours-agregation-maroc-france-session-2027/",
+   "title": "Concours Agrégation Maroc France session 2027",
+   "summary": "وزارة التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل مباريات التبريز للتربية والتكوين – دورة 2027 Concours Agrégation Session 2027 Maths – Physique- Chimie- Electricité -Mécanique – Informatique Français…",
+   "kind": "BAC",
+   "source": "tawjihnet.net",
+   "published": "2026-11-17T22:51:00+00:00"
+  },
+  {
+   "url": "https://www.tawjihnet.net/listes-dattente-medecine-pharmacie-dentaire-2026-2027/",
+   "title": "Listes d’attente Médecine Pharmacie dentaire 2026 2027",
+   "summary": "Résultats Médecine Pharmacie dentaire FMP FMD Téléchargement PDF Listes d’attente Listes d’attente Concours FMP FMD 2026/2027 CONCOURS COMMUN Facultés MÉDECINE, PHARMACIE ET DENTAIRE لوائح الانتظار مباراة ولوج كليات…",
+   "kind": "LISTE",
+   "source": "tawjihnet.net",
+   "published": "2026-11-16T23:45:00+00:00"
+  },
+  {
+   "url": "https://www.tawjihnet.net/men-gov-concours-crmef-professeurs-15590-postes-2026-2027/",
+   "title": "Men gov concours CRMEF Professeurs 17953 postes 2026 2027",
+   "summary": "وزارة التربية الوطنية والتعليم الأولي والتكوين المهني والتأهيل التعليم مباريات ولوج المراكز الجهوية لمهن التربية والتكوين مباريات ولوج سلك تأهيل أطر التدريس بالمراكز الجهوية لمهن التربية والتكوين للتوظيف في الدرجة…",
+   "kind": "BAC",
+   "source": "tawjihnet.net",
+   "published": "2026-11-15T23:40:00+00:00"
+  },
+  {
+   "url": "https://www.tawjihnet.net/resultats-2eme-session-ens-meknes-bac-licence-education-prescolaire-s1-2026-2027/",
+   "title": "Résultats 2eme Session ENS Meknès Bac Licence Education Préscolaire S1 2026 2027",
+   "summary": "Ecole Normale Supérieure de Meknes المدرسة العليا للاساتدة بمكناس ENS Meknes CLE S1 2026 – 2027 Résultats Définitifs 2eme Session Concours Licence en Education Préscolaire الاجازة في التربية التعليم الأولي بالبكالوريا…",
+   "kind": "LISTE",
+   "source": "tawjihnet.net",
+   "published": "2026-11-01T18:18:26+00:00"
+  },
+  {
+   "url": "https://www.tawjihnet.net/preselection-2eme-session-ens-meknes-bac-licence-education-prescolaire-s1-2026-2027/",
+   "title": "Présélection 2eme Session ENS Meknès Bac Licence Education Préscolaire S1 2026 2027",
+   "summary": "Ecole Normale Supérieure de Meknes المدرسة العليا للاساتدة بمكناس ENS Meknes CLE S1 2026 – 2027 Présélection Oral 2eme Session Concours Licence en Education Préscolaire الاجازة في التربية التعليم الأولي بالبكالوريا جميع…",
+   "kind": "LISTE",
+   "source": "tawjihnet.net",
+   "published": "2026-10-20T15:05:18+00:00"
+  },
+  {
+   "url": "https://www.tawjihnet.net/resultats-2eme-appel-esef-oujda-sciences-industrielles-s1-2026-2027/",
+   "title": "Résultats 2eme Appel ESEF Oujda Sciences Industrielles S1 2026 2027",
+   "summary": "Ecole Supérieure de l’Education et de la Formation Oujda Résultats Définitifs 2eme Appel ESEF Oujda licence Education S1 المدرسة العليا للتربية والتكوين بوجدة 2026 -2027الجولة الثانية نتائج مباراة ولوج الإجازة في…",
+   "kind": "LISTE",
+   "source": "tawjihnet.net",
+   "published": "2026-10-19T23:49:00+00:00"
+  },
+  {
+   "url": "https://www.tawjihnet.net/resultats-definitifs-ispits-2026-2027-2/",
+   "title": "Résultats Définitifs ISPITS 2026 2027",
+   "summary": "Ministère de Santé Instituts Supérieurs professions infirmières مباراة ولوج المعاهد العليا للمهن التمريضية وتقنيات الصحة نتائج نهائية بعد الشفوي اللوائح الرئيسية و الانتظار ولوج سلك الإجازة 2026-2027 Bac : Résultats…",
+   "kind": "LISTE",
+   "source": "tawjihnet.net",
+   "published": "2026-10-14T18:41:00+00:00"
   }
  ]
 }
