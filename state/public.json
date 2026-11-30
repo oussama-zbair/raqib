@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T23:32:43+00:00",
+ "updated_at": "2026-11-30T00:04:51+00:00",
  "channel": "https://t.me/RaqibEmploi",
  "sources": [
   {
@@ -9,12 +9,89 @@
   }
  ],
  "stats": {
-  "open": 157,
-  "posted_total": 185,
-  "stage_posts_total": 178,
-  "followed": 490
+  "open": 156,
+  "posted_total": 188,
+  "stage_posts_total": 190,
+  "followed": 493
  },
  "concours": [
+  {
+   "id": "ep:461e83cd-b47e-4e71-9588-1f1241299320",
+   "code": "C 44772/26",
+   "administration": "جامعة سيدي محمد بن عبد الله -فاس-",
+   "grade": "أستاذ محاضر من الدرجة أ - سُلمْ 11",
+   "title": "أستاذ محاضر",
+   "family": "أستاذ",
+   "scale": 11,
+   "specialty": "Phytochimie / Physiologie et Santé / Génie des Procédés et Environnement",
+   "posts": 4,
+   "deadline": "2026-12-01",
+   "exam_date": "2026-12-09",
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/3594e48789e2a5929f096ef6d133a51c.jpg",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/461e83cd-b47e-4e71-9588-1f1241299320",
+   "tags": [
+    "صحة",
+    "تعليم"
+   ],
+   "stages": [
+    "AVIS",
+    "CONVOQUES",
+    "CONVOQUES_ORAL",
+    "RESULTATS"
+   ],
+   "posted_at": "2026-11-30T00:04:51+00:00"
+  },
+  {
+   "id": "ep:8eafd34e-04cd-4cc4-8a48-2e67a7e0aa43",
+   "code": "C 44813/26",
+   "administration": "المعهد المغربي للتقييس",
+   "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
+   "title": "تقني",
+   "family": "تقني",
+   "scale": 8,
+   "specialty": null,
+   "posts": 1,
+   "deadline": "2026-12-01",
+   "exam_date": "2026-12-05",
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/d3c6d3aed3e827d873d651d287224723.png",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/8eafd34e-04cd-4cc4-8a48-2e67a7e0aa43",
+   "tags": [
+    "تقني"
+   ],
+   "stages": [
+    "AVIS",
+    "CONVOQUES",
+    "CONVOQUES_ORAL",
+    "RESULTATS"
+   ],
+   "posted_at": "2026-11-30T00:04:45+00:00"
+  },
+  {
+   "id": "ep:5ca2f9b3-3d5e-409f-a46e-692dc1610914",
+   "code": "C 44814/26",
+   "administration": "المكتب الوطني للهيدروكربورات و المعادن",
+   "grade": "مدير(Expert en évaluation et en développement de projet miniers)",
+   "title": "مدير",
+   "family": "مدير",
+   "scale": null,
+   "specialty": null,
+   "posts": 1,
+   "deadline": "2026-12-01",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/55b8bcefb4f4d08ea3e300aa4d54db00.png",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/5ca2f9b3-3d5e-409f-a46e-692dc1610914",
+   "tags": [],
+   "stages": [
+    "AVIS",
+    "CONVOQUES",
+    "CONVOQUES_ORAL",
+    "RESULTATS"
+   ],
+   "posted_at": "2026-11-30T00:04:39+00:00"
+  },
   {
    "id": "ep:d565309c-3507-4e51-8e97-51382c5c8f37",
    "code": "C 44293/26",
@@ -70,7 +147,7 @@
    "posted_at": "2026-11-29T00:04:53+00:00"
   },
   {
-   "id": "ep:202fdbb1-e902-4179-bafa-50e95cd181b3",
+   "id": "ep:d565309c-3507-4e51-8e97-51382c5c8f37",
    "code": "C 44662/26",
    "administration": "إقليم بولمان",
    "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
@@ -1235,7 +1312,7 @@
    "posted_at": "2026-11-26T17:33:10+00:00"
   },
   {
-   "id": "ep:baf06523-83ae-45a3-bb1a-3144e273d7e5",
+   "id": "ep:ace1070f-f3a5-46df-947c-0372143baeb4",
    "code": "C 44983/26",
    "administration": "إقليم الحوز",
    "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
@@ -1279,7 +1356,7 @@
    "posted_at": "2026-11-26T17:04:42+00:00"
   },
   {
-   "id": "ep:bd7643c2-1ee8-4a5c-8b93-577068cc6814",
+   "id": "ep:dc5dba52-bc56-45e1-9d30-504dbf5832eb",
    "code": "C 44941/26",
    "administration": "إقليم بولمان - الرميلة",
    "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
@@ -1684,7 +1761,7 @@
    "posted_at": "2026-11-26T14:12:12+00:00"
   },
   {
-   "id": "ep:9533bf08-01f6-43d8-a4ec-22554f0dc3e3",
+   "id": "ep:a85ded0c-df8c-4beb-be8f-ea0d420f104d",
    "code": "C 44966/26",
    "administration": "جامعة محمد الأول - وجدة",
    "grade": "أستاذ محاضر لفائدة المدرسة العليا للتربية والتكوين وجدة.",
@@ -2302,7 +2379,7 @@
    "posted_at": "2026-11-26T11:04:41+00:00"
   },
   {
-   "id": "ep:72ab927f-ed00-4aa4-a2f0-bd7609355ff1",
+   "id": "ep:87771aba-7e04-4a17-9562-533af23e2dc1",
    "code": "C 44934/26",
    "administration": "صورياد القناة الثانية 2M",
    "grade": "تقني في الديكور",
@@ -2369,7 +2446,7 @@
    "posted_at": "2026-11-26T10:05:29+00:00"
   },
   {
-   "id": "ep:770a12fe-e1a1-4bb9-8a7d-f6ca4c8152fb",
+   "id": "ep:9c94d268-16e7-4f46-9c9d-b1a429f8ea50",
    "code": "C 44931/26",
    "administration": "جامعة مولاي اسماعيل - مكناس",
    "grade": "أستاذ محاضر من الدرجة أ - سُلمْ 11",
@@ -2542,7 +2619,7 @@
    "posted_at": "2026-11-25T19:35:28+00:00"
   },
   {
-   "id": "ep:8a811d71-5f0c-4516-a54b-cdd421929da1",
+   "id": "ep:593d3e98-64cc-4a18-99b5-56564e510a9a",
    "code": "C 44916/26",
    "administration": "إقليم تاونات",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -2821,7 +2898,7 @@
    "posted_at": "2026-11-25T19:03:47+00:00"
   },
   {
-   "id": "ep:a7c4e6a7-7c33-4ec3-a00e-97c83892d659",
+   "id": "ep:3d0d7c43-34b5-4e4b-ba57-02da6200dbd0",
    "code": "C 44870/26",
    "administration": "إقليم برشيد - برشيد",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -3492,7 +3569,7 @@
    "posted_at": "2026-11-25T18:24:59+00:00"
   },
   {
-   "id": "ep:7ba78629-d145-41b6-b873-e1202bf0e3be",
+   "id": "ep:48737302-a809-41b9-a23d-03980d4b9460",
    "code": "C 44889/26",
    "administration": "شركة المنشآت الرياضية لطنجة ش.م",
    "grade": "تقني تيار قوي",
@@ -4073,7 +4150,7 @@
    "posted_at": "2026-11-25T04:47:00+00:00"
   },
   {
-   "id": "ep:b7f02f9d-4b66-4dcd-8365-f3b1001009c1",
+   "id": "ep:f13bac44-60cc-4ed5-897a-905111afbeb2",
    "code": "C 44743/26",
    "administration": "وزارة العدل",
    "grade": "محرر قضائي من الدرجة الرابعة - سُلمْ 8",
@@ -4121,7 +4198,7 @@
    "posted_at": "2026-11-25T04:47:00+00:00"
   },
   {
-   "id": "ep:06f2df84-0753-47a3-95b9-4aa040df8c72",
+   "id": "ep:254a4ccc-b3d1-43d0-8b7d-a23d818766b2",
    "code": "C 44886/26",
    "administration": "وزارة الصحة والحماية الاجتماعية",
    "grade": "مساعد تقني من الدرجة الثانية",
@@ -4144,7 +4221,7 @@
    "posted_at": "2026-11-25T04:47:00+00:00"
   },
   {
-   "id": "ep:06f2df84-0753-47a3-95b9-4aa040df8c72",
+   "id": "ep:254a4ccc-b3d1-43d0-8b7d-a23d818766b2",
    "code": "C 44887/26",
    "administration": "وزارة الصحة والحماية الاجتماعية",
    "grade": "مساعد تقني من الدرجة الثانية",
@@ -4286,6 +4363,174 @@
   }
  ],
  "updates": [
+  {
+   "id": "ep:b050a3cb-668c-48a2-8d68-3f313c988930",
+   "stage": "RESULTATS",
+   "administration": "صندوق الحسن الثاني للتنمية الإقتصادية والإجتماعية",
+   "grade": "مكلف بالتطبيقات المعلوماتية",
+   "title": "مكلف",
+   "family": "مكلف",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/13fed318bf4c8b194aabe1c82e462820.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/b050a3cb-668c-48a2-8d68-3f313c988930",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/b050a3cb-668c-48a2-8d68-3f313c988930",
+   "posted_at": "2026-11-30T00:04:25+00:00"
+  },
+  {
+   "id": "ep:461e83cd-b47e-4e71-9588-1f1241299320",
+   "stage": "RESULTATS",
+   "administration": "جامعة سيدي محمد بن عبد الله -فاس-",
+   "grade": "أستاذ محاضر من الدرجة أ - سُلمْ 11",
+   "title": "أستاذ محاضر",
+   "family": "أستاذ",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/3594e48789e2a5929f096ef6d133a51c.jpg",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/461e83cd-b47e-4e71-9588-1f1241299320",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/461e83cd-b47e-4e71-9588-1f1241299320",
+   "posted_at": "2026-11-30T00:04:19+00:00"
+  },
+  {
+   "id": "ep:8eafd34e-04cd-4cc4-8a48-2e67a7e0aa43",
+   "stage": "RESULTATS",
+   "administration": "المعهد المغربي للتقييس",
+   "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
+   "title": "تقني",
+   "family": "تقني",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/d3c6d3aed3e827d873d651d287224723.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/8eafd34e-04cd-4cc4-8a48-2e67a7e0aa43",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/8eafd34e-04cd-4cc4-8a48-2e67a7e0aa43",
+   "posted_at": "2026-11-30T00:04:10+00:00"
+  },
+  {
+   "id": "ep:5ca2f9b3-3d5e-409f-a46e-692dc1610914",
+   "stage": "RESULTATS",
+   "administration": "المكتب الوطني للهيدروكربورات و المعادن",
+   "grade": "مدير(Expert en évaluation et en développement de projet miniers)",
+   "title": "مدير",
+   "family": "مدير",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/55b8bcefb4f4d08ea3e300aa4d54db00.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/5ca2f9b3-3d5e-409f-a46e-692dc1610914",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/5ca2f9b3-3d5e-409f-a46e-692dc1610914",
+   "posted_at": "2026-11-30T00:04:04+00:00"
+  },
+  {
+   "id": "ep:b050a3cb-668c-48a2-8d68-3f313c988930",
+   "stage": "CONVOQUES_ORAL",
+   "administration": "صندوق الحسن الثاني للتنمية الإقتصادية والإجتماعية",
+   "grade": "مكلف بالتطبيقات المعلوماتية",
+   "title": "مكلف",
+   "family": "مكلف",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/13fed318bf4c8b194aabe1c82e462820.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/b050a3cb-668c-48a2-8d68-3f313c988930",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/b050a3cb-668c-48a2-8d68-3f313c988930",
+   "posted_at": "2026-11-30T00:03:58+00:00"
+  },
+  {
+   "id": "ep:461e83cd-b47e-4e71-9588-1f1241299320",
+   "stage": "CONVOQUES_ORAL",
+   "administration": "جامعة سيدي محمد بن عبد الله -فاس-",
+   "grade": "أستاذ محاضر من الدرجة أ - سُلمْ 11",
+   "title": "أستاذ محاضر",
+   "family": "أستاذ",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/3594e48789e2a5929f096ef6d133a51c.jpg",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/461e83cd-b47e-4e71-9588-1f1241299320",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/461e83cd-b47e-4e71-9588-1f1241299320",
+   "posted_at": "2026-11-30T00:03:53+00:00"
+  },
+  {
+   "id": "ep:8eafd34e-04cd-4cc4-8a48-2e67a7e0aa43",
+   "stage": "CONVOQUES_ORAL",
+   "administration": "المعهد المغربي للتقييس",
+   "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
+   "title": "تقني",
+   "family": "تقني",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/d3c6d3aed3e827d873d651d287224723.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/8eafd34e-04cd-4cc4-8a48-2e67a7e0aa43",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/8eafd34e-04cd-4cc4-8a48-2e67a7e0aa43",
+   "posted_at": "2026-11-30T00:03:47+00:00"
+  },
+  {
+   "id": "ep:5ca2f9b3-3d5e-409f-a46e-692dc1610914",
+   "stage": "CONVOQUES_ORAL",
+   "administration": "المكتب الوطني للهيدروكربورات و المعادن",
+   "grade": "مدير(Expert en évaluation et en développement de projet miniers)",
+   "title": "مدير",
+   "family": "مدير",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/55b8bcefb4f4d08ea3e300aa4d54db00.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/5ca2f9b3-3d5e-409f-a46e-692dc1610914",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/5ca2f9b3-3d5e-409f-a46e-692dc1610914",
+   "posted_at": "2026-11-30T00:03:41+00:00"
+  },
+  {
+   "id": "ep:b050a3cb-668c-48a2-8d68-3f313c988930",
+   "stage": "CONVOQUES",
+   "administration": "صندوق الحسن الثاني للتنمية الإقتصادية والإجتماعية",
+   "grade": "مكلف بالتطبيقات المعلوماتية",
+   "title": "مكلف",
+   "family": "مكلف",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/13fed318bf4c8b194aabe1c82e462820.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques/b050a3cb-668c-48a2-8d68-3f313c988930",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/b050a3cb-668c-48a2-8d68-3f313c988930",
+   "posted_at": "2026-11-30T00:03:35+00:00"
+  },
+  {
+   "id": "ep:461e83cd-b47e-4e71-9588-1f1241299320",
+   "stage": "CONVOQUES",
+   "administration": "جامعة سيدي محمد بن عبد الله -فاس-",
+   "grade": "أستاذ محاضر من الدرجة أ - سُلمْ 11",
+   "title": "أستاذ محاضر",
+   "family": "أستاذ",
+   "exam_date": "2026-12-09",
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/3594e48789e2a5929f096ef6d133a51c.jpg",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques/461e83cd-b47e-4e71-9588-1f1241299320",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/461e83cd-b47e-4e71-9588-1f1241299320",
+   "posted_at": "2026-11-30T00:03:29+00:00"
+  },
+  {
+   "id": "ep:8eafd34e-04cd-4cc4-8a48-2e67a7e0aa43",
+   "stage": "CONVOQUES",
+   "administration": "المعهد المغربي للتقييس",
+   "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
+   "title": "تقني",
+   "family": "تقني",
+   "exam_date": "2026-12-05",
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/d3c6d3aed3e827d873d651d287224723.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques/8eafd34e-04cd-4cc4-8a48-2e67a7e0aa43",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/8eafd34e-04cd-4cc4-8a48-2e67a7e0aa43",
+   "posted_at": "2026-11-30T00:03:23+00:00"
+  },
+  {
+   "id": "ep:5ca2f9b3-3d5e-409f-a46e-692dc1610914",
+   "stage": "CONVOQUES",
+   "administration": "المكتب الوطني للهيدروكربورات و المعادن",
+   "grade": "مدير(Expert en évaluation et en développement de projet miniers)",
+   "title": "مدير",
+   "family": "مدير",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/55b8bcefb4f4d08ea3e300aa4d54db00.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques/5ca2f9b3-3d5e-409f-a46e-692dc1610914",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/5ca2f9b3-3d5e-409f-a46e-692dc1610914",
+   "posted_at": "2026-11-30T00:03:17+00:00"
+  },
   {
    "id": "ep:9a6b053c-47a5-4d3a-8a0e-ac1c5fcb6e69",
    "stage": "CONVOQUES",
