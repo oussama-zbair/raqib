@@ -12010,6 +12010,84 @@
       "exam_date": null,
       "city": null,
       "logo_url": null
+    },
+    {
+      "key": "ep:18c656b1-f2d8-4b0f-b988-09bc5efc9537#CONVOQUES",
+      "reference_code": "C 44460/26",
+      "stage": "CONVOQUES",
+      "administration": "جامعة شعيب الدكالي - الجديدة",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/18c656b1-f2d8-4b0f-b988-09bc5efc9537",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T18:32:03+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:b6f99e06-4032-4352-9cc7-20511395a1fd#CONVOQUES",
+      "reference_code": "C 43790/26",
+      "stage": "CONVOQUES",
+      "administration": "جامعة القاضي عياض",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/b6f99e06-4032-4352-9cc7-20511395a1fd",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T18:32:18+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:b6f99e06-4032-4352-9cc7-20511395a1fd#CONVOQUES_ORAL",
+      "reference_code": "C 43790/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة القاضي عياض",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/b6f99e06-4032-4352-9cc7-20511395a1fd",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T18:32:18+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:3f13e6ef-3ed3-4591-9e37-37367d307e36#CONVOQUES",
+      "reference_code": "C 43785/26",
+      "stage": "CONVOQUES",
+      "administration": "جامعة القاضي عياض",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/3f13e6ef-3ed3-4591-9e37-37367d307e36",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T18:32:20+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:3f13e6ef-3ed3-4591-9e37-37367d307e36#CONVOQUES_ORAL",
+      "reference_code": "C 43785/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة القاضي عياض",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/3f13e6ef-3ed3-4591-9e37-37367d307e36",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T18:32:20+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:3f13e6ef-3ed3-4591-9e37-37367d307e36#RESULTATS",
+      "reference_code": "C 43785/26",
+      "stage": "RESULTATS",
+      "administration": "جامعة القاضي عياض",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/3f13e6ef-3ed3-4591-9e37-37367d307e36",
+      "telegram_message_id": 467,
+      "posted_at": "2026-11-30T18:32:57+00:00",
+      "grade": "متصرف من الدرجة الثالثة - سُلمْ 10",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/3f13e6ef-3ed3-4591-9e37-37367d307e36",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/87425aa5b1c57f6e44880cdb6828d23e.png"
+    },
+    {
+      "key": "ep:b6f99e06-4032-4352-9cc7-20511395a1fd#RESULTATS",
+      "reference_code": "C 43790/26",
+      "stage": "RESULTATS",
+      "administration": "جامعة القاضي عياض",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/b6f99e06-4032-4352-9cc7-20511395a1fd",
+      "telegram_message_id": 468,
+      "posted_at": "2026-11-30T18:33:03+00:00",
+      "grade": "متصرف من الدرجة الثانية - سُلمْ 11",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/b6f99e06-4032-4352-9cc7-20511395a1fd",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/87425aa5b1c57f6e44880cdb6828d23e.png"
     }
   ],
   "seeded_sources": [
@@ -14120,7 +14198,7 @@
     },
     "ep:18c656b1-f2d8-4b0f-b988-09bc5efc9537": {
       "added": "2026-11-30",
-      "checked": null
+      "checked": "2026-11-30T18:32:03+00:00"
     }
   },
   "last_discovery": "2026-11-30",
