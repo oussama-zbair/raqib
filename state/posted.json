@@ -3722,7 +3722,9 @@
       "deadline": "2026-12-14",
       "exam_date": null,
       "urls": [
-        "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/c4823027-c6fc-4169-a7ef-d872f1cb2e73"
+        "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/560913ff-11e0-494c-a304-e83859a25edf",
+        "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/c4823027-c6fc-4169-a7ef-d872f1cb2e73",
+        "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/ef6bd300-5866-42dd-a9a9-25ea8ab2076d"
       ],
       "telegram_message_id": 440,
       "posted_at": "2026-11-30T16:05:42+00:00",
@@ -3802,6 +3804,78 @@
       "city": null,
       "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/22178d21747bff0a76c0c6be9ddbf3ad.png",
       "official_url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/8f0d6214-37ab-49ab-9b3a-7d9333556ec3"
+    },
+    {
+      "id": "C 45048/26",
+      "reference_code": "C 45048/26",
+      "administration": "مجموعة المعهد العالي للتجارة وإدارة المقاولات",
+      "grade": "متصرف من الدرجة الثالثة - سُلمْ 10",
+      "post_count": 1,
+      "deadline": "2026-12-14",
+      "exam_date": null,
+      "urls": [
+        "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/9a766fa5-efa3-40f5-b5a2-d1cfa4974685"
+      ],
+      "telegram_message_id": 451,
+      "posted_at": "2026-11-30T17:04:10+00:00",
+      "specialty": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/logo-233.png",
+      "official_url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/9a766fa5-efa3-40f5-b5a2-d1cfa4974685"
+    },
+    {
+      "id": "C 44766/26",
+      "reference_code": "C 44766/26",
+      "administration": "بنك المغرب",
+      "grade": "محلل محاسباتي",
+      "post_count": 1,
+      "deadline": "2026-11-30",
+      "exam_date": null,
+      "urls": [
+        "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/cf0d9312-3a9a-4650-b9c4-173503bbe064"
+      ],
+      "telegram_message_id": 452,
+      "posted_at": "2026-11-30T17:04:17+00:00",
+      "specialty": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/e1e7176d7ba78428906f8b8f185d0ced.png",
+      "official_url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/cf0d9312-3a9a-4650-b9c4-173503bbe064"
+    },
+    {
+      "id": "C 44779/26",
+      "reference_code": "C 44779/26",
+      "administration": "صندوق الإيداع والتدبير -قطاع الادخار والاحتياط-",
+      "grade": "إطار",
+      "post_count": 1,
+      "deadline": "2026-11-30",
+      "exam_date": null,
+      "urls": [
+        "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/a7337701-8d4d-4fbc-897a-dc8e2b0ffc53"
+      ],
+      "telegram_message_id": 453,
+      "posted_at": "2026-11-30T17:04:25+00:00",
+      "specialty": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/ad06c8ebc1d9af6dcdeb42ba5b3a408f.jpg",
+      "official_url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/a7337701-8d4d-4fbc-897a-dc8e2b0ffc53"
+    },
+    {
+      "id": "C 44780/26",
+      "reference_code": "C 44780/26",
+      "administration": "صندوق الإيداع والتدبير -قطاع الادخار والاحتياط-",
+      "grade": "مكلف بالمنازعات",
+      "post_count": 1,
+      "deadline": "2026-11-30",
+      "exam_date": null,
+      "urls": [
+        "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/778d686f-1720-4a77-b7ac-7e7d345a5286"
+      ],
+      "telegram_message_id": 454,
+      "posted_at": "2026-11-30T17:04:31+00:00",
+      "specialty": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/ad06c8ebc1d9af6dcdeb42ba5b3a408f.jpg",
+      "official_url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/778d686f-1720-4a77-b7ac-7e7d345a5286"
     }
   ],
   "stages": [
@@ -11659,6 +11733,54 @@
       "exam_date": null,
       "city": null,
       "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/87425aa5b1c57f6e44880cdb6828d23e.png"
+    },
+    {
+      "key": "ep:6a3dcda7-cec2-410e-91ba-7d5d7dcfc305#CONVOQUES",
+      "reference_code": "C 43789/26",
+      "stage": "CONVOQUES",
+      "administration": "جامعة القاضي عياض",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/6a3dcda7-cec2-410e-91ba-7d5d7dcfc305",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T17:02:59+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:6a3dcda7-cec2-410e-91ba-7d5d7dcfc305#CONVOQUES_ORAL",
+      "reference_code": "C 43789/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة القاضي عياض",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/6a3dcda7-cec2-410e-91ba-7d5d7dcfc305",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T17:02:59+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:b140eb77-5e21-423f-8097-bac03a6d3d3d#CONVOQUES_ORAL",
+      "reference_code": "C 44383/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة ابن طفيل - القنيطرة",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/b140eb77-5e21-423f-8097-bac03a6d3d3d",
+      "telegram_message_id": 449,
+      "posted_at": "2026-11-30T17:03:53+00:00",
+      "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/b140eb77-5e21-423f-8097-bac03a6d3d3d",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/logo-380.png"
+    },
+    {
+      "key": "ep:6a3dcda7-cec2-410e-91ba-7d5d7dcfc305#RESULTATS",
+      "reference_code": "C 43789/26",
+      "stage": "RESULTATS",
+      "administration": "جامعة القاضي عياض",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/6a3dcda7-cec2-410e-91ba-7d5d7dcfc305",
+      "telegram_message_id": 450,
+      "posted_at": "2026-11-30T17:03:59+00:00",
+      "grade": "متصرف من الدرجة الثانية - سُلمْ 11",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/6a3dcda7-cec2-410e-91ba-7d5d7dcfc305",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/87425aa5b1c57f6e44880cdb6828d23e.png"
     }
   ],
   "seeded_sources": [
@@ -13750,6 +13872,22 @@
     "ep:560913ff-11e0-494c-a304-e83859a25edf": {
       "added": "2026-11-30",
       "checked": "2026-11-30T16:32:53+00:00"
+    },
+    "ep:778d686f-1720-4a77-b7ac-7e7d345a5286": {
+      "added": "2026-11-30",
+      "checked": "2026-11-30T17:02:46+00:00"
+    },
+    "ep:a7337701-8d4d-4fbc-897a-dc8e2b0ffc53": {
+      "added": "2026-11-30",
+      "checked": "2026-11-30T17:02:46+00:00"
+    },
+    "ep:cf0d9312-3a9a-4650-b9c4-173503bbe064": {
+      "added": "2026-11-30",
+      "checked": "2026-11-30T17:02:46+00:00"
+    },
+    "ep:9a766fa5-efa3-40f5-b5a2-d1cfa4974685": {
+      "added": "2026-11-30",
+      "checked": "2026-11-30T17:02:46+00:00"
     }
   },
   "last_discovery": "2026-11-30",
