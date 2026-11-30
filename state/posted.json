@@ -10983,6 +10983,44 @@
       "exam_date": null,
       "city": "جرسيف",
       "logo_url": null
+    },
+    {
+      "key": "ep:e9c0bb85-e735-4886-acf1-b3309ba4a205#CONVOQUES",
+      "reference_code": "C 43005/26",
+      "stage": "CONVOQUES",
+      "administration": "وزارة الاقتصاد والمالية والنجاعة العمومية",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/e9c0bb85-e735-4886-acf1-b3309ba4a205",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T14:02:36+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:e9c0bb85-e735-4886-acf1-b3309ba4a205#CONVOQUES_ORAL",
+      "reference_code": "C 43005/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "وزارة الاقتصاد والمالية والنجاعة العمومية",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/e9c0bb85-e735-4886-acf1-b3309ba4a205",
+      "telegram_message_id": 418,
+      "posted_at": "2026-11-30T14:03:29+00:00",
+      "grade": "مهندس دولة من الدرجة الأولى - سُلمْ 11",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/e9c0bb85-e735-4886-acf1-b3309ba4a205",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/c20ad4d76fe97759aa27a0c99bff6710-20261019172137.png"
+    },
+    {
+      "key": "ep:515fd578-6049-42af-a518-11016ecf1984#CONVOQUES_ORAL",
+      "reference_code": "C 44313/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة محمد الخامس",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/515fd578-6049-42af-a518-11016ecf1984",
+      "telegram_message_id": 419,
+      "posted_at": "2026-11-30T14:03:34+00:00",
+      "grade": "أساتذة محاضرين",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/515fd578-6049-42af-a518-11016ecf1984",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/f5b3dde49d66f60bf0a8ee3728874d49.png"
     }
   ],
   "seeded_sources": [
@@ -13014,6 +13052,14 @@
     "ep:6d99b3d2-4020-4a0f-95d5-930f0289216a": {
       "added": "2026-11-30",
       "checked": "2026-11-30T13:32:53+00:00"
+    },
+    "ep:515fd578-6049-42af-a518-11016ecf1984": {
+      "added": "2026-11-30",
+      "checked": "2026-11-30T14:02:32+00:00"
+    },
+    "ep:e9c0bb85-e735-4886-acf1-b3309ba4a205": {
+      "added": "2026-11-30",
+      "checked": "2026-11-30T14:02:36+00:00"
     }
   },
   "last_discovery": "2026-11-30",
