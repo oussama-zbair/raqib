@@ -11021,6 +11021,20 @@
       "exam_date": null,
       "city": null,
       "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/f5b3dde49d66f60bf0a8ee3728874d49.png"
+    },
+    {
+      "key": "ep:ef9dab6d-6871-4151-8f69-79ac4682f143#CONVOQUES_ORAL",
+      "reference_code": "C 43632/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة ابن زهر - أكادير",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/ef9dab6d-6871-4151-8f69-79ac4682f143",
+      "telegram_message_id": 420,
+      "posted_at": "2026-11-30T14:35:19+00:00",
+      "grade": "أستاذ محاضر بكلية الاقتصاد والتدبير بأيت ملول تخصص Finances publiques",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/ef9dab6d-6871-4151-8f69-79ac4682f143",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/673d4e683bf65fbf906fa190831359e7.png"
     }
   ],
   "seeded_sources": [
@@ -13060,6 +13074,10 @@
     "ep:e9c0bb85-e735-4886-acf1-b3309ba4a205": {
       "added": "2026-11-30",
       "checked": "2026-11-30T14:02:36+00:00"
+    },
+    "ep:ef9dab6d-6871-4151-8f69-79ac4682f143": {
+      "added": "2026-11-30",
+      "checked": "2026-11-30T14:33:35+00:00"
     }
   },
   "last_discovery": "2026-11-30",
