@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T15:36:21+00:00",
+ "updated_at": "2026-11-30T16:05:42+00:00",
  "channel": "https://t.me/RaqibEmploi",
  "sources": [
   {
@@ -9,12 +9,36 @@
   }
  ],
  "stats": {
-  "open": 168,
-  "posted_total": 200,
-  "stage_posts_total": 216,
-  "followed": 516
+  "open": 169,
+  "posted_total": 201,
+  "stage_posts_total": 221,
+  "followed": 517
  },
  "concours": [
+  {
+   "id": "ep:c4823027-c6fc-4169-a7ef-d872f1cb2e73",
+   "code": "C 45043/26",
+   "administration": "مجموعة المعهد العالي للتجارة وإدارة المقاولات",
+   "grade": "أستاذ محاضر من الدرجة أ - سُلمْ 11",
+   "title": "أستاذ محاضر",
+   "family": "أستاذ",
+   "scale": 11,
+   "specialty": "المالية",
+   "posts": 2,
+   "deadline": "2026-12-14",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/logo-233.png",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/c4823027-c6fc-4169-a7ef-d872f1cb2e73",
+   "tags": [
+    "تعليم",
+    "مالية"
+   ],
+   "stages": [
+    "AVIS"
+   ],
+   "posted_at": "2026-11-30T16:05:42+00:00"
+  },
   {
    "id": "ep:753d417d-378f-41fb-80ac-53efa610f04b",
    "code": "C 45041/26",
@@ -216,7 +240,7 @@
    "posted_at": "2026-11-30T11:07:21+00:00"
   },
   {
-   "id": "ep:33e3bb7a-5bd8-4270-b404-ebe6b802f1e1",
+   "id": "ep:c88aa65a-8335-45fa-a3a3-ec04b7c4b870",
    "code": "C 45020/26",
    "administration": "الوكالة المغربية لمكافحة المنشطات",
    "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
@@ -418,7 +442,7 @@
    "posted_at": "2026-11-29T00:04:53+00:00"
   },
   {
-   "id": "ep:202fdbb1-e902-4179-bafa-50e95cd181b3",
+   "id": "ep:d565309c-3507-4e51-8e97-51382c5c8f37",
    "code": "C 44662/26",
    "administration": "إقليم بولمان",
    "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
@@ -2650,7 +2674,7 @@
    "posted_at": "2026-11-26T11:04:41+00:00"
   },
   {
-   "id": "ep:72ab927f-ed00-4aa4-a2f0-bd7609355ff1",
+   "id": "ep:1e96ae25-71ea-46b8-8867-53ac0ce6201f",
    "code": "C 44934/26",
    "administration": "صورياد القناة الثانية 2M",
    "grade": "تقني في الديكور",
@@ -2717,7 +2741,7 @@
    "posted_at": "2026-11-26T10:05:29+00:00"
   },
   {
-   "id": "ep:770a12fe-e1a1-4bb9-8a7d-f6ca4c8152fb",
+   "id": "ep:9c94d268-16e7-4f46-9c9d-b1a429f8ea50",
    "code": "C 44931/26",
    "administration": "جامعة مولاي اسماعيل - مكناس",
    "grade": "أستاذ محاضر من الدرجة أ - سُلمْ 11",
@@ -2814,7 +2838,7 @@
    "posted_at": "2026-11-26T00:05:38+00:00"
   },
   {
-   "id": "ep:2fef0122-6371-4de3-af5f-54385044d832",
+   "id": "ep:98f8f5aa-a77c-4571-8490-2ecfd8f0404f",
    "code": "C 44716/26",
    "administration": "الوكالة الوطنية للدعم الاجتماعي",
    "grade": "تقني متخصص في البناء",
@@ -2890,7 +2914,7 @@
    "posted_at": "2026-11-25T19:35:28+00:00"
   },
   {
-   "id": "ep:8a811d71-5f0c-4516-a54b-cdd421929da1",
+   "id": "ep:593d3e98-64cc-4a18-99b5-56564e510a9a",
    "code": "C 44916/26",
    "administration": "إقليم تاونات",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -3031,7 +3055,7 @@
    "posted_at": "2026-11-25T19:34:47+00:00"
   },
   {
-   "id": "ep:ccb9b405-58f7-453e-bb03-72ff84e5c365",
+   "id": "ep:d166cff5-6eae-4e33-bca9-65950874b2df",
    "code": "C 44897/26",
    "administration": "إقليم الحاجب - اكوراي",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -3100,7 +3124,7 @@
    "posted_at": "2026-11-25T19:34:32+00:00"
   },
   {
-   "id": "ep:3f6d3934-2b54-4ccb-934e-67ec66e7f762",
+   "id": "ep:d520bc73-bcf0-4974-af85-7b6af7c7c40f",
    "code": "C 44884/26",
    "administration": "إقليم تازة - تازة",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -3169,7 +3193,7 @@
    "posted_at": "2026-11-25T19:03:47+00:00"
   },
   {
-   "id": "ep:3d0d7c43-34b5-4e4b-ba57-02da6200dbd0",
+   "id": "ep:a7c4e6a7-7c33-4ec3-a00e-97c83892d659",
    "code": "C 44870/26",
    "administration": "إقليم برشيد - برشيد",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -3215,7 +3239,7 @@
    "posted_at": "2026-11-25T19:03:38+00:00"
   },
   {
-   "id": "ep:c7259a97-09c2-4050-893a-c2226569266d",
+   "id": "ep:35a928ed-d8e5-4555-8daf-fa89a806a698",
    "code": "C 44868/26",
    "administration": "إقليم الخميسات - الزحيلكة",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -3840,7 +3864,7 @@
    "posted_at": "2026-11-25T18:24:59+00:00"
   },
   {
-   "id": "ep:aa5a7bf0-c8ed-4221-bff0-de210c2b0d44",
+   "id": "ep:48737302-a809-41b9-a23d-03980d4b9460",
    "code": "C 44889/26",
    "administration": "شركة المنشآت الرياضية لطنجة ش.م",
    "grade": "تقني تيار قوي",
@@ -4340,7 +4364,7 @@
    "posted_at": "2026-11-25T04:47:00+00:00"
   },
   {
-   "id": "ep:a308f369-e882-4c42-871d-acb07d5c6d2e",
+   "id": "ep:aa40ad09-1cb6-4408-b1a7-7507ee9673ed",
    "code": "C 44679/26",
    "administration": "جامعة شعيب الدكالي - الجديدة",
    "grade": "Technicien de 3ème grade",
@@ -4634,6 +4658,76 @@
   }
  ],
  "updates": [
+  {
+   "id": "ep:888ddbd2-e7c0-4ac1-9f5a-7ff4c2a50dee",
+   "stage": "RESULTATS",
+   "administration": "جامعة القاضي عياض",
+   "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
+   "title": "تقني",
+   "family": "تقني",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/87425aa5b1c57f6e44880cdb6828d23e.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/888ddbd2-e7c0-4ac1-9f5a-7ff4c2a50dee",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/888ddbd2-e7c0-4ac1-9f5a-7ff4c2a50dee",
+   "posted_at": "2026-11-30T16:05:27+00:00"
+  },
+  {
+   "id": "ep:544bda29-be31-46b8-8ce2-74da6ecb90ed",
+   "stage": "RESULTATS",
+   "administration": "جامعة محمد الأول - وجدة",
+   "grade": "تقني من الدرجة الثالثة لفائدة كلية الاقتصاد والتدبير تاوريرت",
+   "title": "تقني",
+   "family": "تقني",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/8baabd444e8ecb551c7b0e0008439d9e.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/544bda29-be31-46b8-8ce2-74da6ecb90ed",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/544bda29-be31-46b8-8ce2-74da6ecb90ed",
+   "posted_at": "2026-11-30T16:05:20+00:00"
+  },
+  {
+   "id": "ep:0e2f4477-7563-43c6-9dcc-40b4c022d3a2",
+   "stage": "RESULTATS",
+   "administration": "جامعة القاضي عياض",
+   "grade": "متصرف من الدرجة الثانية - سُلمْ 11",
+   "title": "متصرف",
+   "family": "متصرف",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/87425aa5b1c57f6e44880cdb6828d23e.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/0e2f4477-7563-43c6-9dcc-40b4c022d3a2",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/0e2f4477-7563-43c6-9dcc-40b4c022d3a2",
+   "posted_at": "2026-11-30T16:05:15+00:00"
+  },
+  {
+   "id": "ep:7955461d-cfc4-4a41-a3fc-326269e9d9fc",
+   "stage": "RESULTATS",
+   "administration": "جامعة محمد الأول - وجدة",
+   "grade": "متصرف من الدرجة الثانية لفائدة كلية الاقتصاد والتدبير تاوريرت",
+   "title": "متصرف",
+   "family": "متصرف",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/8baabd444e8ecb551c7b0e0008439d9e.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/7955461d-cfc4-4a41-a3fc-326269e9d9fc",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/7955461d-cfc4-4a41-a3fc-326269e9d9fc",
+   "posted_at": "2026-11-30T16:05:09+00:00"
+  },
+  {
+   "id": "ep:186b7e52-ca1f-4a8c-a351-ec24ed3e2a72",
+   "stage": "CONVOQUES_ORAL",
+   "administration": "جامعة ابن طفيل - القنيطرة",
+   "grade": "متصرف من الدرجة الثانية - سُلمْ 11",
+   "title": "متصرف",
+   "family": "متصرف",
+   "exam_date": null,
+   "city": null,
+   "logo": "https://www.emploi-public.ma/backoffice/files/images/administrations/logo-380.png",
+   "pdf": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/186b7e52-ca1f-4a8c-a351-ec24ed3e2a72",
+   "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/186b7e52-ca1f-4a8c-a351-ec24ed3e2a72",
+   "posted_at": "2026-11-30T16:05:03+00:00"
+  },
   {
    "id": "ep:f387799a-b4be-403c-b6e3-a7810f43ef4a",
    "stage": "RESULTATS",

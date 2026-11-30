@@ -3712,6 +3712,24 @@
       "city": null,
       "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/logo-206.png",
       "official_url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/753d417d-378f-41fb-80ac-53efa610f04b"
+    },
+    {
+      "id": "C 45043/26",
+      "reference_code": "C 45043/26",
+      "administration": "مجموعة المعهد العالي للتجارة وإدارة المقاولات",
+      "grade": "أستاذ محاضر من الدرجة أ - سُلمْ 11",
+      "post_count": 2,
+      "deadline": "2026-12-14",
+      "exam_date": null,
+      "urls": [
+        "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/c4823027-c6fc-4169-a7ef-d872f1cb2e73"
+      ],
+      "telegram_message_id": 440,
+      "posted_at": "2026-11-30T16:05:42+00:00",
+      "specialty": "المالية",
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/logo-233.png",
+      "official_url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/c4823027-c6fc-4169-a7ef-d872f1cb2e73"
     }
   ],
   "stages": [
@@ -11323,6 +11341,156 @@
       "exam_date": null,
       "city": null,
       "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/3594e48789e2a5929f096ef6d133a51c.jpg"
+    },
+    {
+      "key": "ep:888ddbd2-e7c0-4ac1-9f5a-7ff4c2a50dee#CONVOQUES",
+      "reference_code": "C 43714/26",
+      "stage": "CONVOQUES",
+      "administration": "جامعة القاضي عياض",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/888ddbd2-e7c0-4ac1-9f5a-7ff4c2a50dee",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T16:03:52+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:888ddbd2-e7c0-4ac1-9f5a-7ff4c2a50dee#CONVOQUES_ORAL",
+      "reference_code": "C 43714/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة القاضي عياض",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/888ddbd2-e7c0-4ac1-9f5a-7ff4c2a50dee",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T16:03:52+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:544bda29-be31-46b8-8ce2-74da6ecb90ed#CONVOQUES",
+      "reference_code": "C 43522/26",
+      "stage": "CONVOQUES",
+      "administration": "جامعة محمد الأول - وجدة",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/544bda29-be31-46b8-8ce2-74da6ecb90ed",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T16:03:54+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:544bda29-be31-46b8-8ce2-74da6ecb90ed#CONVOQUES_ORAL",
+      "reference_code": "C 43522/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة محمد الأول - وجدة",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/544bda29-be31-46b8-8ce2-74da6ecb90ed",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T16:03:54+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:0e2f4477-7563-43c6-9dcc-40b4c022d3a2#CONVOQUES",
+      "reference_code": "C 43712/26",
+      "stage": "CONVOQUES",
+      "administration": "جامعة القاضي عياض",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/0e2f4477-7563-43c6-9dcc-40b4c022d3a2",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T16:03:56+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:0e2f4477-7563-43c6-9dcc-40b4c022d3a2#CONVOQUES_ORAL",
+      "reference_code": "C 43712/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة القاضي عياض",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/0e2f4477-7563-43c6-9dcc-40b4c022d3a2",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T16:03:56+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:7955461d-cfc4-4a41-a3fc-326269e9d9fc#CONVOQUES",
+      "reference_code": "C 43521/26",
+      "stage": "CONVOQUES",
+      "administration": "جامعة محمد الأول - وجدة",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/7955461d-cfc4-4a41-a3fc-326269e9d9fc",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T16:04:07+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:7955461d-cfc4-4a41-a3fc-326269e9d9fc#CONVOQUES_ORAL",
+      "reference_code": "C 43521/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة محمد الأول - وجدة",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/7955461d-cfc4-4a41-a3fc-326269e9d9fc",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T16:04:07+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:186b7e52-ca1f-4a8c-a351-ec24ed3e2a72#CONVOQUES_ORAL",
+      "reference_code": "C 44380/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة ابن طفيل - القنيطرة",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/186b7e52-ca1f-4a8c-a351-ec24ed3e2a72",
+      "telegram_message_id": 435,
+      "posted_at": "2026-11-30T16:05:03+00:00",
+      "grade": "متصرف من الدرجة الثانية - سُلمْ 11",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/186b7e52-ca1f-4a8c-a351-ec24ed3e2a72",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/logo-380.png"
+    },
+    {
+      "key": "ep:7955461d-cfc4-4a41-a3fc-326269e9d9fc#RESULTATS",
+      "reference_code": "C 43521/26",
+      "stage": "RESULTATS",
+      "administration": "جامعة محمد الأول - وجدة",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/7955461d-cfc4-4a41-a3fc-326269e9d9fc",
+      "telegram_message_id": 436,
+      "posted_at": "2026-11-30T16:05:09+00:00",
+      "grade": "متصرف من الدرجة الثانية لفائدة كلية الاقتصاد والتدبير تاوريرت",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/7955461d-cfc4-4a41-a3fc-326269e9d9fc",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/8baabd444e8ecb551c7b0e0008439d9e.png"
+    },
+    {
+      "key": "ep:0e2f4477-7563-43c6-9dcc-40b4c022d3a2#RESULTATS",
+      "reference_code": "C 43712/26",
+      "stage": "RESULTATS",
+      "administration": "جامعة القاضي عياض",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/0e2f4477-7563-43c6-9dcc-40b4c022d3a2",
+      "telegram_message_id": 437,
+      "posted_at": "2026-11-30T16:05:15+00:00",
+      "grade": "متصرف من الدرجة الثانية - سُلمْ 11",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/0e2f4477-7563-43c6-9dcc-40b4c022d3a2",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/87425aa5b1c57f6e44880cdb6828d23e.png"
+    },
+    {
+      "key": "ep:544bda29-be31-46b8-8ce2-74da6ecb90ed#RESULTATS",
+      "reference_code": "C 43522/26",
+      "stage": "RESULTATS",
+      "administration": "جامعة محمد الأول - وجدة",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/544bda29-be31-46b8-8ce2-74da6ecb90ed",
+      "telegram_message_id": 438,
+      "posted_at": "2026-11-30T16:05:20+00:00",
+      "grade": "تقني من الدرجة الثالثة لفائدة كلية الاقتصاد والتدبير تاوريرت",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/544bda29-be31-46b8-8ce2-74da6ecb90ed",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/8baabd444e8ecb551c7b0e0008439d9e.png"
+    },
+    {
+      "key": "ep:888ddbd2-e7c0-4ac1-9f5a-7ff4c2a50dee#RESULTATS",
+      "reference_code": "C 43714/26",
+      "stage": "RESULTATS",
+      "administration": "جامعة القاضي عياض",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/888ddbd2-e7c0-4ac1-9f5a-7ff4c2a50dee",
+      "telegram_message_id": 439,
+      "posted_at": "2026-11-30T16:05:27+00:00",
+      "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/888ddbd2-e7c0-4ac1-9f5a-7ff4c2a50dee",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/87425aa5b1c57f6e44880cdb6828d23e.png"
     }
   ],
   "seeded_sources": [
@@ -13394,6 +13562,10 @@
     "ep:753d417d-378f-41fb-80ac-53efa610f04b": {
       "added": "2026-11-30",
       "checked": "2026-11-30T15:33:27+00:00"
+    },
+    "ep:c4823027-c6fc-4169-a7ef-d872f1cb2e73": {
+      "added": "2026-11-30",
+      "checked": "2026-11-30T16:03:34+00:00"
     }
   },
   "last_discovery": "2026-11-30",
