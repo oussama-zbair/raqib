@@ -3694,6 +3694,24 @@
       "city": null,
       "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/logo-200.png",
       "official_url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/7b110073-f65c-4352-99aa-170a9ed429d4"
+    },
+    {
+      "id": "C 45041/26",
+      "reference_code": "C 45041/26",
+      "administration": "الشركة الملكية لتشجيع الفرس",
+      "grade": "قانوني في العقود والاستشارات القانونية (ذكور/إناث) – الرباط - Juriste Contrat et Conseil (H/F) - Rabat",
+      "post_count": 1,
+      "deadline": "2026-12-14",
+      "exam_date": null,
+      "urls": [
+        "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/753d417d-378f-41fb-80ac-53efa610f04b"
+      ],
+      "telegram_message_id": 434,
+      "posted_at": "2026-11-30T15:36:21+00:00",
+      "specialty": "قانون الأعمال",
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/logo-206.png",
+      "official_url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/753d417d-378f-41fb-80ac-53efa610f04b"
     }
   ],
   "stages": [
@@ -11179,6 +11197,132 @@
       "exam_date": null,
       "city": null,
       "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/d3d9446802a44259755d38e6d163e820-20261016142634.png"
+    },
+    {
+      "key": "ep:f387799a-b4be-403c-b6e3-a7810f43ef4a#CONVOQUES_ORAL",
+      "reference_code": "C 43819/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة سيدي محمد بن عبد الله -فاس-",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/f387799a-b4be-403c-b6e3-a7810f43ef4a",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T15:34:05+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:d071a866-d383-47e7-a38d-f85b3b459c4b#CONVOQUES",
+      "reference_code": "C 42908/26",
+      "stage": "CONVOQUES",
+      "administration": "الوكالة الوطنية للمحافظة العقارية والمسح العقاري والخرائطية",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/d071a866-d383-47e7-a38d-f85b3b459c4b",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T15:34:08+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:d071a866-d383-47e7-a38d-f85b3b459c4b#CONVOQUES_ORAL",
+      "reference_code": "C 42908/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "الوكالة الوطنية للمحافظة العقارية والمسح العقاري والخرائطية",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/d071a866-d383-47e7-a38d-f85b3b459c4b",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T15:34:08+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:9ce4618f-4086-4c0d-8beb-179c2bd6d260#CONVOQUES",
+      "reference_code": "C 43542/26",
+      "stage": "CONVOQUES",
+      "administration": "جامعة محمد الأول - وجدة",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/9ce4618f-4086-4c0d-8beb-179c2bd6d260",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T15:34:10+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:9ce4618f-4086-4c0d-8beb-179c2bd6d260#CONVOQUES_ORAL",
+      "reference_code": "C 43542/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة محمد الأول - وجدة",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/9ce4618f-4086-4c0d-8beb-179c2bd6d260",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T15:34:10+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:4a3d8dea-ac3a-48f7-905f-de819761ebe4#CONVOQUES",
+      "reference_code": "C 36599/25",
+      "stage": "CONVOQUES",
+      "administration": "مكتب التكوين المهني وإنعاش الشغل",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/4a3d8dea-ac3a-48f7-905f-de819761ebe4",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T15:34:13+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:4a3d8dea-ac3a-48f7-905f-de819761ebe4#CONVOQUES_ORAL",
+      "reference_code": "C 36599/25",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "مكتب التكوين المهني وإنعاش الشغل",
+      "url": "https://www.emploi-public.ma/ar/تفاصيل/المباريات/4a3d8dea-ac3a-48f7-905f-de819761ebe4",
+      "telegram_message_id": null,
+      "posted_at": "2026-11-30T15:34:13+00:00",
+      "seeded": true
+    },
+    {
+      "key": "ep:4a3d8dea-ac3a-48f7-905f-de819761ebe4#RESULTATS",
+      "reference_code": "C 36599/25",
+      "stage": "RESULTATS",
+      "administration": "مكتب التكوين المهني وإنعاش الشغل",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/4a3d8dea-ac3a-48f7-905f-de819761ebe4",
+      "telegram_message_id": 430,
+      "posted_at": "2026-11-30T15:35:47+00:00",
+      "grade": "(Formateur en génie électrique (RH 89/2025",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/4a3d8dea-ac3a-48f7-905f-de819761ebe4",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/605d517e550b20159d6828fa497cec47.png"
+    },
+    {
+      "key": "ep:9ce4618f-4086-4c0d-8beb-179c2bd6d260#RESULTATS",
+      "reference_code": "C 43542/26",
+      "stage": "RESULTATS",
+      "administration": "جامعة محمد الأول - وجدة",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/9ce4618f-4086-4c0d-8beb-179c2bd6d260",
+      "telegram_message_id": 431,
+      "posted_at": "2026-11-30T15:35:53+00:00",
+      "grade": "تقني من الدرجة الثالثة لفائدة كلية اللغات والآداب والفنون الناضور",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/9ce4618f-4086-4c0d-8beb-179c2bd6d260",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/8baabd444e8ecb551c7b0e0008439d9e.png"
+    },
+    {
+      "key": "ep:d071a866-d383-47e7-a38d-f85b3b459c4b#RESULTATS",
+      "reference_code": "C 42908/26",
+      "stage": "RESULTATS",
+      "administration": "الوكالة الوطنية للمحافظة العقارية والمسح العقاري والخرائطية",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/d071a866-d383-47e7-a38d-f85b3b459c4b",
+      "telegram_message_id": 432,
+      "posted_at": "2026-11-30T15:35:59+00:00",
+      "grade": "مهندس الدولة، أو ماستر أو ما يعادله في المعلوميات - تخصص: هندسة البيانات",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/d071a866-d383-47e7-a38d-f85b3b459c4b",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/4024fcce1d8fa75068009dc91ef4a580.png"
+    },
+    {
+      "key": "ep:f387799a-b4be-403c-b6e3-a7810f43ef4a#RESULTATS",
+      "reference_code": "C 43819/26",
+      "stage": "RESULTATS",
+      "administration": "جامعة سيدي محمد بن عبد الله -فاس-",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/f387799a-b4be-403c-b6e3-a7810f43ef4a",
+      "telegram_message_id": 433,
+      "posted_at": "2026-11-30T15:36:06+00:00",
+      "grade": "أستاذ محاضر من الدرجة أ - سُلمْ 11",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_resultats/f387799a-b4be-403c-b6e3-a7810f43ef4a",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/3594e48789e2a5929f096ef6d133a51c.jpg"
     }
   ],
   "seeded_sources": [
@@ -13245,7 +13389,11 @@
     },
     "ep:5bf568c4-55ee-408a-a6bb-96718da04d99": {
       "added": "2026-11-30",
-      "checked": null
+      "checked": "2026-11-30T15:33:31+00:00"
+    },
+    "ep:753d417d-378f-41fb-80ac-53efa610f04b": {
+      "added": "2026-11-30",
+      "checked": "2026-11-30T15:33:27+00:00"
     }
   },
   "last_discovery": "2026-11-30",
