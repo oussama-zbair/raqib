@@ -9,6 +9,8 @@
 
 [![Chaîne Telegram](https://img.shields.io/badge/Telegram-%40RaqibEmploi-229ED9?logo=telegram&logoColor=white)](https://t.me/RaqibEmploi)
 [![Chaîne WhatsApp](https://img.shields.io/badge/WhatsApp-Raqib-25D366?logo=whatsapp&logoColor=white)](https://whatsapp.com/channel/0029VbEJN8rIXnlxFgLlea1w)
+[![Facebook](https://img.shields.io/badge/Facebook-Raqib-1877F2?logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61596842135453)
+[![Instagram](https://img.shields.io/badge/Instagram-%40raqibconcours-E4405F?logo=instagram&logoColor=white)](https://www.instagram.com/raqibconcours)
 [![Site](https://img.shields.io/badge/Site-raqib--emploi.pages.dev-2563EB)](https://raqib-emploi.pages.dev)
 [![CI](https://github.com/oussama-zbair/raqib/actions/workflows/ci.yml/badge.svg)](https://github.com/oussama-zbair/raqib/actions/workflows/ci.yml)
 ![License](https://img.shields.io/badge/license-All%20rights%20reserved-B91C1C)

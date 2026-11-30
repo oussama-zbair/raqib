@@ -259,7 +259,5 @@ const convocationRows = [
         </div>
       </div>
     </section>
-
-    <SiteFooter />
   </div>
 </template>

@@ -798,3 +798,18 @@ html[dir="rtl"] .tg-time { text-align: left; }
   .cx-kpis { grid-template-columns: 1fr 1fr 1fr; }
   .cx-row.cx-row-selects { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* Social icons (footer) */
+.socials { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+.footer-inner .socials a.social {
+  display: grid; place-items: center; width: 40px; height: 40px; margin: 0; opacity: 1;
+  border-radius: 12px; color: #fff; transition: transform .15s ease, filter .15s ease;
+}
+.footer-inner .socials a.social:hover { transform: translateY(-2px); filter: brightness(1.1); }
+.social-telegram { background: #229ED9; }
+.social-whatsapp { background: #25D366; }
+.social-whatsapp .ic-brand { color: #fff; }
+.social-facebook { background: #1877F2; }
+.social-instagram { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
+@media (max-width: 768px) { .socials { justify-content: flex-start; } .footer-inner .socials a.social { width: 44px; height: 44px; } }
+

@@ -52,6 +52,9 @@ useHead({
       <NuxtPage />
     </main>
 
+    <!-- On every page: links to all Raqib channels and social networks. -->
+    <SiteFooter />
+
     <!-- Phone navigation: a bottom tab bar, within reach of the thumb. -->
     <nav class="tabbar" :aria-label="t('nav.home')">
       <NuxtLink to="/">
