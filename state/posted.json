@@ -3568,6 +3568,24 @@
       "city": null,
       "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/b00e09457934e45fbdde2af3e13f6e50.png",
       "official_url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/c88aa65a-8335-45fa-a3a3-ec04b7c4b870"
+    },
+    {
+      "id": "C 45023/26",
+      "reference_code": "C 45023/26",
+      "administration": "شركة حديقة الحيوانات الوطنية",
+      "grade": "مكلف(ة) بالمشتريات والتوريدات",
+      "post_count": 1,
+      "deadline": "2026-12-16",
+      "exam_date": null,
+      "urls": [
+        "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/bf5f65a4-5c5c-4242-afb9-910a1ce8299e"
+      ],
+      "telegram_message_id": 407,
+      "posted_at": "2026-11-30T12:05:54+00:00",
+      "specialty": "المشتريات والتوريدات",
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/7d6e291ae319e45969d5ee0f75ee5d70.png",
+      "official_url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/bf5f65a4-5c5c-4242-afb9-910a1ce8299e"
     }
   ],
   "stages": [
@@ -12766,6 +12784,10 @@
     "ep:31169e07-4e92-4c15-8eb9-11aa803f1b2c": {
       "added": "2026-11-30",
       "checked": "2026-11-30T11:05:16+00:00"
+    },
+    "ep:bf5f65a4-5c5c-4242-afb9-910a1ce8299e": {
+      "added": "2026-11-30",
+      "checked": "2026-11-30T12:04:07+00:00"
     }
   },
   "last_discovery": "2026-11-30",
