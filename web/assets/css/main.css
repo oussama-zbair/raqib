@@ -813,3 +813,16 @@ html[dir="rtl"] .tg-time { text-align: left; }
 .social-instagram { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%); }
 @media (max-width: 768px) { .socials { justify-content: flex-start; } .footer-inner .socials a.social { width: 44px; height: 44px; } }
 
+/* ---- students page ---- */
+.st-card::before { background: var(--brand-2); }
+.st-card.k-liste::before { background: var(--amber); }
+.st-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.st-kind { font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px;
+  background: color-mix(in srgb, var(--brand-2) 14%, transparent); color: var(--brand-2); }
+.st-card.k-liste .st-kind { background: color-mix(in srgb, var(--amber) 16%, transparent); color: var(--amber); }
+.st-title { margin: 0; font-size: 17px; line-height: 1.4; }
+.st-summary { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.6;
+  display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.st-meta { display: flex; flex-wrap: wrap; gap: 4px 12px; font-size: 12.5px; color: var(--muted); }
+.st-note { margin-top: 24px; text-align: center; color: var(--muted); font-size: 13px; }
+

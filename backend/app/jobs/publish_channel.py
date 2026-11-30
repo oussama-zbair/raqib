@@ -27,12 +27,15 @@ from app.notify.channel import (
     TelegramError,
     channel_footer,
     format_for_send,
+    format_student_post,
     format_update_post,
     send_post,
+    send_student_post,
 )
 from app.scrapers.base import Scraper, make_client
 from app.scrapers.dreamjob_ma import DreamjobScraper
 from app.scrapers.emploi_public import EmploiPublicScraper
+from app.scrapers.tawjihnet import TawjihnetScraper
 from app.scrapers.wadifapublic_ma import WadifaPublicScraper
 
 logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(message)s")
@@ -45,6 +48,10 @@ log = logging.getLogger("publish_channel")
 # so they are not in the registry; their scrapers stay for local use and tests.
 SCRAPERS: list[Scraper] = [EmploiPublicScraper()]
 _UNUSED_IN_CI = (WadifaPublicScraper, DreamjobScraper)
+# Student news (after-bac concours, CPGE, master, doctorate, lists, results).
+STUDENT_SCRAPERS: list = [TawjihnetScraper()]
+MAX_STUDENT_POSTS_PER_RUN = 5  # job posts must never be buried by a burst of lists
+STUDENT_MAX_AGE_DAYS = 3
 MAX_POSTS_PER_RUN = 15
 DETAIL_DELAY_SECONDS = 1.0
 _SEP = "-" * 40
@@ -194,6 +201,58 @@ def _tracked_events(
     return out
 
 
+def _publish_students(state: PostedState, scrapers: list, sender, channel: str, dry_run: bool,
+                      errors: list[str], status: dict[str, str]) -> int:
+    """Post new student items, oldest first, at most MAX_STUDENT_POSTS_PER_RUN per run.
+
+    The first time a source is read, what it already lists is recorded without posting.
+    """
+    from datetime import datetime, timedelta, timezone
+
+    sent = 0
+    cutoff = datetime.now(timezone.utc) - timedelta(days=STUDENT_MAX_AGE_DAYS)
+    for scraper in scrapers:
+        try:
+            items = scraper.fetch()
+            status[scraper.source_name] = f"ok ({len(items)} items)"
+        except Exception as exc:  # noqa: BLE001
+            log.exception("student source %s failed", scraper.source_name)
+            status[scraper.source_name] = f"FAILED ({_why(exc)})"
+            continue
+        feed = f"student:{scraper.source_name}"
+        fresh = [i for i in items if not state.knows_student(i.url)]
+        if feed not in state.seeded_sources:
+            for item in fresh:
+                state.add_student(item, None, seeded=True)
+            state.seeded_sources.append(feed)
+            log.info("first watch of %s: %d student items recorded", scraper.source_name, len(fresh))
+            continue
+        for item in fresh:
+            if item.published and item.published < cutoff:
+                state.add_student(item, None, seeded=True)  # too old to be news
+        fresh = [i for i in fresh if not state.knows_student(i.url)]
+        fresh.sort(key=lambda i: i.published or datetime.now(timezone.utc))
+        for item in fresh[: max(0, MAX_STUDENT_POSTS_PER_RUN - sent)]:
+            text = format_student_post(item)
+            if dry_run:
+                print(f"{text}\n[button: {item.url}] [image: raqib student card]\n{_SEP}")
+                message_id = None
+            else:
+                ok, message_id = _try_send(sender, state, f"student:{item.url}", errors,
+                                           item, text, channel)
+                time.sleep(SEND_INTERVAL_SECONDS)
+                if not ok:
+                    if state.gave_up(f"student:{item.url}"):
+                        state.add_student(item, None, seeded=True)
+                    state.save()
+                    continue
+            state.add_student(item, message_id)
+            if not dry_run:
+                state.save()
+            sent += 1
+    return sent
+
+
 def _scrape(scrapers: list[Scraper]) -> tuple[list[RawAnnouncement], dict[str, str]]:
     """Fetch every source in isolation. Returns items and a per-source status."""
     items: list[RawAnnouncement] = []
@@ -319,13 +378,19 @@ def run(
     scrapers: list[Scraper] | None = None,
     sender=send_post,
     max_posts: int = MAX_POSTS_PER_RUN,
+    student_scrapers: list | None = None,
+    student_sender=send_student_post,
 ) -> dict:
+    # Tests that pass their own scrapers never touch the network for student news.
+    if student_scrapers is None:
+        student_scrapers = STUDENT_SCRAPERS if scrapers is None else []
     scrapers = scrapers if scrapers is not None else SCRAPERS
     settings = get_settings()
     channel = settings.telegram_channel_id.strip()
     if not dry_run and not (channel and settings.telegram_bot_token):
         raise SystemExit("TELEGRAM_CHANNEL_ID and TELEGRAM_BOT_TOKEN are required (or use --dry-run)")
-    if not dry_run and sender is send_post and not _may_send_here():
+    real = sender is send_post or (student_sender is send_student_post and student_scrapers)
+    if not dry_run and real and not _may_send_here():
         # Only the scheduled cloud run may post. A second copy of the job (a laptop, a
         # forgotten terminal) would read an older state file and post duplicates.
         raise SystemExit("Real sending only runs in GitHub Actions. Use --dry-run locally, "
@@ -431,6 +496,8 @@ def run(
         if not dry_run:
             state.save()
 
+    student_sent = _safe(errors, "students", 0, _publish_students, state, student_scrapers,
+                         student_sender, channel, dry_run, errors, status)
     if (not dry_run) or save_state:
         state.save()
     digest_parts = 0
@@ -444,6 +511,7 @@ def run(
         "sources": status,
         "posts": sent,
         "stage_posts": stage_sent,
+        "student_posts": student_sent,
         "updates": len(updates),
         "whatsapp_cards": digest_parts,
         "dry_run": dry_run,

@@ -18,6 +18,7 @@ from app.matching.job_title import job_family, job_title, scale_of
 
 KEEP_CLOSED_DAYS = 30  # closed concours stay listed this long (their stages still matter)
 UPDATES_DAYS = 30
+STUDENTS_DAYS = 60  # the website lists student news of the last two months
 STAGE_ORDER = [s.value for s in CompetitionStage]
 
 
@@ -86,6 +87,21 @@ def build(state: PostedState, last_run: dict) -> dict:
     ]
     updates.sort(key=lambda u: u.get("posted_at") or "", reverse=True)
 
+    student_since = (datetime.now(timezone.utc) - timedelta(days=STUDENTS_DAYS)).isoformat()
+    students = [
+        {
+            "url": s.get("url"),
+            "title": s.get("title"),
+            "summary": s.get("summary"),
+            "kind": s.get("kind"),
+            "source": s.get("source"),
+            "published": s.get("published"),
+        }
+        for s in state.students
+        if (s.get("published") or s.get("posted_at") or "") >= student_since
+    ]
+    students.sort(key=lambda s: s.get("published") or "", reverse=True)
+
     open_count = sum(1 for c in concours if (c.get("deadline") or "9999") >= today.isoformat())
     return {
         "updated_at": last_run.get("finished_at"),
@@ -99,9 +115,11 @@ def build(state: PostedState, last_run: dict) -> dict:
             "posted_total": len(state.posted),
             "stage_posts_total": sum(1 for s in state.stages if not s.get("seeded")),
             "followed": len(state.tracked),
+            "students": len(students),
         },
         "concours": concours,
         "updates": updates,
+        "students": students,
     }
 
 

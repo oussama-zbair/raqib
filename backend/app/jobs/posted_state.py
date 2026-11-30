@@ -43,6 +43,7 @@ class PostedState:
         self.tracked: dict[str, dict] = {}
         self.last_discovery: str | None = None
         self.send_failures: dict[str, int] = {}
+        self.students: list[dict] = []  # student news posts (see publish_students)
         self.last_digest_slot: str | None = None  # WhatsApp digest, e.g. "2026-11-26-am"
         self.last_digest_at: str | None = None
         if self.path.exists() and self.path.read_text(encoding="utf-8").strip():
@@ -54,8 +55,35 @@ class PostedState:
             self.tracked = data.get("tracked", {})
             self.last_discovery = data.get("last_discovery")
             self.send_failures = data.get("send_failures", {})
+            self.students = data.get("students", [])
             self.last_digest_slot = data.get("last_digest_slot")
             self.last_digest_at = data.get("last_digest_at")
+
+    # ---- student news ---------------------------------------------------------------
+    STUDENTS_KEEP_DAYS = 120
+
+    def knows_student(self, url: str) -> bool:
+        return any(s.get("url") == url for s in self.students)
+
+    def add_student(self, item, message_id: int | None, seeded: bool = False) -> dict:
+        entry = {
+            "url": item.url,
+            "source": item.source_name,
+            "title": item.title,
+            "summary": item.summary,
+            "kind": item.kind,
+            "published": item.published.isoformat() if item.published else None,
+            "telegram_message_id": message_id,
+            "posted_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        }
+        if seeded:
+            entry["seeded"] = True
+        self.students.append(entry)
+        return entry
+
+    def _expire_students(self) -> None:
+        cutoff = (datetime.now(timezone.utc) - timedelta(days=self.STUDENTS_KEEP_DAYS)).isoformat()
+        self.students = [s for s in self.students if (s.get("posted_at") or "") >= cutoff]
 
     # ---- send failures (a post Telegram refuses is retried, then dropped) -------------
     MAX_SEND_FAILURES = 3
@@ -232,12 +260,14 @@ class PostedState:
         cutoff = (date.today() - timedelta(days=REJECTED_TTL_DAYS)).isoformat()
         self.rejected = {u: d for u, d in self.rejected.items() if d >= cutoff}
         self._expire_tracked()
+        self._expire_students()
         self.path.parent.mkdir(parents=True, exist_ok=True)
         payload = json.dumps(
             {"version": 1, "posted": self.posted, "stages": self.stages,
              "seeded_sources": self.seeded_sources, "tracked": self.tracked,
              "last_discovery": self.last_discovery, "send_failures": self.send_failures,
              "last_digest_slot": self.last_digest_slot, "last_digest_at": self.last_digest_at,
+             "students": self.students,
              "rejected": self.rejected},
             ensure_ascii=False,
             indent=2,

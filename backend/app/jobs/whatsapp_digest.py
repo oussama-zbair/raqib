@@ -288,13 +288,31 @@ def stage_card(s: dict, today: str) -> dict:
     return {"caption": _fit(build), "logo": s.get("logo_url")}
 
 
+def student_card(s: dict) -> dict:
+    from app.matching.students import label
+
+    lines = [f"🎓 *الطلبة* · {label(s.get('kind') or 'ETUDES', 'ar')}", "",
+             f"*{_cut(s.get('title'), 300)}*"]
+    if s.get("summary"):
+        lines.append(_cut(s["summary"], 400))
+    lines.append("")
+    if s.get("published"):
+        lines.append(f"📅 {_long_date(s['published'][:10])}")
+    lines.append(f"🔗 التفاصيل: {s.get('url')}")
+    return {"caption": "\n".join(lines)[:CAPTION_LIMIT], "logo": None, "student": True}
+
+
 def build_cards(state: PostedState, since: str, now: datetime, site: str,
                 telegram: str) -> tuple[list[dict], str]:
     """(cards, closing text): new concours first, then lists and results."""
     new, stages = _select(state, since, now)
     today = now.astimezone(TZ).date().isoformat()
     # New concours first: people can still apply. Lists and results fill the rest.
-    cards = [announcement_card(e) for e in new] + [stage_card(s, today) for s in stages]
+    students = [s for s in state.students
+                if not s.get("seeded") and s.get("telegram_message_id") is not None
+                and (s.get("posted_at") or "") > since]
+    cards = ([announcement_card(e) for e in new] + [stage_card(s, today) for s in stages]
+             + [student_card(s) for s in students])
     extra = len(cards) - MAX_CARDS
     closing = [f"🌐 كل المباريات مع البحث: {site}/competitions",
                f"✈️ تيليجرام: {telegram}",
@@ -309,7 +327,7 @@ def _send_cards(chat_id: str, cards: list[dict], closing: str) -> None:
     closing text. Captions are plain text: the * stay as WhatsApp bold marks."""
     import time
 
-    from app.notify.channel import TelegramError, _emblem, _request, fetch_image
+    from app.notify.channel import TelegramError, _emblem, _request, fetch_image, student_image
 
     how = (f"📲 <b>{len(cards)} بطاقة جاهزة لقناة واتساب</b>\n\n"
            "لكل بطاقة:\n"
@@ -320,7 +338,8 @@ def _send_cards(chat_id: str, cards: list[dict], closing: str) -> None:
     _request("sendMessage", {"chat_id": chat_id, "parse_mode": "HTML", "text": how})
     for card in cards:
         sent = False
-        for image in (fetch_image(card.get("logo")), _emblem()):
+        images = (student_image(),) if card.get("student") else (fetch_image(card.get("logo")), _emblem())
+        for image in images:
             if image is None:
                 continue
             try:

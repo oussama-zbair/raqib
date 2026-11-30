@@ -46,7 +46,7 @@ export default defineNuxtConfig({
 
   nitro: {
     preset: "cloudflare-pages",
-    prerender: { routes: ["/", "/competitions", "/sources"], crawlLinks: true },
+    prerender: { routes: ["/", "/competitions", "/etudiants", "/sources"], crawlLinks: true },
   },
 
   app: {

@@ -84,6 +84,22 @@ class RawAnnouncement(BaseModel):
     feed: str | None = None  # listing this came from, e.g. "emploi-public.ma:collec"
 
 
+class StudentItem(BaseModel):
+    """A student news item (after-bac concours, CPGE, master, doctorate, lists, results).
+
+    Only the title, a short summary and the link are kept: the full article belongs to
+    its source, and every post links back to it.
+    """
+
+    source_name: str
+    url: str
+    title: str
+    summary: str = ""
+    published: datetime | None = None
+    categories: list[str] = Field(default_factory=list)
+    kind: str = "ETUDES"  # BAC, CPGE, MASTER, DOCTORAT, LISTE, ETUDES
+
+
 class CompetitionFields(BaseModel):
     """Structured competition fields, whether parsed directly or via Gemini fallback."""
 

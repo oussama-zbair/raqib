@@ -33,6 +33,7 @@ const socials = [
       <div>
         <h5>{{ t("footer.product") }}</h5>
         <NuxtLink to="/competitions">{{ t("nav.competitions") }}</NuxtLink>
+        <NuxtLink to="/etudiants">{{ t("nav.students") }}</NuxtLink>
         <NuxtLink to="/sources">{{ t("footer.status") }}</NuxtLink>
       </div>
 

@@ -4,7 +4,8 @@
     "competitions": "Concours",
     "sources": "Sources",
     "openBot": "Ouvrir le bot",
-    "channel": "Rejoindre la chaîne"
+    "channel": "Rejoindre la chaîne",
+    "students": "Étudiants"
   },
   "hero": {
     "badge": "Gratuit · Source officielle · FR / AR",
@@ -241,5 +242,23 @@
     "title": "Page introuvable",
     "text": "La page que vous cherchez n'existe pas ou a été déplacée.",
     "back": "Retour à l'accueil"
+  },
+  "students": {
+    "title": "Étudiants",
+    "subtitle": "Concours après le bac, CPGE, master, doctorat, listes et résultats. Mis à jour toutes les 30 minutes.",
+    "follow": "Suivre sur Telegram",
+    "search": "École, concours, ville…",
+    "type": "Type",
+    "read": "Lire l'article",
+    "empty": "Les premières actualités étudiantes arrivent très bientôt.",
+    "note": "Titres et résumés courts, avec un lien vers l'article d'origine. Vérifiez toujours les dates sur la source officielle.",
+    "kinds": {
+      "LISTE": "Listes et résultats",
+      "BAC": "Après le bac",
+      "CPGE": "CPGE",
+      "MASTER": "Master",
+      "DOCTORAT": "Doctorat",
+      "ETUDES": "Études"
+    }
   }
 }

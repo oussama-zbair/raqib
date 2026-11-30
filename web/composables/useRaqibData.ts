@@ -39,6 +39,15 @@ export interface StageUpdate {
   posted_at: string | null;
 }
 
+export interface StudentNews {
+  url: string;
+  title: string;
+  summary: string | null;
+  kind: string;
+  source: string | null;
+  published: string | null;
+}
+
 export interface PublicData {
   updated_at: string | null;
   channel: string;
@@ -46,6 +55,7 @@ export interface PublicData {
   stats: { open: number; posted_total: number; stage_posts_total: number; followed: number };
   concours: Concours[];
   updates: StageUpdate[];
+  students?: StudentNews[];
 }
 
 export function useRaqibData() {

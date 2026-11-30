@@ -137,13 +137,15 @@ def test_update_post():
 
 def test_stage_cards_and_tags():
     from app.db.models import CompetitionStage
-    from app.notify.channel import format_stage_post, keyboard
+    from datetime import timedelta
+    from app.notify.channel import fmt_date, format_stage_post, keyboard
+    _soon = date.today() + timedelta(days=10)  # exam dates in the past are hidden
     conv = _wadifa().model_copy(update={
-        "stage": CompetitionStage.CONVOQUES, "exam_date": date(2026, 11, 29),
+        "stage": CompetitionStage.CONVOQUES, "exam_date": _soon,
         "city": "الدار البيضاء", "list_pdf_url": "https://e/list.pdf"})
     text = format_stage_post(conv)
     assert text.startswith("📋 <b>لوائح المدعوين لاجتياز الاختبار الكتابي</b>")
-    assert "📅 تاريخ الاختبار: <b>الأحد 29 نونبر 2026</b>" in text
+    assert f"📅 تاريخ الاختبار: <b>{fmt_date(_soon, 'ar')}</b>" in text
     assert text.endswith("#استدعاء_الكتابي #الدار_البيضاء")
     assert keyboard(conv)["inline_keyboard"][0][0] == {
         "text": "📄 تحميل اللائحة", "url": "https://e/list.pdf"}

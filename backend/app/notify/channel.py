@@ -498,3 +498,75 @@ def send_post(
         except TelegramError as exc:
             log.warning("share button not added: %s", exc)
     return message_id
+
+
+# ---- student posts ---------------------------------------------------------------------
+STUDENT_MARK_PATH = ASSETS / "raqib-mark.png"
+_STUDENT_CACHE: bytes | None = None
+
+
+def student_image() -> tuple[str, bytes, str]:
+    """The Raqib mark on the branded card: the image of every student post.
+
+    Student news comes from articles whose images belong to their authors, so the
+    post carries our own image and links back to the source.
+    """
+    global _STUDENT_CACHE
+    if _STUDENT_CACHE is None:
+        raw = STUDENT_MARK_PATH.read_bytes()
+        _STUDENT_CACHE = logo_card(raw) or raw
+    return ("raqib-etudiants.png", _STUDENT_CACHE, "image/png")
+
+
+def _source_host(url: str) -> str:
+    from urllib.parse import urlparse
+
+    host = urlparse(url).netloc
+    return host[4:] if host.startswith("www.") else host
+
+
+def format_student_post(item) -> str:
+    """Student card: kind, title, short summary, date, source, hashtags."""
+    from app.matching.students import hashtags, label
+
+    lines = [f"🎓 <b>الطلبة</b> · {label(item.kind, 'ar')}", "", f"<b>{_clean(item.title)}</b>"]
+    if item.summary:
+        lines.append(_clean(item.summary))
+    lines.append("")
+    if item.published:
+        lines.append(f"📅 {fmt_date(item.published.date(), 'ar')}")
+    lines.append(f"📰 المصدر: {_source_host(item.url)}")
+    lines += ["", hashtags(item.kind)]
+    text = "\n".join(lines)
+    if len(text) > CAPTION_LIMIT:  # shorten the summary, never cut the HTML
+        short = item.model_copy(update={"summary": item.summary[: max(0, len(item.summary) - (len(text) - CAPTION_LIMIT) - 2)] + "…"})
+        return format_student_post(short)
+    return text
+
+
+def student_keyboard(item, share_url: str | None = None) -> dict:
+    row = [{"text": "📄 التفاصيل", "url": item.url}]
+    if share_url:
+        row.append({"text": "📤 شارك", "url": share_url})
+    return {"inline_keyboard": [row]}
+
+
+def send_student_post(item, text: str, channel_id: str) -> int:
+    """Send one student card (Raqib image + caption) and return its message id."""
+    import json
+
+    data = {"chat_id": channel_id, "parse_mode": "HTML", "caption": text,
+            "reply_markup": json.dumps(student_keyboard(item))}
+    res = _request("sendPhoto", data, files={"photo": student_image()})
+    message_id = res["result"]["message_id"]
+    share = _share_url(channel_id, message_id)
+    if share:
+        try:
+            _request("editMessageReplyMarkup", {
+                "chat_id": channel_id, "message_id": message_id,
+                "reply_markup": student_keyboard(item, share),
+            })
+        except TelegramError as exc:
+            log.warning("share button not added: %s", exc)
+    return message_id
+

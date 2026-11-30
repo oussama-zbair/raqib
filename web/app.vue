@@ -30,6 +30,7 @@ useHead({
       <nav class="nav">
         <NuxtLink to="/">{{ t("nav.home") }}</NuxtLink>
         <NuxtLink to="/competitions">{{ t("nav.competitions") }}</NuxtLink>
+        <NuxtLink to="/etudiants">{{ t("nav.students") }}</NuxtLink>
         <NuxtLink to="/sources">{{ t("nav.sources") }}</NuxtLink>
       </nav>
       <div class="topbar-actions">
@@ -70,11 +71,11 @@ useHead({
         </svg>
         <span>{{ t("nav.competitions") }}</span>
       </NuxtLink>
-      <NuxtLink to="/sources">
+      <NuxtLink to="/etudiants">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M3 12h4l3 8 4-16 3 8h4" />
+          <path d="M22 9 12 4 2 9l10 5 10-5z" /><path d="M6 11.5V16c0 1.5 2.7 3 6 3s6-1.5 6-3v-4.5" /><path d="M22 9v5" />
         </svg>
-        <span>{{ t("nav.sources") }}</span>
+        <span>{{ t("nav.students") }}</span>
       </NuxtLink>
       <a :href="channelUrl" target="_blank" rel="noopener" class="tab-tg">
         <BrandIcon name="telegram" :size="22" />
