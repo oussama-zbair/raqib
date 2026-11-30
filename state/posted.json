@@ -3513,6 +3513,24 @@
       "city": null,
       "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/13fed318bf4c8b194aabe1c82e462820.png",
       "official_url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/b050a3cb-668c-48a2-8d68-3f313c988930"
+    },
+    {
+      "id": "C 45019/26",
+      "reference_code": "C 45019/26",
+      "administration": "الوكالة المغربية لمكافحة المنشطات",
+      "grade": "متصرف من الدرجة الثالثة - سُلمْ 10",
+      "post_count": 4,
+      "deadline": "2026-12-14",
+      "exam_date": "2026-12-21",
+      "urls": [
+        "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/f9ae6e17-4d91-4ada-9cf7-97929ba9d045"
+      ],
+      "telegram_message_id": 400,
+      "posted_at": "2026-11-30T10:36:21+00:00",
+      "specialty": "العلوم القانونية بالفرنسية تخصص قانون خاص / إدارة الأعمال / التواصل أو المعلومات أو السمعي البصري / العلوم الاقتصادية تخصص التقنيات البنكية",
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/b00e09457934e45fbdde2af3e13f6e50.png",
+      "official_url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/f9ae6e17-4d91-4ada-9cf7-97929ba9d045"
     }
   ],
   "stages": [
@@ -10594,6 +10612,20 @@
       "exam_date": null,
       "city": null,
       "logo_url": null
+    },
+    {
+      "key": "ep:f2064e9e-95d5-4eb6-bb58-cb375e09353a#CONVOQUES_ORAL",
+      "reference_code": "C 44484/26",
+      "stage": "CONVOQUES_ORAL",
+      "administration": "جامعة الحسن الثاني - الدارالبيضاء",
+      "url": "https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/f2064e9e-95d5-4eb6-bb58-cb375e09353a",
+      "telegram_message_id": 399,
+      "posted_at": "2026-11-30T10:36:07+00:00",
+      "grade": "أستاذ محاضر لفائدة كلية العلوم بن امسيك",
+      "list_pdf_url": "https://www.emploi-public.ma/ar/تحميل/المباريات/list_convoques_oral/f2064e9e-95d5-4eb6-bb58-cb375e09353a",
+      "exam_date": null,
+      "city": null,
+      "logo_url": "https://www.emploi-public.ma/backoffice/files/images/administrations/48fd46eb3d360ebccadcbcff69793732.png"
     }
   ],
   "seeded_sources": [
@@ -12577,6 +12609,14 @@
     "ep:baf4c125-9b1e-4fc1-84e2-0d720e7caf80": {
       "added": "2026-11-30",
       "checked": "2026-11-30T08:31:40+00:00"
+    },
+    "ep:f9ae6e17-4d91-4ada-9cf7-97929ba9d045": {
+      "added": "2026-11-30",
+      "checked": "2026-11-30T10:34:06+00:00"
+    },
+    "ep:f2064e9e-95d5-4eb6-bb58-cb375e09353a": {
+      "added": "2026-11-30",
+      "checked": "2026-11-30T10:34:33+00:00"
     }
   },
   "last_discovery": "2026-11-30",
