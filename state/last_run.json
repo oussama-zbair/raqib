@@ -1,5 +1,5 @@
 {
-  "finished_at": "2026-12-01T09:31:25+00:00",
+  "finished_at": "2026-12-01T10:59:56+00:00",
   "sources": {
     "emploi-public.ma": "FAILED (ConnectTimeout)",
     "tawjihnet.net": "ok (20 items)"
@@ -8,7 +8,7 @@
   "stage_posts": 0,
   "student_posts": 0,
   "updates": 0,
-  "whatsapp_cards": 3,
+  "whatsapp_cards": 0,
   "dry_run": false,
   "items_by_source_and_stage": {}
 }
