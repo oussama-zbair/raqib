@@ -14362,6 +14362,7 @@
   },
   "last_discovery": "2026-12-01",
   "send_failures": {},
+  "sources_down": [],
   "last_digest_slot": "2026-12-01-pm",
   "last_digest_at": "2026-12-01T15:20:04+00:00",
   "students": [
