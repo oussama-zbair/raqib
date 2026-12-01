@@ -336,36 +336,36 @@ def _select_it(
 
 def _alert_if_down(status: dict[str, str], state: PostedState,
                    owner_chat_id: str, channel: str) -> None:
-    """Send the owner a Telegram message when a source has been down for 2+ runs."""
+    """Send the owner a Telegram message when a source has been down for 2+ consecutive runs.
+
+    state.sources_down keeps the set that was down last run. After the alert, the set is
+    updated so a source recovering and failing again triggers a fresh alert.
+    """
     if not owner_chat_id:
         return
     failed = {src for src, s in status.items() if s.upper().startswith("FAILED")}
-    new_down = failed - set(state.sources_down or [])
-    # Only alert when a source *starts* failing (or reappears after recovering).
-    if not new_down:
-        # Clear the list so a re-failure triggers a fresh alert.
-        state.sources_down = [s for s in (state.sources_down or []) if s in failed]
-        return
-    # Must be down at least 2 consecutive runs before alerting (the first may be a blip).
-    consecutive = set(state.sources_down or []) & failed
+    prev = set(state.sources_down or [])
+    # Sources down at least 2 consecutive runs: alert now.
+    consecutive = failed & prev
+    # Update the record with whatever is currently failing.
+    state.sources_down = sorted(failed)
     if not consecutive:
-        # First failure, or a different source: record but no alert yet.
-        state.sources_down = sorted(set(state.sources_down or []) | failed)
-        return
+        return  # first failure, or already recovered: no alert yet
     from app.notify.channel import TelegramError, _request
 
-    for src in consecutive:
-        msg = (f"⚠️ <b>Raqib alerte</b>\n\nLa source <code>{src}</code> est en échec depuis "
-               f"au moins 2 exécutions consécutives.\n\n"
-               f"État : <code>{status.get(src)}</code>\n\n"
-               f"Vérifiez <code>state/last_run.json</code> ou les Actions GitHub. "
-               f"Aucun nouveau concours ne sera posté jusqu'à ce que la source réponde.")
+    for src in sorted(consecutive):
+        msg = (f"\u26a0\ufe0f <b>Raqib alerte</b>\n\n"
+               f"La source <code>{src}</code> est en \u00e9chec depuis au moins "
+               f"2 ex\u00e9cutions cons\u00e9cutives.\n\n"
+               f"\u00c9tat : <code>{status.get(src, '?')}</code>\n\n"
+               f"V\u00e9rifiez <code>state/last_run.json</code> ou l'onglet Actions sur GitHub.\n"
+               f"Le canal continue \u00e0 poster d\u00e8s que la source r\u00e9pond \u00e0 nouveau.")
         try:
             _request("sendMessage", {"chat_id": owner_chat_id, "parse_mode": "HTML",
                                      "text": msg, "link_preview_options": {"is_disabled": True}})
+            log.info("source-down alert sent for %s", src)
         except TelegramError as exc:
             log.warning("alert not sent: %s", exc)
-    state.sources_down = list(failed)
 
 
 def _may_send_here() -> bool:
