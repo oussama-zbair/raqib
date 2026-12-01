@@ -334,6 +334,40 @@ def _select_it(
     return selected, known_posted
 
 
+def _alert_if_down(status: dict[str, str], state: PostedState,
+                   owner_chat_id: str, channel: str) -> None:
+    """Send the owner a Telegram message when a source has been down for 2+ runs."""
+    if not owner_chat_id:
+        return
+    failed = {src for src, s in status.items() if s.upper().startswith("FAILED")}
+    new_down = failed - set(state.sources_down or [])
+    # Only alert when a source *starts* failing (or reappears after recovering).
+    if not new_down:
+        # Clear the list so a re-failure triggers a fresh alert.
+        state.sources_down = [s for s in (state.sources_down or []) if s in failed]
+        return
+    # Must be down at least 2 consecutive runs before alerting (the first may be a blip).
+    consecutive = set(state.sources_down or []) & failed
+    if not consecutive:
+        # First failure, or a different source: record but no alert yet.
+        state.sources_down = sorted(set(state.sources_down or []) | failed)
+        return
+    from app.notify.channel import TelegramError, _request
+
+    for src in consecutive:
+        msg = (f"⚠️ <b>Raqib alerte</b>\n\nLa source <code>{src}</code> est en échec depuis "
+               f"au moins 2 exécutions consécutives.\n\n"
+               f"État : <code>{status.get(src)}</code>\n\n"
+               f"Vérifiez <code>state/last_run.json</code> ou les Actions GitHub. "
+               f"Aucun nouveau concours ne sera posté jusqu'à ce que la source réponde.")
+        try:
+            _request("sendMessage", {"chat_id": owner_chat_id, "parse_mode": "HTML",
+                                     "text": msg, "link_preview_options": {"is_disabled": True}})
+        except TelegramError as exc:
+            log.warning("alert not sent: %s", exc)
+    state.sources_down = list(failed)
+
+
 def _may_send_here() -> bool:
     import os
 
@@ -507,6 +541,8 @@ def run(
         digest_parts = _safe(errors, "whatsapp digest", 0, whatsapp_digest.maybe_send, state,
                              settings.owner_chat_id.strip(), settings.website_url,
                              f"https://t.me/{channel.lstrip('@')}")
+        _safe(errors, "source alert", None, _alert_if_down, status, state,
+              settings.owner_chat_id.strip(), channel)
     summary = {
         "sources": status,
         "posts": sent,

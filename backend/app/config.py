@@ -45,7 +45,7 @@ class Settings(BaseSettings):
 
     # Scraping
     http_user_agent: str = "RaqibBot/0.1 (+https://t.me/RaqibEmploi; https://github.com/oussama-zbair/raqib)"
-    request_timeout_seconds: int = 30
+    request_timeout_seconds: int = 20  # portal goes unreachable for one run if 20 s pass
 
     # Telethon (optional, later phase)
     telethon_api_id: str = ""
