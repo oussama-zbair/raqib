@@ -14363,8 +14363,8 @@
   "last_discovery": "2026-12-02",
   "send_failures": {},
   "sources_down": [],
-  "last_digest_slot": "2026-12-02-pm",
-  "last_digest_at": "2026-12-02T15:15:12+00:00",
+  "last_digest_slot": "2026-12-02-night",
+  "last_digest_at": "2026-12-02T21:13:27+00:00",
   "students": [
     {
       "url": "https://www.tawjihnet.net/preselection-profs-crmef-men-gov-17953-postes-2026/",
@@ -14595,6 +14595,16 @@
       "published": "2026-12-02T12:25:52+00:00",
       "telegram_message_id": 476,
       "posted_at": "2026-12-02T13:15:56+00:00"
+    },
+    {
+      "url": "https://www.tawjihnet.net/resultats-bourse-istihqaq-fm6-2026/",
+      "source": "tawjihnet.net",
+      "title": "Résultats Bourse ISTIHQAQ FM6 2026",
+      "summary": "Fondation Mohammed VI de Promotion des Œuvres Sociales de l’Education Formation FM Résultats et listes bourse ISTIHQAQ FM6 2026 FM6 مؤسسة محمد السادس للأعمال الاجتماعية للتربية والتكوين FM6 نتائج ولوائح المستفيدين منحة…",
+      "kind": "LISTE",
+      "published": "2026-12-02T20:26:38+00:00",
+      "telegram_message_id": 479,
+      "posted_at": "2026-12-02T21:13:27+00:00"
     }
   ],
   "rejected": {
