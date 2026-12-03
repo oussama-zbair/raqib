@@ -14365,7 +14365,9 @@
   "sources_down": [
     "emploi-public.ma"
   ],
-  "sources_alerted": [],
+  "sources_alerted": [
+    "emploi-public.ma"
+  ],
   "last_digest_slot": "2026-12-03-am",
   "last_digest_at": "2026-12-03T09:18:58+00:00",
   "students": [
