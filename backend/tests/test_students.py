@@ -116,7 +116,8 @@ def test_students_reach_the_website_and_the_whatsapp_cards(tmp_path):
     state.add_student(_item(2, hours_ago=5), None, seeded=True)  # older: listed second
     out = public_export.build(state, {})
     assert [s["title"] for s in out["students"]] == ["Résultats ENSA 1", "Résultats ENSA 2"]
-    assert "42" not in str(out["students"])  # no Telegram ids on the website
+    # No Telegram ids on the website (checked by key: a timestamp can contain "42").
+    assert all("telegram_message_id" not in s and 42 not in s.values() for s in out["students"])
     now = datetime.now(timezone.utc)
     cards, _ = build_cards(state, (now - timedelta(hours=2)).isoformat(), now, "https://s", "https://t")
     student = [c for c in cards if c.get("student")]

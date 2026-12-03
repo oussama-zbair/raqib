@@ -355,6 +355,10 @@ def _alert_if_down(status: dict[str, str], state: PostedState,
     consecutive = failed & prev
     # Update the record with whatever is currently failing.
     state.sources_down = sorted(failed)
+    # One alert per outage: a source is alerted again only after it has recovered.
+    alerted = set(state.sources_alerted or []) & failed
+    consecutive -= alerted
+    state.sources_alerted = sorted(alerted | consecutive)
     if not consecutive:
         return  # first failure, or already recovered: no alert yet
     from app.notify.channel import TelegramError, _request
@@ -558,6 +562,7 @@ def run(
                              f"https://t.me/{channel.lstrip('@')}")
         _safe(errors, "source alert", None, _alert_if_down, status, state,
               settings.owner_chat_id.strip(), channel)
+        state.save()  # keep the outage record, or the alert never sees 2 runs in a row
     summary = {
         "sources": status,
         "posts": sent,

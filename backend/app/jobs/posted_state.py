@@ -46,6 +46,7 @@ class PostedState:
         self.last_discovery: str | None = None
         self.send_failures: dict[str, int] = {}
         self.sources_down: list[str] = []  # sources that failed last run, for the alert
+        self.sources_alerted: list[str] = []  # alert already sent for this outage
         self.students: list[dict] = []  # student news posts (see publish_students)
         self.last_digest_slot: str | None = None  # WhatsApp digest, e.g. "2026-11-26-am"
         self.last_digest_at: str | None = None
@@ -59,6 +60,7 @@ class PostedState:
             self.last_discovery = data.get("last_discovery")
             self.send_failures = data.get("send_failures", {})
             self.sources_down = data.get("sources_down", [])
+            self.sources_alerted = data.get("sources_alerted", [])
             self.students = data.get("students", [])
             self.last_digest_slot = data.get("last_digest_slot")
             self.last_digest_at = data.get("last_digest_at")
@@ -278,6 +280,7 @@ class PostedState:
              "seeded_sources": self.seeded_sources, "tracked": self.tracked,
              "last_discovery": self.last_discovery, "send_failures": self.send_failures,
              "sources_down": self.sources_down,
+             "sources_alerted": self.sources_alerted,
              "last_digest_slot": self.last_digest_slot, "last_digest_at": self.last_digest_at,
              "students": self.students,
              "rejected": self.rejected},

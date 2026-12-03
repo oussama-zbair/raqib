@@ -59,3 +59,21 @@ def test_no_owner_id_means_no_alert(tmp_path):
             return getattr(ch, name)
 
     _alert_if_down({"emploi-public.ma": "FAILED"}, state, "", "@RaqibEmploi")
+
+
+def test_one_alert_per_outage_and_it_survives_a_save(tmp_path):
+    path = tmp_path / "s.json"
+    sent: list = []
+    for _ in range(4):  # four failed runs, each one a fresh process reading the file
+        state = PostedState(path)
+        _run(state, {"emploi-public.ma": "FAILED (ConnectTimeout)"}, sent)
+        state.save()
+    assert len(sent) == 1
+    state = PostedState(path)
+    _run(state, {"emploi-public.ma": "ok (31 items)"}, sent)  # recovered
+    state.save()
+    for _ in range(2):  # a new outage alerts again
+        state = PostedState(path)
+        _run(state, {"emploi-public.ma": "FAILED (ConnectTimeout)"}, sent)
+        state.save()
+    assert len(sent) == 2
