@@ -14362,7 +14362,10 @@
   },
   "last_discovery": "2026-12-03",
   "send_failures": {},
-  "sources_down": [],
+  "sources_down": [
+    "emploi-public.ma"
+  ],
+  "sources_alerted": [],
   "last_digest_slot": "2026-12-03-am",
   "last_digest_at": "2026-12-03T09:18:58+00:00",
   "students": [
