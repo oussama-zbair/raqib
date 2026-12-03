@@ -136,6 +136,7 @@ def _why(exc: Exception) -> str:
 
 FETCH_BUDGET_SECONDS = 8 * 60  # after this, no new page is requested; posting goes on
 OPTIONAL_STEPS_UNTIL_SECONDS = 4 * 60  # discovery and tracked pages only start before this
+DISCOVERY_EVERY_DAYS = 7  # deep scan of the convocation listings
 TRACKED_PER_RUN = 25  # concours pages re-read per run for new documents
 
 
@@ -149,9 +150,14 @@ def _follow(items: list[RawAnnouncement], state: PostedState) -> None:
 
 
 def _discover(state: PostedState, scrapers: list[Scraper]) -> None:
-    """Once a day: follow every concours whose written exam is recent or upcoming."""
+    """Once a week: follow every concours whose written exam is recent or upcoming.
+
+    The scan reads about 90 listing pages, so it runs weekly to keep our load on the
+    portal low. New concours are still seen every run from the home page and listings.
+    """
     today = date.today().isoformat()
-    if state.last_discovery == today:
+    last = state.last_discovery
+    if last and (date.today() - date.fromisoformat(last[:10])).days < DISCOVERY_EVERY_DAYS:
         return
     scraper = next((s for s in scrapers if hasattr(s, "discover_active")), None)
     if scraper is None:
