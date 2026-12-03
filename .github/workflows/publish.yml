@@ -20,6 +20,7 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,6 +31,8 @@ jobs:
       - run: pip install -r requirements.txt
         working-directory: backend
       - name: Publish
+        # A stuck run is stopped here, and the next step still saves what was posted.
+        timeout-minutes: 15
         working-directory: backend
         env:
           # The bot token is a secret. The channel username is public, not a secret.

@@ -11,6 +11,8 @@ The workflow commits this file back to the repo after each run.
 """
 from __future__ import annotations
 
+import re
+
 import json
 import os
 import tempfile
@@ -64,8 +66,15 @@ class PostedState:
     # ---- student news ---------------------------------------------------------------
     STUDENTS_KEEP_DAYS = 120
 
-    def knows_student(self, url: str) -> bool:
-        return any(s.get("url") == url for s in self.students)
+    @staticmethod
+    def _title_key(title: str | None) -> str:
+        return re.sub(r"\W+", " ", (title or "").casefold()).strip()
+
+    def knows_student(self, url: str, title: str | None = None) -> bool:
+        """Known by URL, or by title (the same article can appear under two URLs)."""
+        key = self._title_key(title)
+        return any(s.get("url") == url or (key and self._title_key(s.get("title")) == key)
+                   for s in self.students)
 
     def add_student(self, item, message_id: int | None, seeded: bool = False) -> dict:
         entry = {

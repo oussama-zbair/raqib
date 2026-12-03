@@ -32,7 +32,7 @@ from app.notify.channel import (
     send_post,
     send_student_post,
 )
-from app.scrapers.base import Scraper, make_client
+from app.scrapers.base import Scraper, make_client, start_budget
 from app.scrapers.dreamjob_ma import DreamjobScraper
 from app.scrapers.emploi_public import EmploiPublicScraper
 from app.scrapers.tawjihnet import TawjihnetScraper
@@ -134,6 +134,8 @@ def _why(exc: Exception) -> str:
     return type(exc).__name__
 
 
+FETCH_BUDGET_SECONDS = 8 * 60  # after this, no new page is requested; posting goes on
+OPTIONAL_STEPS_UNTIL_SECONDS = 4 * 60  # discovery and tracked pages only start before this
 TRACKED_PER_RUN = 25  # concours pages re-read per run for new documents
 
 
@@ -220,7 +222,7 @@ def _publish_students(state: PostedState, scrapers: list, sender, channel: str, 
             status[scraper.source_name] = f"FAILED ({_why(exc)})"
             continue
         feed = f"student:{scraper.source_name}"
-        fresh = [i for i in items if not state.knows_student(i.url)]
+        fresh = [i for i in items if not state.knows_student(i.url, i.title)]
         if feed not in state.seeded_sources:
             for item in fresh:
                 state.add_student(item, None, seeded=True)
@@ -230,8 +232,12 @@ def _publish_students(state: PostedState, scrapers: list, sender, channel: str, 
         for item in fresh:
             if item.published and item.published < cutoff:
                 state.add_student(item, None, seeded=True)  # too old to be news
-        fresh = [i for i in fresh if not state.knows_student(i.url)]
+        fresh = [i for i in fresh if not state.knows_student(i.url, i.title)]
         fresh.sort(key=lambda i: i.published or datetime.now(timezone.utc))
+        unique: dict[str, object] = {}
+        for i in fresh:  # one post per title, even if the feed lists it twice
+            unique.setdefault(state._title_key(i.title) or i.url, i)
+        fresh = list(unique.values())
         for item in fresh[: max(0, MAX_STUDENT_POSTS_PER_RUN - sent)]:
             text = format_student_post(item)
             if dry_run:
@@ -418,6 +424,7 @@ def run(
     # Tests that pass their own scrapers never touch the network for student news.
     if student_scrapers is None:
         student_scrapers = STUDENT_SCRAPERS if scrapers is None else []
+    scrapers_are_live = scrapers is None
     scrapers = scrapers if scrapers is not None else SCRAPERS
     settings = get_settings()
     channel = settings.telegram_channel_id.strip()
@@ -434,6 +441,8 @@ def run(
 
     state = PostedState(state_path)
     errors: list[str] = []
+    started = time.monotonic()
+    start_budget(FETCH_BUDGET_SECONDS if scrapers_are_live else None)
     items, status = _scrape(scrapers)
     stage_items = [it for it in items if _is_stage_item(it)]
     items = [it for it in items if not _is_stage_item(it)]
@@ -444,9 +453,15 @@ def run(
         _select_it, items, state, scrapers, it_only=settings.publish_it_only)
     stage_posts = _safe(errors, "select stages", [], _select_stages, stage_items, state, scrapers)
     _safe(errors, "follow", None, _follow, items + stage_items, state)
-    _safe(errors, "discovery", None, _discover, state, scrapers)
-    stage_posts += _safe(errors, "tracked concours", [], _tracked_events, state, scrapers,
-                         {state.stage_key(a) for a in stage_posts})
+    if time.monotonic() - started < OPTIONAL_STEPS_UNTIL_SECONDS:
+        _safe(errors, "discovery", None, _discover, state, scrapers)
+    else:
+        log.warning("slow source: discovery skipped this run")
+    if time.monotonic() - started < OPTIONAL_STEPS_UNTIL_SECONDS:
+        stage_posts += _safe(errors, "tracked concours", [], _tracked_events, state, scrapers,
+                             {state.stage_key(a) for a in stage_posts})
+    else:
+        log.warning("slow source: tracked concours skipped this run")
     # One concours can reach several stages in one run: post them in the portal's order
     # (written list, then oral list, then results) so each one replies to the previous.
     order = list(CompetitionStage)

@@ -7,10 +7,11 @@ adding a new source is contained to a single module.
 
 from __future__ import annotations
 
+import time
 from typing import Protocol, runtime_checkable
 
 import httpx
-from tenacity import retry, stop_after_attempt, wait_exponential
+from tenacity import retry, retry_if_not_exception_type, stop_after_attempt, wait_exponential
 
 from app.config import get_settings
 from app.db.models import RawAnnouncement
@@ -25,19 +26,55 @@ class Scraper(Protocol):
         """Return raw announcements discovered on this source."""
         ...
 
+class FetchBudgetError(Exception):
+    """Raised, without any retry, when the run's time budget or the host's patience is gone."""
+
+
+#: A source that fails this many requests in a row is treated as down for the rest of the run.
+MAX_CONSECUTIVE_FAILURES = 6
+_deadline: float | None = None
+_failures = 0
+
+
+def start_budget(seconds: float | None) -> None:
+    """Start the run's fetch budget. After it, get_html fails at once instead of waiting."""
+    global _deadline, _failures
+    _deadline = None if seconds is None else time.monotonic() + seconds
+    _failures = 0
+
+
+def time_left() -> float:
+    return float("inf") if _deadline is None else _deadline - time.monotonic()
+
 
 def make_client() -> httpx.Client:
     settings = get_settings()
+    read = settings.request_timeout_seconds
     return httpx.Client(
         headers={"User-Agent": settings.http_user_agent},
-        timeout=settings.request_timeout_seconds,
+        timeout=httpx.Timeout(read, connect=min(8.0, read)),
         follow_redirects=True,
     )
 
 
-@retry(stop=stop_after_attempt(3), wait=wait_exponential(multiplier=1, max=10))
+@retry(stop=stop_after_attempt(2), wait=wait_exponential(multiplier=1, max=4),
+       retry=retry_if_not_exception_type(FetchBudgetError), reraise=True)
 def get_html(client: httpx.Client, url: str) -> str:
-    """GET with retry/backoff, returning decoded text."""
-    resp = client.get(url)
-    resp.raise_for_status()
+    """GET with a short retry, returning decoded text. Bounded by the run budget."""
+    global _failures
+    if time_left() <= 0:
+        raise FetchBudgetError("time budget used up")
+    if _failures >= MAX_CONSECUTIVE_FAILURES:
+        raise FetchBudgetError(f"{_failures} requests failed in a row")
+    try:
+        resp = client.get(url)
+        resp.raise_for_status()
+    except httpx.HTTPStatusError as exc:
+        if exc.response.status_code >= 500 or exc.response.status_code in (403, 429):
+            _failures += 1  # a plain 404 is just a missing page
+        raise
+    except Exception:
+        _failures += 1
+        raise
+    _failures = 0
     return resp.text

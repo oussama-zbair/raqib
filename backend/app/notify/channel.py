@@ -501,12 +501,12 @@ def send_post(
 
 
 # ---- student posts ---------------------------------------------------------------------
-STUDENT_MARK_PATH = ASSETS / "raqib-mark.png"
+STUDENT_MARK_PATH = ASSETS / "student-cap.png"
 _STUDENT_CACHE: bytes | None = None
 
 
 def student_image() -> tuple[str, bytes, str]:
-    """The Raqib mark on the branded card: the image of every student post.
+    """The graduation cap on the branded card: the image of every student post.
 
     Student news comes from articles whose images belong to their authors, so the
     post carries our own image and links back to the source.
