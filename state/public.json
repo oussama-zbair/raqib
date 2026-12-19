@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T23:32:57+00:00",
+ "updated_at": "2026-12-19T00:02:34+00:00",
  "channel": "https://t.me/RaqibEmploi",
  "sources": [
   {
@@ -14,11 +14,11 @@
   }
  ],
  "stats": {
-  "open": 24,
+  "open": 17,
   "posted_total": 209,
   "stage_posts_total": 247,
   "followed": 527,
-  "students": 13
+  "students": 12
  },
  "concours": [
   {
@@ -110,7 +110,7 @@
    "posted_at": "2026-11-30T17:04:10+00:00"
   },
   {
-   "id": "ep:9a766fa5-efa3-40f5-b5a2-d1cfa4974685",
+   "id": "ep:8f0d6214-37ab-49ab-9b3a-7d9333556ec3",
    "code": "C 45047/26",
    "administration": "مجموعة المعهد العالي للتجارة وإدارة المقاولات",
    "grade": "متصرف من الدرجة الثالثة - سُلمْ 10",
@@ -427,7 +427,7 @@
    "posted_at": "2026-11-30T11:07:21+00:00"
   },
   {
-   "id": "ep:33e3bb7a-5bd8-4270-b404-ebe6b802f1e1",
+   "id": "ep:c88aa65a-8335-45fa-a3a3-ec04b7c4b870",
    "code": "C 45020/26",
    "administration": "الوكالة المغربية لمكافحة المنشطات",
    "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
@@ -629,7 +629,7 @@
    "posted_at": "2026-11-29T00:04:53+00:00"
   },
   {
-   "id": "ep:d565309c-3507-4e51-8e97-51382c5c8f37",
+   "id": "ep:202fdbb1-e902-4179-bafa-50e95cd181b3",
    "code": "C 44662/26",
    "administration": "إقليم بولمان",
    "grade": "تقني من الدرجة الرابعة - سُلمْ 8",
@@ -3242,7 +3242,7 @@
    "posted_at": "2026-11-25T19:34:47+00:00"
   },
   {
-   "id": "ep:a5b90bf5-4086-434c-b948-8880d9adb947",
+   "id": "ep:a7e52309-7e1c-4474-b637-1f5cf0e47b4c",
    "code": "C 44897/26",
    "administration": "إقليم الحاجب - اكوراي",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -3426,7 +3426,7 @@
    "posted_at": "2026-11-25T19:03:38+00:00"
   },
   {
-   "id": "ep:c7259a97-09c2-4050-893a-c2226569266d",
+   "id": "ep:35a928ed-d8e5-4555-8daf-fa89a806a698",
    "code": "C 44868/26",
    "administration": "إقليم الخميسات - الزحيلكة",
    "grade": "تقني من الدرجة الثالثة - سُلمْ 9",
@@ -4051,7 +4051,7 @@
    "posted_at": "2026-11-25T18:24:59+00:00"
   },
   {
-   "id": "ep:aa5a7bf0-c8ed-4221-bff0-de210c2b0d44",
+   "id": "ep:48737302-a809-41b9-a23d-03980d4b9460",
    "code": "C 44889/26",
    "administration": "شركة المنشآت الرياضية لطنجة ش.م",
    "grade": "تقني تيار قوي",
@@ -8400,14 +8400,6 @@
    "kind": "LISTE",
    "source": "tawjihnet.net",
    "published": "2026-10-20T15:05:18+00:00"
-  },
-  {
-   "url": "https://www.tawjihnet.net/resultats-2eme-appel-esef-oujda-sciences-industrielles-s1-2026-2027/",
-   "title": "Résultats 2eme Appel ESEF Oujda Sciences Industrielles S1 2026 2027",
-   "summary": "Ecole Supérieure de l’Education et de la Formation Oujda Résultats Définitifs 2eme Appel ESEF Oujda licence Education S1 المدرسة العليا للتربية والتكوين بوجدة 2026 -2027الجولة الثانية نتائج مباراة ولوج الإجازة في…",
-   "kind": "LISTE",
-   "source": "tawjihnet.net",
-   "published": "2026-10-19T23:49:00+00:00"
   }
  ]
 }
