@@ -1,0 +1,80 @@
+name: Probe sources from a GitHub runner
+# Diagnostic only. Sends ONE GET per candidate URL (no retry, no proxy, no protection bypass)
+# and writes a table to the job summary: URL, HTTP status or exception class, size, elapsed.
+# Run it: Actions > "Probe sources from a GitHub runner" > Run workflow.
+#
+# Local comparison (same script, from your own IP): copy the python block below into probe.py,
+# then run "python probe.py" and read the table printed on stdout.
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Probe candidate URLs
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          import os, time, urllib.request, urllib.error, urllib.parse
+
+          UA = "RaqibEmploi-probe/1.0"
+          TIMEOUT = 15  # seconds, one attempt per URL
+
+          URLS = [
+              # emploi-public.ma
+              "https://www.emploi-public.ma/robots.txt",
+              "https://www.emploi-public.ma/fr/concours-liste",
+              "https://www.emploi-public.ma/ar/",
+              "https://www.emploi-public.ma/ar/قائمة-المباريات",
+              "https://www.emploi-public.ma/sitemap.xml",  # 404 expected, no feed known
+              "https://m.emploi-public.ma/fr/",
+              # wadifapublic.ma
+              "https://www.wadifapublic.ma/ar/الوظيفة-العمومية/مباريات",
+              "https://www.wadifapublic.ma/sitemap.xml",
+              # dreamjob.ma
+              "https://www.dreamjob.ma/feed/",
+              "https://www.dreamjob.ma/emploi-public/",
+              "https://www.dreamjob.ma/sitemap_index.xml",
+              "https://www.dreamjob.ma/news-sitemap.xml",
+              # extra candidates
+              "https://www.wadifa-info.com/robots.txt",
+              "https://www.wadifa-info.com/fr/concours-emplois-publics-maroc",
+              "https://www.wadifa-info.com/sitemap/news",
+              "https://t.me/s/ConcoursMarocOfficiel",
+              "https://www.concoursmarocofficiel.com/concours-communes-2026/",
+          ]
+
+          def quote(url):
+              p = urllib.parse.urlsplit(url)
+              return urllib.parse.urlunsplit(
+                  (p.scheme, p.netloc, urllib.parse.quote(p.path, safe="/%"), p.query, ""))
+
+          rows = []
+          for url in URLS:
+              req = urllib.request.Request(quote(url), headers={"User-Agent": UA})
+              start = time.monotonic()
+              try:
+                  with urllib.request.urlopen(req, timeout=TIMEOUT) as r:
+                      status, size = str(r.status), len(r.read())
+              except urllib.error.HTTPError as e:
+                  status, size = "HTTP " + str(e.code), len(e.read() or b"")
+              except Exception as e:
+                  status = type(e).__name__
+                  if getattr(e, "reason", None) is not None:
+                      status += " (" + type(e.reason).__name__ + ")"
+                  size = 0
+              rows.append((url, status, size, time.monotonic() - start))
+
+          lines = ["| URL | Status or exception | Bytes | Seconds |", "|---|---|---|---|"]
+          for url, status, size, secs in rows:
+              lines.append("| `%s` | %s | %d | %.2f |" % (url, status, size, secs))
+          table = "\n".join(lines)
+          print(table)
+          summary = os.environ.get("GITHUB_STEP_SUMMARY")
+          if summary:
+              with open(summary, "a", encoding="utf-8") as f:
+                  f.write("## Source probe (one GET per URL, UA %s)\n\n%s\n" % (UA, table))
+          PY
