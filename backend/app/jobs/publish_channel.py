@@ -649,9 +649,19 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument(
         "--save-state", action="store_true", help="with --dry-run, still write the state file"
     )
+    parser.add_argument(
+        "--preview-sample", action="store_true",
+        help="print two sample cards (no scraping, nothing sent) and exit"
+    )
     args = parser.parse_args(argv)
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
+    if args.preview_sample:
+        from app.notify.channel import preview_text, sample_items
+
+        for item in sample_items():
+            print(f"{preview_text(item)}\n{_SEP}")
+        return
     try:
         summary = run(dry_run=args.dry_run, state_path=args.state, save_state=args.save_state)
     except Exception as exc:  # noqa: BLE001

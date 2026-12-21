@@ -1,12 +1,14 @@
-"""Channel publisher: Raqib cards sent to the public Telegram channel.
+﻿"""Channel publisher: Raqib cards sent to the public Telegram channel.
 
 Every post is a photo with a caption: the administration logo when we can download it,
 otherwise the Moroccan coat of arms (``assets/morocco.png``). Images are downloaded and
 uploaded as files, so Telegram never has to fetch an odd URL itself.
 
 A card is written in one language only (Arabic when any source has Arabic wording,
-else French), so lines never jump between right-to-left and left-to-right. Links live
-in buttons, not in the text. Hashtags are always Arabic so one search finds every post.
+else French), so lines never jump between right-to-left and left-to-right. The link is
+written in the caption (one selection copies the whole card) and also kept on the
+button. When the caption is too long the specialties, then the administration and grade
+are shortened; the link, dates, post count and hashtags are never cut. Hashtags are always Arabic so one search finds every post.
 
 Telegram allows about 20 messages per minute to a channel, so sends are spaced and 429
 answers are retried after ``retry_after``. Errors never include the request URL, which
@@ -53,6 +55,7 @@ LABELS = {
         "exam": "📝 الكتابي:",
         "exam_tbd": "سيعلن عنه لاحقا",
         "details": "📄 التفاصيل",
+        "link": "🔗 التفاصيل:",
         "share": "📤 شارك",
         "update": "🔄 <b>تحديث</b>",
         "exam_date": "📅 تاريخ الاختبار:",
@@ -65,6 +68,7 @@ LABELS = {
         "exam": "📝 Écrit :",
         "exam_tbd": "date à annoncer",
         "details": "📄 Détails",
+        "link": "🔗 Détails :",
         "share": "📤 Partager",
         "update": "🔄 <b>Mise à jour</b>",
         "exam_date": "📅 Date de l'épreuve :",
@@ -164,9 +168,11 @@ def best_link(ann: RawAnnouncement) -> str:
 # ---- cards ---------------------------------------------------------------------------
 
 def format_channel_post(
-    ann: RawAnnouncement, channel_id: str | None = None, max_specialties: int = MAX_SPECIALTIES
+    ann: RawAnnouncement, channel_id: str | None = None, max_specialties: int = MAX_SPECIALTIES,
+    with_link: bool = False,
 ) -> str:
-    """New concours card."""
+    """New concours card. With ``with_link`` the link is also written in the text, so one
+    selection copies the whole card (the button stays for people reading on Telegram)."""
     lang = lang_of(ann)
     t = LABELS[lang]
     lines = [t["new"], ""]
@@ -183,11 +189,20 @@ def format_channel_post(
     if ann.deadline:
         dates.append(f"{t['deadline']} <b>{fmt_date(ann.deadline, lang)}</b>")
     dates.append(f"{t['exam']} {fmt_date(ann.exam_date, lang) or t['exam_tbd']}")
-    lines += ["", *dates, "", hashtags(ann)]
+    lines += ["", *dates]
+    if with_link and best_link(ann):
+        lines += ["", f"{t['link']} {html.escape(best_link(ann), quote=False)}"]
+    lines += ["", hashtags(ann)]
     return "\n".join(lines)
 
 
-def format_stage_post(ann: RawAnnouncement, max_specialties: int = MAX_SPECIALTIES) -> str:
+def stage_link(ann: RawAnnouncement) -> str:
+    """The document of a convocation or results card, else the concours page."""
+    return ann.list_pdf_url or best_link(ann)
+
+
+def format_stage_post(ann: RawAnnouncement, max_specialties: int = MAX_SPECIALTIES,
+                      with_link: bool = False) -> str:
     """Convocation (written or oral) or results card."""
     lang = lang_of(ann)
     i = 0 if lang == "ar" else 1
@@ -205,14 +220,26 @@ def format_stage_post(ann: RawAnnouncement, max_specialties: int = MAX_SPECIALTI
         lines += ["", RESULT_WISH[i]]
     elif ann.exam_date and ann.exam_date >= date.today():  # a past date is the wrong stage
         lines += ["", f"{LABELS[lang]['exam_date']} <b>{fmt_date(ann.exam_date, lang)}</b>"]
+    if with_link and stage_link(ann):
+        t = LABELS[lang]
+        label = t["result"] if ann.stage == CompetitionStage.RESULTATS else t["list"]
+        lines += ["", f"{label}: {html.escape(stage_link(ann), quote=False)}"]
     lines += ["", hashtags(ann)]
     return "\n".join(lines)
 
 
 def format_for_send(ann: RawAnnouncement, channel_id: str | None = None) -> str:
-    """Card text, with the specialty list trimmed so the photo caption fits 1024 characters."""
-    build = format_channel_post if ann.stage == CompetitionStage.AVIS else (
-        lambda a, _c=None, max_specialties=MAX_SPECIALTIES: format_stage_post(a, max_specialties)
+    """Card text (link included), trimmed to fit the 1024 character photo caption.
+
+    Fit order: fewer specialties, then shorter administration and grade. The link, the
+    deadline, the post count and the hashtags are never cut.
+    """
+    build = (
+        (lambda a, _c=None, max_specialties=MAX_SPECIALTIES:
+         format_channel_post(a, _c, max_specialties, with_link=True))
+        if ann.stage == CompetitionStage.AVIS else
+        (lambda a, _c=None, max_specialties=MAX_SPECIALTIES:
+         format_stage_post(a, max_specialties, with_link=True))
     )
     text = build(ann, channel_id)
     for keep in (3, 1, 0):
@@ -230,6 +257,36 @@ def format_for_send(ann: RawAnnouncement, channel_id: str | None = None) -> str:
         text = build(short, channel_id, max_specialties=0)
         limit //= 2
     return text
+
+
+def sample_items() -> list[RawAnnouncement]:
+    """Two fictional items (one with a logo, one without) to preview the card layout."""
+    from app.db.models import SourceType
+
+    def make(**kw) -> RawAnnouncement:
+        return RawAnnouncement(source_type=SourceType.PORTAL, source_name="sample",
+                               stage=CompetitionStage.AVIS, title="x", **kw)
+
+    return [
+        make(source_url="https://example.org/c/1",
+             official_url="https://www.emploi-public.ma/fr/concours/details/1",
+             administration="وزارة الانتقال الرقمي وإصلاح الإدارة",
+             grade="مهندس دولة من الدرجة الأولى", specialty="الإعلاميات / أمن النظم",
+             post_count=5, deadline=date(2030, 3, 14), exam_date=date(2030, 4, 20),
+             logo_url="https://example.org/logo.png"),
+        make(source_url="https://example.org/c/2",
+             administration="Office National des Chemins de Fer",
+             grade="Ingénieur d'Etat", specialty="Informatique", post_count=1,
+             deadline=date(2030, 3, 21)),
+    ]
+
+
+def preview_text(ann: RawAnnouncement) -> str:
+    """What a post looks like, without sending: image source, caption and its length."""
+    text = format_for_send(ann)
+    image = f"logo {ann.logo_url}" if ann.logo_url else "default Raqib image (emblem card)"
+    return (f"[image: {image}]\n{text}\n"
+            f"[caption: {len(text)}/{CAPTION_LIMIT} chars] [button: {best_link(ann)}]")
 
 
 def _shorten(value: str | None, limit: int) -> str | None:
