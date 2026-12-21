@@ -14,7 +14,7 @@ import logging
 import re
 import sys
 import time
-from datetime import date
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 from app.config import get_settings
@@ -43,6 +43,9 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(mess
 for _noisy in ("httpx", "httpcore"):
     logging.getLogger(_noisy).setLevel(logging.WARNING)
 log = logging.getLogger("publish_channel")
+
+# While a job source stays down, the owner alert is repeated this often.
+ALERT_REPEAT_HOURS = 12
 
 # wadifapublic.ma and dreamjob.ma answer GitHub's servers with HTTP 403 (bot protection),
 # so they are not in the registry; their scrapers stay for local use and tests.
@@ -347,30 +350,40 @@ def _select_it(
 
 
 def _alert_if_down(status: dict[str, str], state: PostedState,
-                   owner_chat_id: str, channel: str) -> None:
-    """Send the owner a Telegram message when a source has been down for 2+ consecutive runs.
+                   owner_chat_id: str, channel: str) -> set[str]:
+    """Alert the owner when a source has been down for 2+ consecutive runs.
 
-    state.sources_down keeps the set that was down last run. After the alert, the set is
-    updated so a source recovering and failing again triggers a fresh alert.
+    Returns the sources that failed in this run and in the run before (the persistent
+    ones), whether or not an alert was sent. While the outage lasts, the alert is repeated
+    every ALERT_REPEAT_HOURS. state.sources_down keeps the set that was down last run, so
+    a source recovering and failing again starts a fresh outage.
     """
-    if not owner_chat_id:
-        return
     failed = {src for src, s in status.items() if s.upper().startswith("FAILED")}
-    prev = set(state.sources_down or [])
-    # Sources down at least 2 consecutive runs: alert now.
-    consecutive = failed & prev
-    # Update the record with whatever is currently failing.
+    persistent = failed & set(state.sources_down or [])
     state.sources_down = sorted(failed)
-    # One alert per outage: a source is alerted again only after it has recovered.
+    # Forget the alert records of sources that recovered.
     alerted = set(state.sources_alerted or []) & failed
-    consecutive -= alerted
-    state.sources_alerted = sorted(alerted | consecutive)
-    if not consecutive:
-        return  # first failure, or already recovered: no alert yet
+    alerted_at = {s: t for s, t in (state.sources_alerted_at or {}).items() if s in failed}
+    state.sources_alerted = sorted(alerted)
+    state.sources_alerted_at = alerted_at
+    if not owner_chat_id:
+        return persistent
+    now = datetime.now(timezone.utc)
+    due: dict[str, bool] = {}  # source -> True when it is a reminder (alert already sent)
+    for src in persistent:
+        if src not in alerted:
+            due[src] = False
+        elif _alert_is_old(alerted_at.get(src), now):
+            due[src] = True  # no timestamp (older state file) also counts as old
+    if not due:
+        return persistent
     from app.notify.channel import TelegramError, _request
 
-    for src in sorted(consecutive):
-        msg = (f"\u26a0\ufe0f <b>Raqib alerte</b>\n\n"
+    for src in sorted(due):
+        head = "\u26a0\ufe0f <b>Raqib alerte</b>"
+        if due[src]:
+            head += " (rappel)"
+        msg = (f"{head}\n\n"
                f"La source <code>{src}</code> est en \u00e9chec depuis au moins "
                f"2 ex\u00e9cutions cons\u00e9cutives.\n\n"
                f"\u00c9tat : <code>{status.get(src, '?')}</code>\n\n"
@@ -382,6 +395,19 @@ def _alert_if_down(status: dict[str, str], state: PostedState,
             log.info("source-down alert sent for %s", src)
         except TelegramError as exc:
             log.warning("alert not sent: %s", exc)
+            continue  # not recorded, so it is tried again next run
+        alerted.add(src)
+        alerted_at[src] = now.isoformat(timespec="seconds")
+    state.sources_alerted = sorted(alerted)
+    state.sources_alerted_at = alerted_at
+    return persistent
+
+
+def _alert_is_old(stamp: str | None, now: datetime) -> bool:
+    try:
+        return now - datetime.fromisoformat(stamp or "") >= timedelta(hours=ALERT_REPEAT_HOURS)
+    except ValueError:
+        return True
 
 
 def _may_send_here() -> bool:
@@ -560,14 +586,17 @@ def run(
     if (not dry_run) or save_state:
         state.save()
     digest_parts = 0
+    down_jobs: list[str] = []  # job sources down for 2+ runs in a row: the run turns red
     if not dry_run and sender is send_post:
         from app.jobs import whatsapp_digest
 
         digest_parts = _safe(errors, "whatsapp digest", 0, whatsapp_digest.maybe_send, state,
                              settings.owner_chat_id.strip(), settings.website_url,
                              f"https://t.me/{channel.lstrip('@')}")
-        _safe(errors, "source alert", None, _alert_if_down, status, state,
-              settings.owner_chat_id.strip(), channel)
+        job_sources = {s.source_name for s in scrapers}
+        down = _safe(errors, "source alert", set(), _alert_if_down, status, state,
+                     settings.owner_chat_id.strip(), channel)
+        down_jobs = sorted(down & job_sources)
         state.save()  # keep the outage record, or the alert never sees 2 runs in a row
     summary = {
         "sources": status,
@@ -578,6 +607,8 @@ def run(
         "whatsapp_cards": digest_parts,
         "dry_run": dry_run,
     }
+    if down_jobs:
+        summary["sources_down"] = down_jobs
     if errors:
         summary["errors"] = errors[:10]
     log.info("done: %s", summary)
@@ -622,11 +653,16 @@ def main(argv: list[str] | None = None) -> None:
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(encoding="utf-8")
     try:
-        run(dry_run=args.dry_run, state_path=args.state, save_state=args.save_state)
+        summary = run(dry_run=args.dry_run, state_path=args.state, save_state=args.save_state)
     except Exception as exc:  # noqa: BLE001
         if not args.dry_run:
             _write_crash(args.state, exc)
         raise
+    if summary.get("sources_down"):
+        # Red run: a job source has failed 2+ runs in a row. State is still committed
+        # because the workflow's commit step uses if: always().
+        log.error("job source down: %s", ", ".join(summary["sources_down"]))
+        sys.exit(1)
 
 
 def _write_crash(state_path: Path, exc: Exception) -> None:

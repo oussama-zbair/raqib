@@ -19,7 +19,16 @@ permissions:
   contents: write
 jobs:
   publish:
-    runs-on: ubuntu-latest
+    # Where the job runs. Default: GitHub's cloud runner. If emploi-public.ma blocks GitHub's
+    # IPs, register a self-hosted runner first (.private/docs/self-hosted-runner.md), check
+    # it shows Idle in Settings > Actions > Runners, and only then set the repository variable
+    # PUBLISH_RUNNER to self-hosted. Setting it earlier leaves the job queued forever and
+    # nothing is posted. Rollback: delete the variable.
+    runs-on: ${{ vars.PUBLISH_RUNNER || 'ubuntu-latest' }}
+    # bash on every runner (the self-hosted one may be Windows, whose default shell is pwsh).
+    defaults:
+      run:
+        shell: bash
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
