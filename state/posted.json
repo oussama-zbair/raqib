@@ -14368,6 +14368,9 @@
   "sources_alerted": [
     "emploi-public.ma"
   ],
+  "sources_alerted_at": {
+    "emploi-public.ma": "2026-12-21T18:02:32+00:00"
+  },
   "last_digest_slot": "2026-12-21-pm",
   "last_digest_at": "2026-12-21T15:02:32+00:00",
   "students": [
